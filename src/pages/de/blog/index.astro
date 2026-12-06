@@ -20,10 +20,18 @@ const { pathname } = Astro.url;
 const enPath = pathname.replace("/de/", "/en/");
 
 const description =
-  "Kochtipps, Meal-Prep-Strategien, Rezeptorganisation und Produkt-Updates vom TasteBuddy-Team.";
+  "Kochtipps, Meal-Prep-Strategien, Rezeptorganisation, App-Vergleiche und saisonale Rezepte vom TasteBuddy-Team für den Küchenalltag.";
 ---
 
-<Layout title="TasteBuddy Blog - Kochtipps & Rezeptorganisation" description={description}>
+<Layout
+  title="TasteBuddy Blog - Kochtipps & Rezeptorganisation"
+  description={description}
+  alternates={{
+    en: "https://taste-buddy.app/en/blog/",
+    de: "https://taste-buddy.app/de/blog/",
+    "x-default": "https://taste-buddy.app/en/blog/",
+  }}
+>
   <Main>
     <!-- Language Switcher -->
     <div class="absolute top-6 right-6 z-10">

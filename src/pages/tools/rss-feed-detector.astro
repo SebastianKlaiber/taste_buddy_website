@@ -66,6 +66,17 @@ const result = query ? await detectRssFeeds(query) : null;
         </section>
       )}
 
+      <section class="mb-8 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
+        <h2 class="mb-3 text-xl font-semibold text-white">Curated recipe RSS directories</h2>
+        <p class="mb-4 text-sm text-gray-300">
+          Need food blogs with working RSS feeds to start following right away? Explore our curated lists:
+        </p>
+        <div class="flex flex-wrap gap-4 text-sm">
+          <a href="/feeds/recipe-websites-with-rss/" class="text-[#8FECA8] hover:underline">Recipe Websites With RSS →</a>
+          <a href="/feeds/best-german-food-blogs-with-rss/" class="text-[#8FECA8] hover:underline">Best German Food Blogs With RSS →</a>
+        </div>
+      </section>
+
       <section class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
         <DownloadCtas slug="rss-tool" primaryLabel="Use RSS in TasteBuddy" secondaryLabel="See RSS subscriptions" />
       </section>

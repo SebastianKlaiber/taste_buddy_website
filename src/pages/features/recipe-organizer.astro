@@ -2,6 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import Main from "../../components/Main.astro";
 import DownloadCtas from "../../components/marketing/DownloadCtas.astro";
+import { buildBreadcrumbSchema } from "../../lib/marketing/schema";
 
 export const prerender = true;
 
@@ -12,11 +13,17 @@ const description =
 const appStructuredData = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "https://taste-buddy.app/#app",
   name: "TasteBuddy",
   applicationCategory: "LifestyleApplication",
   operatingSystem: "iOS, Android, Web",
   description,
   url: "https://taste-buddy.app/features/recipe-organizer/",
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+  },
   featureList: [
     "Recipe import from websites and social links",
     "Recipe import from screenshots and notes",
@@ -25,6 +32,12 @@ const appStructuredData = {
     "Shopping lists from meal plans",
   ],
 };
+
+const breadcrumbStructuredData = buildBreadcrumbSchema([
+  { name: "TasteBuddy", path: "/" },
+  { name: "Features", path: "/features/" },
+  { name: "Recipe Organizer", path: "/features/recipe-organizer/" },
+]);
 
 const faq = [
   {
@@ -58,6 +71,7 @@ const faqStructuredData = {
 <Layout title={title} description={description}>
   <script type="application/ld+json" set:html={JSON.stringify(appStructuredData)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqStructuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
 
   <Main>
     <article class="py-12 sm:py-16">

@@ -3,8 +3,12 @@ layout: "../../../../layouts/BlogPost.astro"
 title: "Gemüse Einlegen Leicht Gemacht: Eine Anleitung für Anfänger"
 date: "2025-04-04"
 author: "TasteBuddy Team"
-description: "Lernen Sie die Kunst des Gemüseeinlegens mit unserer umfassenden Anleitung. Perfekt für die Konservierung saisonaler Produkte und das Hinzufügen würziger Aromen zu Ihren Mahlzeiten."
-image: "/images/blog/pickling-vegetables.jpg"
+description: "Gemüse einlegen leicht gemacht: Schritt-für-Schritt-Anleitung für knackiges Essiggemüse, passende Gewürze, Haltbarkeit und Vorratshaltung."
+image: "/images/blog/pickling-vegetables.webp"
+alternates:
+  en: "https://taste-buddy.app/en/blog/posts/pickling-vegetables-made-easy/"
+  de: "https://taste-buddy.app/de/blog/posts/gemuese-einlegen-leicht-gemacht/"
+  x-default: "https://taste-buddy.app/en/blog/posts/pickling-vegetables-made-easy/"
 ---
 
 Gemüse einzulegen ist eine fantastische Methode, um die Fülle des Gartens oder frisches Marktgemüse haltbar zu machen. Es verleiht Mahlzeiten eine spritzige, würzige Note und ermöglicht es Ihnen, saisonales Gemüse lange nach seiner Haupterntezeit zu genießen. Diese Anleitung erklärt die grundlegenden Schritte für das Einlegen in Essigsud – perfekt für Gurken, Karotten, Zwiebeln, grüne Bohnen, Blumenkohl, Radieschen, Paprika und mehr!

@@ -1,6 +1,8 @@
 ---
 import type { Locale, SolutionRecord } from '../../lib/marketing/types';
-import { buildAlternates } from '../../lib/marketing/app-links';
+import { buildAlternates, getLocalizedPath } from '../../lib/marketing/app-links';
+import { listSolutions } from '../../lib/marketing/content';
+import { buildBreadcrumbSchema } from '../../lib/marketing/schema';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
@@ -47,6 +49,12 @@ const labels = {
 } as const;
 
 const pagePath = locale === 'de' ? `/de/solutions/${record.slug}/` : `/solutions/${record.slug}/`;
+const otherSolutions = listSolutions(locale).filter((entry) => entry.slug !== record.slug);
+const breadcrumbStructuredData = buildBreadcrumbSchema([
+  { name: 'TasteBuddy', path: locale === 'de' ? '/de/' : '/' },
+  { name: locale === 'de' ? 'Ratgeber' : 'Guides', path: locale === 'de' ? '/de/ratgeber/' : '/guides/' },
+  { name: record.title, path: pagePath },
+]);
 const faqStructuredData = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -68,6 +76,7 @@ const faqStructuredData = {
 <Layout title={record.seo_title ?? record.title} description={record.description} alternates={buildAlternates(pagePath)}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqStructuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
   <Main>
     <article class="max-w-5xl mx-auto py-12">
       <header class="mb-12 rounded-3xl border border-[#2A2D24]/30 bg-[#1C2513]/80 p-8">
@@ -122,7 +131,7 @@ const faqStructuredData = {
         </ul>
       </section>
 
-      <section class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
+      <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
         <h2 class="mb-4 text-2xl font-semibold text-white">{labels[locale].faq}</h2>
         <div class="space-y-6 text-gray-300">
           <div>
@@ -134,6 +143,31 @@ const faqStructuredData = {
             <p>{record.steps[0]}</p>
           </div>
         </div>
+      </section>
+
+      <section class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
+        <h2 class="mb-4 text-2xl font-semibold text-white">
+          {locale === 'de' ? 'Passende Workflows & Vergleiche' : 'Related workflows & comparisons'}
+        </h2>
+        <ul class="space-y-3 text-sm">
+          {otherSolutions.map((entry) => (
+            <li>
+              <a class="text-[#8FECA8] hover:underline" href={getLocalizedPath(locale, `/solutions/${entry.slug}/`)}>
+                {entry.title}
+              </a>
+            </li>
+          ))}
+          <li>
+            <a class="text-[#8FECA8] hover:underline" href={getLocalizedPath(locale, '/best/apps-to-save-recipes/')}>
+              {locale === 'de' ? 'Die besten Apps zum Rezepte speichern (2026)' : 'Best Apps to Save Recipes (2026 Comparison)'}
+            </a>
+          </li>
+          <li>
+            <a class="text-[#8FECA8] hover:underline" href={getLocalizedPath(locale, '/import/instagram/')}>
+              {locale === 'de' ? 'Instagram-Rezepte speichern' : 'Save recipes from Instagram'}
+            </a>
+          </li>
+        </ul>
       </section>
     </article>
   </Main>

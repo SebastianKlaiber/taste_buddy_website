@@ -4,7 +4,11 @@ title: "Pickling Vegetables Made Easy: A Beginner's Guide"
 date: "2025-04-04"
 author: "TasteBuddy Team"
 description: "Learn the art of pickling vegetables with our comprehensive guide. Perfect for preserving seasonal produce and adding tangy flavors to your meals."
-image: "/images/blog/pickling-vegetables.jpg"
+image: "/images/blog/pickling-vegetables.webp"
+alternates:
+  en: "https://taste-buddy.app/en/blog/posts/pickling-vegetables-made-easy/"
+  de: "https://taste-buddy.app/de/blog/posts/gemuese-einlegen-leicht-gemacht/"
+  x-default: "https://taste-buddy.app/en/blog/posts/pickling-vegetables-made-easy/"
 ---
 
 Pickling is a fantastic way to preserve the bounty of your garden or the fresh produce from the market. It adds a tangy, flavorful kick to meals and allows you to enjoy seasonal vegetables long after their peak. This guide provides the basic steps to get you started with vinegar-based pickling, perfect for cucumbers, carrots, onions, green beans, cauliflower, radishes, peppers, and more!

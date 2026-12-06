@@ -1,6 +1,7 @@
 ---
 import type { FeedSiteRecord, Locale } from '../../lib/marketing/types';
-import { buildAlternates } from '../../lib/marketing/app-links';
+import { buildAlternates, getLocalizedPath } from '../../lib/marketing/app-links';
+import { buildBreadcrumbSchema } from '../../lib/marketing/schema';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
@@ -14,7 +15,17 @@ interface Props {
 }
 
 const { title, description, slug, locale, sites } = Astro.props;
-const pagePath = locale === 'de' ? `/de/feeds/${slug}/` : `/feeds/${slug}/`;
+const isDe = locale === 'de';
+const pagePath = isDe ? `/de/feeds/${slug}/` : `/feeds/${slug}/`;
+const otherSlug = slug === 'recipe-websites-with-rss' ? 'best-german-food-blogs-with-rss' : 'recipe-websites-with-rss';
+const otherLabel = isDe
+  ? otherSlug === 'best-german-food-blogs-with-rss'
+    ? 'Deutsche Foodblogs mit RSS ansehen'
+    : 'Internationale Rezept-Websites mit RSS ansehen'
+  : otherSlug === 'best-german-food-blogs-with-rss'
+    ? 'Browse German food blogs with RSS'
+    : 'Browse international recipe websites with RSS';
+
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
@@ -27,10 +38,17 @@ const structuredData = {
     url: site.website_url,
   })),
 };
+
+const breadcrumbStructuredData = buildBreadcrumbSchema([
+  { name: 'TasteBuddy', path: isDe ? '/de/' : '/' },
+  { name: isDe ? 'Tools' : 'Tools', path: isDe ? '/de/tools/' : '/tools/' },
+  { name: title, path: pagePath },
+]);
 ---
 
 <Layout title={title} description={description} alternates={buildAlternates(pagePath)}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
   <Main>
     <article class="max-w-6xl mx-auto py-12">
       <header class="mb-12 rounded-3xl border border-[#2A2D24]/30 bg-[#1C2513]/80 p-8">
@@ -39,10 +57,18 @@ const structuredData = {
       </header>
 
       <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
-        <DownloadCtas slug="rss-tool" primaryLabel={locale === 'de' ? 'RSS in TasteBuddy nutzen' : 'Use RSS in TasteBuddy'} />
+        <h2 class="mb-3 text-2xl font-semibold text-white">
+          {isDe ? 'So nutzt du RSS-Rezept-Feeds in TasteBuddy' : 'How to follow recipe RSS feeds in TasteBuddy'}
+        </h2>
+        <p class="mb-5 text-gray-300">
+          {isDe
+            ? 'Mit RSS-Abos in TasteBuddy bleibst du bei deinen liebsten Foodblogs auf dem Laufenden, ohne dutzende Websites einzeln zu prüfen oder von Social-Media-Algorithmen abhängig zu sein. Neue Beiträge erscheinen direkt in deinem Feed und lassen sich mit einem Tipp als strukturiertes Rezept für Wochenplan und Einkaufsliste importieren.'
+            : 'Following recipe websites via RSS in TasteBuddy lets you see every new dish from trusted food bloggers in one quiet stream—without relying on social media algorithms. When a recipe catches your eye, import it into your cookbook in one tap with clean ingredients, steps, meal planning, and shopping lists.'}
+        </p>
+        <DownloadCtas slug="rss-tool" primaryLabel={isDe ? 'RSS in TasteBuddy nutzen' : 'Use RSS in TasteBuddy'} />
       </section>
 
-      <section class="grid gap-6 md:grid-cols-2">
+      <section class="mb-10 grid gap-6 md:grid-cols-2">
         {sites.map((site) => (
           <article class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
             <div class="mb-3 flex items-center justify-between gap-4">
@@ -60,16 +86,33 @@ const structuredData = {
                 </span>
               ))}
             </div>
-            <div class="mt-6 flex flex-wrap gap-3 text-sm">
-              <a class="text-[#8FECA8]" href={site.website_url} rel="noopener noreferrer" target="_blank">
-                Visit site
+            <div class="mt-6 flex flex-wrap gap-4 text-sm">
+              <a class="text-[#8FECA8] hover:underline" href={site.website_url} rel="noopener noreferrer" target="_blank">
+                {isDe ? 'Website öffnen' : 'Visit site'}
               </a>
-              <a class="text-[#8FECA8]" href={site.feed_url} rel="noopener noreferrer" target="_blank">
-                Open feed
+              <a class="text-[#8FECA8] hover:underline" href={site.feed_url} rel="noopener noreferrer" target="_blank">
+                {isDe ? 'RSS-Feed öffnen' : 'Open feed'}
               </a>
             </div>
           </article>
         ))}
+      </section>
+
+      <section class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
+        <h2 class="mb-3 text-xl font-semibold text-white">
+          {isDe ? 'Weiterführende RSS-Tools & Guides' : 'More RSS tools & directories'}
+        </h2>
+        <div class="flex flex-wrap gap-4 text-sm">
+          <a class="text-[#8FECA8] hover:underline" href={getLocalizedPath(locale, `/feeds/${otherSlug}/`)}>
+            {otherLabel} →
+          </a>
+          <a class="text-[#8FECA8] hover:underline" href="/tools/rss-feed-detector/">
+            {isDe ? 'RSS Feed Detector ausprobieren' : 'Test any blog with RSS Feed Detector'} →
+          </a>
+          <a class="text-[#8FECA8] hover:underline" href="/features/rss-recipe-subscriptions/">
+            {isDe ? 'RSS-Rezeptabos in TasteBuddy' : 'RSS Recipe Subscriptions feature'} →
+          </a>
+        </div>
       </section>
     </article>
   </Main>

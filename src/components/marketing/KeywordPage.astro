@@ -1,5 +1,11 @@
 ---
 import type { KeywordRecord } from '../../lib/marketing/types';
+import { SITE_URL } from '../../lib/marketing/app-links';
+import {
+  DEFAULT_ARTICLE_IMAGE,
+  TASTE_BUDDY_PUBLISHER,
+  buildBreadcrumbSchema,
+} from '../../lib/marketing/schema';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
@@ -9,9 +15,16 @@ interface Props {
 }
 
 const { record } = Astro.props;
+const pagePath = `/best-${record.slug}-app/`;
 const readableLinkLabel = (href: string) => {
   if (href === '/best/apps-to-save-recipes/') {
     return 'Best Apps to Save Recipes (2026 Comparison)';
+  }
+  if (href === '/import/instagram/') {
+    return 'Import Recipes From Instagram';
+  }
+  if (href === '/import/youtube/') {
+    return 'Import Recipes From YouTube';
   }
   const label =
     href
@@ -23,18 +36,31 @@ const readableLinkLabel = (href: string) => {
   return href.startsWith('/alternatives/') ? `${label} Alternatives` : label;
 };
 
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: record.title,
-  description: record.description,
-  inLanguage: 'en',
-  dateModified: record.last_reviewed_at,
-  author: {
-    '@type': 'Organization',
-    name: 'TasteBuddy',
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: record.title,
+    description: record.description,
+    image: DEFAULT_ARTICLE_IMAGE,
+    inLanguage: 'en',
+    datePublished: record.last_reviewed_at,
+    dateModified: record.last_reviewed_at,
+    url: `${SITE_URL}${pagePath}`,
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+    author: {
+      '@type': 'Organization',
+      name: 'TasteBuddy',
+      url: `${SITE_URL}/`,
+    },
+    publisher: TASTE_BUDDY_PUBLISHER,
   },
-};
+  buildBreadcrumbSchema([
+    { name: 'TasteBuddy', path: '/' },
+    { name: 'Guides', path: '/guides/' },
+    { name: record.title, path: pagePath },
+  ]),
+];
 
 const faqStructuredData = {
   '@context': 'https://schema.org',

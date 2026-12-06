@@ -3,7 +3,7 @@
     "slug": "tiktok",
     "locale": "en",
     "title": "Import Recipes From TikTok",
-    "description": "Save TikTok recipes for good: share or paste the link into TasteBuddy and turn video saves into searchable recipes, weekly meal plans, and shopping lists.",
+    "description": "Save TikTok recipes for good: share or paste a video link into TasteBuddy to get clean ingredients, steps, meal plans, and shopping lists.",
     "primary_keyword": "import recipes from tiktok",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -13,41 +13,43 @@
     ],
     "claims": [
       "TasteBuddy supports TikTok recipe capture and conversion into a structured recipe workflow.",
-      "TasteBuddy can turn saved TikTok recipes into clean recipe cards, meal plans, shopping lists, and cooking steps."
+      "TasteBuddy turns saved TikTok recipes into clean recipe cards, meal plans, shopping lists, and cooking steps."
     ],
     "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-10-19",
+    "last_reviewed_at": "2026-12-06",
     "source_name": "TikTok",
     "supported_workflows": [
-      "Share a TikTok URL into TasteBuddy",
-      "Paste the recipe URL manually",
-      "Save the result into your recipe collection"
+      "Open a recipe video in TikTok and tap Share, then select TasteBuddy directly from your share sheet.",
+      "Copy any TikTok video URL and paste it into TasteBuddy on iPhone, Android, or the web app.",
+      "Follow creator link-in-bio recipe URLs when ingredients live on the creator's blog instead of the caption.",
+      "Add screenshots or quick edits if a creator lists measurements only in on-screen text or voiceover."
     ],
     "limitations": [
-      "Some posts require link-in-bio resolution or manual fallback",
-      "Low-information posts may need editing after import"
+      "Some TikTok videos omit full measurements in the caption and require following a link-in-bio page or adding a quick manual note.",
+      "Private or deleted TikTok videos cannot be fetched after removal—saving early protects the recipe in your library."
     ],
     "faq": [
       {
         "question": "How do I save recipes from TikTok?",
-        "answer": "Share the TikTok link to TasteBuddy or paste the URL into the app. TasteBuddy turns it into a recipe in your collection that you can search, add to a weekly plan, and use for a shopping list."
+        "answer": "Share the TikTok link to TasteBuddy or paste the URL into the app. TasteBuddy extracts available recipe details into a structured card in your collection that you can search, add to a weekly plan, and turn into a shopping list."
       },
       {
         "question": "Is there a free app to save TikTok recipes?",
-        "answer": "Yes. TasteBuddy is free to start, with optional premium features. Check the App Store or Google Play for current pricing."
+        "answer": "Yes. TasteBuddy is free to start on iOS, Android, and web, with optional premium features. Check the App Store or Google Play for current pricing."
       },
       {
-        "question": "Can TasteBuddy import a TikTok recipe link directly?",
-        "answer": "Yes. The app is built to handle recipe import from TikTok links and related fallback flows when the recipe is not directly embedded."
+        "question": "What if a TikTok creator puts the recipe in their link in bio?",
+        "answer": "You can paste the linked food blog URL directly into TasteBuddy or use our free Link-in-Bio Resolver tool to grab the underlying recipe page."
       },
       {
-        "question": "What happens after import?",
-        "answer": "You can keep the recipe searchable, add it to a weekly plan, or generate a shopping list."
+        "question": "What happens after I import a TikTok recipe?",
+        "answer": "The recipe stays permanently in your searchable cookbook—even if the original video disappears—and can be scaled, scheduled into your weekly meal plan, and added to a shared grocery list."
       }
     ],
     "proof_points": [
-      "TasteBuddy supports TikTok URL sharing and manual link paste workflows.",
-      "Imported recipes can stay searchable, move into a weekly plan, and feed a shopping list."
+      "Across 1,323 tracked recipe imports in TasteBuddy, 30% came from TikTok—making it the single largest social source.",
+      "TasteBuddy supports native iOS/Android share sheets and direct URL paste on mobile and web.",
+      "Imported TikTok recipes stay searchable by ingredient and move straight into weekly meal plans and shopping lists."
     ],
     "seo_title": "Save & Import Recipes From TikTok | TasteBuddy"
   },
@@ -55,7 +57,7 @@
     "slug": "tiktok",
     "locale": "de",
     "title": "TikTok-Rezepte speichern und importieren",
-    "description": "So speichern Sie TikTok-Rezepte dauerhaft: Link an TasteBuddy teilen oder einfügen, und aus Video-Saves werden durchsuchbare Rezepte, Wochenpläne und Einkaufslisten.",
+    "description": "TikTok-Rezepte dauerhaft speichern: Link an TasteBuddy teilen oder einfügen und Video-Saves in Rezepte, Wochenpläne und Einkaufslisten verwandeln.",
     "primary_keyword": "tiktok rezepte speichern",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -65,49 +67,267 @@
     ],
     "claims": [
       "TasteBuddy unterstützt TikTok-Rezeptimporte und überführt sie in einen strukturierten Rezept-Workflow.",
-      "TasteBuddy kann gespeicherte TikTok-Rezepte in Rezeptkarten, Wochenpläne, Einkaufslisten und Kochschritte verwandeln."
+      "TasteBuddy verwandelt gespeicherte TikTok-Rezepte in Rezeptkarten, Wochenpläne, Einkaufslisten und Kochschritte."
     ],
     "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-10-19",
+    "last_reviewed_at": "2026-12-06",
     "source_name": "TikTok",
     "supported_workflows": [
-      "Öffne das Rezeptvideo in TikTok.",
-      "Tippe auf Teilen.",
-      "Wähle TasteBuddy aus. Nach dem Import findest du die Rezeptkarte in deiner Sammlung."
+      "Öffne das Rezeptvideo in TikTok und tippe auf Teilen.",
+      "Wähle TasteBuddy im Teilen-Menü aus oder füge den kopierten Link direkt in der App ein.",
+      "Prüfe Zutaten und Schritte auf der fertigen Rezeptkarte und ergänze bei Bedarf Details aus Link-in-Bio-Seiten.",
+      "Speichere das Rezept dauerhaft in deinem Kochbuch für Wochenplan und Einkaufsliste."
     ],
     "limitations": [
-      "Einige Posts brauchen Link-in-Bio-Auflösung oder manuellen Fallback",
-      "Bei wenig strukturierten Posts kann Nachbearbeitung nötig sein"
+      "Einige TikTok-Posts nennen Mengenangaben nur im Link-in-Bio oder im gesprochenen Video und brauchen kurze Nachbearbeitung.",
+      "Private oder später gelöschte Videos lassen sich nachträglich nicht mehr abrufen – frühes Speichern sichert das Rezept dauerhaft."
     ],
     "faq": [
       {
         "question": "Wie speichere ich Rezepte aus TikTok?",
-        "answer": "Teilen Sie den TikTok-Link direkt an TasteBuddy oder fügen Sie die URL in der App ein. Daraus entsteht ein Rezept in Ihrer Sammlung, das Sie durchsuchen, in den Wochenplan ziehen und für die Einkaufsliste nutzen können."
+        "answer": "Teilen Sie den TikTok-Link direkt an TasteBuddy oder fügen Sie die URL in der App ein. Daraus entsteht eine übersichtliche Rezeptkarte in Ihrer Sammlung, die Sie durchsuchen, im Wochenplan eintragen und für die Einkaufsliste nutzen können."
       },
       {
         "question": "Kann ich TikTok-Rezepte kostenlos speichern?",
-        "answer": "Ja. TasteBuddy können Sie kostenlos starten, Premium-Funktionen sind optional. Aktuelle Preise finden Sie im App Store und bei Google Play."
+        "answer": "Ja. TasteBuddy können Sie kostenlos auf iOS, Android und im Web starten; Premium-Funktionen sind optional."
       },
       {
-        "question": "Kann TasteBuddy TikTok-Rezeptlinks direkt importieren?",
-        "answer": "Ja. Die App ist für TikTok-Importe und passende Fallback-Workflows gebaut."
+        "question": "Was tun, wenn das Rezept im Link-in-Bio steht?",
+        "answer": "Kopieren Sie einfach die Ziel-URL des verlinkten Foodblogs und fügen Sie sie direkt in TasteBuddy ein – die App übernimmt Zutaten und Schritte automatisch."
       },
       {
         "question": "Was passiert nach dem Import?",
-        "answer": "Sie können das Rezept durchsuchen, in den Wochenplan ziehen oder eine Einkaufsliste erzeugen."
+        "answer": "Das Rezept bleibt dauerhaft in Ihrer durchsuchbaren Sammlung, lässt sich auf beliebige Portionen umrechnen und direkt in Wochenplan und Einkaufsliste übernehmen."
       }
     ],
     "proof_points": [
-      "TasteBuddy unterstützt TikTok-Link-Sharing und manuelles Einfügen von Links.",
-      "Importierte Rezepte bleiben durchsuchbar und können in Wochenplan und Einkaufsliste weiterverwendet werden."
+      "Bei 1.323 ausgewerteten Rezept-Importen in TasteBuddy stammten 30 % direkt von TikTok.",
+      "TasteBuddy unterstützt das native Teilen-Menü auf iPhone und Android sowie direktes Einfügen im Web.",
+      "Importierte Rezepte bleiben dauerhaft durchsuchbar und fließen direkt in Wochenplan und Einkaufsliste."
     ],
     "seo_title": "TikTok-Rezepte speichern & importieren | TasteBuddy"
+  },
+  {
+    "slug": "instagram",
+    "locale": "en",
+    "title": "Import Recipes From Instagram",
+    "description": "Save Instagram Reels and recipe posts into TasteBuddy: turn captions, links, and screenshots into structured recipes, meal plans, and grocery lists.",
+    "primary_keyword": "save recipes from instagram",
+    "search_intent": "feature",
+    "page_type": "import_source",
+    "source_of_truth": [
+      "public/app-info.md",
+      "content/stats.json"
+    ],
+    "claims": [
+      "TasteBuddy imports recipes from Instagram Reels, posts, linked blogs, and screenshots into one searchable cookbook.",
+      "Saved Instagram recipes connect directly to weekly meal planning, serving scaling, and shared shopping lists."
+    ],
+    "cta_variant": "save-from-anywhere",
+    "last_reviewed_at": "2026-12-06",
+    "source_name": "Instagram",
+    "supported_workflows": [
+      "Tap the Share button on an Instagram Reel or post and send the link straight to TasteBuddy.",
+      "Copy any public Instagram post or Reel URL and paste it into TasteBuddy on iOS, Android, or web.",
+      "Import recipes from a creator's caption or from the food blog URL linked in their profile.",
+      "Snap or upload a screenshot if a recipe is shared inside an Instagram Story or carousel slide."
+    ],
+    "limitations": [
+      "Private accounts and expired Stories cannot be fetched via URL—take a screenshot and import it from your photos instead.",
+      "Posts that only show visuals without written ingredients in the caption may require quick manual review before cooking."
+    ],
+    "faq": [
+      {
+        "question": "How do I save a recipe from an Instagram Reel or post?",
+        "answer": "Tap Share on the Instagram post or Reel, choose TasteBuddy from the share sheet (or copy and paste the link), and TasteBuddy turns the recipe details into a clean, editable recipe card in your collection."
+      },
+      {
+        "question": "Can I save recipes from Instagram Stories or carousel screenshots?",
+        "answer": "Yes. Because Stories expire and often contain text overlays instead of URLs, you can screenshot the Story or slide and import the image directly into TasteBuddy."
+      },
+      {
+        "question": "Why not just use Instagram Saved collections?",
+        "answer": "Instagram Saved folders cannot search by ingredient, scale servings, build a weekly meal plan, or generate a grocery list—and if a creator deletes or archives a post, your saved recipe disappears."
+      },
+      {
+        "question": "Does Instagram recipe import work on both iPhone and Android?",
+        "answer": "Yes. TasteBuddy runs on iOS, Android, and the web, keeping every saved Instagram recipe synced across your household devices."
+      }
+    ],
+    "proof_points": [
+      "Across 1,323 tracked recipe imports in TasteBuddy, 18% came from Instagram—the second-largest social recipe source.",
+      "Supports public Reels, post captions, linked blog URLs, and screenshot imports for Stories and carousels.",
+      "Turns saved Instagram inspiration into searchable cookbooks, weekly meal plans, and shared grocery lists."
+    ],
+    "seo_title": "Save & Import Recipes From Instagram | TasteBuddy"
+  },
+  {
+    "slug": "instagram",
+    "locale": "de",
+    "title": "Instagram-Rezepte speichern und importieren",
+    "description": "Instagram-Reels und Rezept-Posts in TasteBuddy speichern: Zutaten und Schritte aus Captions, Links und Screenshots für Wochenplan und Einkaufsliste.",
+    "primary_keyword": "instagram rezepte speichern",
+    "search_intent": "feature",
+    "page_type": "import_source",
+    "source_of_truth": [
+      "public/app-info.md",
+      "content/stats.json"
+    ],
+    "claims": [
+      "TasteBuddy speichert Rezepte aus Instagram-Reels, Beiträgen, verlinkten Blogs und Screenshots in einem durchsuchbaren Kochbuch.",
+      "Gespeicherte Instagram-Rezepte lassen sich direkt für Wochenplan, Portionsumrechnung und Einkaufsliste nutzen."
+    ],
+    "cta_variant": "save-from-anywhere",
+    "last_reviewed_at": "2026-12-06",
+    "source_name": "Instagram",
+    "supported_workflows": [
+      "Tippe bei einem Instagram-Reel oder Beitrag auf Teilen und wähle TasteBuddy aus.",
+      "Kopiere den Link eines öffentlichen Posts oder Reels und füge ihn auf iPhone, Android oder im Web ein.",
+      "Übernehme Zutaten aus der Caption oder direkt über den verlinkten Foodblog im Profil.",
+      "Nutze den Screenshot-Import für Rezepte aus Instagram-Stories oder Bild-Karussells."
+    ],
+    "limitations": [
+      "Private Profile und abgelaufene Stories lassen sich nicht per Link abrufen – hier hilft der schnelle Import per Screenshot.",
+      "Reels ohne Mengenangaben in der Beschreibung sollten vor dem Kochen kurz geprüft oder ergänzt werden."
+    ],
+    "faq": [
+      {
+        "question": "Wie speichere ich ein Rezept aus einem Instagram-Reel?",
+        "answer": "Tippen Sie beim Reel auf Teilen und wählen Sie TasteBuddy aus – oder kopieren Sie den Link in die App. TasteBuddy erstellt daraus eine übersichtliche Rezeptkarte mit Zutaten und Schritten."
+      },
+      {
+        "question": "Kann ich auch Rezepte aus Instagram-Stories speichern?",
+        "answer": "Ja. Machen Sie einfach einen Screenshot der Story oder Karussell-Folie und importieren Sie das Bild in TasteBuddy, bevor die Story nach 24 Stunden verschwindet."
+      },
+      {
+        "question": "Warum reicht der Gespeichert-Ordner in Instagram nicht aus?",
+        "answer": "In Instagram können Sie nicht nach Zutaten filtern, keine Portionen umrechnen und keine Einkaufsliste erzeugen. Zudem gehen Rezepte verloren, sobald ein Post gelöscht wird."
+      },
+      {
+        "question": "Funktioniert der Instagram-Import auf iPhone und Android?",
+        "answer": "Ja. TasteBuddy synchronisiert alle gespeicherten Instagram-Rezepte nahtlos zwischen iOS, Android und der Web-App."
+      }
+    ],
+    "proof_points": [
+      "18 % aller ausgewerteten Rezept-Importe in TasteBuddy (n = 1.323) stammen von Instagram.",
+      "Unterstützt öffentliche Reels, Captions, verlinkte Foodblogs sowie Screenshots aus Stories.",
+      "Verbindet Instagram-Inspiration direkt mit Kochbuch, Wochenplan und geteilter Einkaufsliste."
+    ],
+    "seo_title": "Instagram-Rezepte speichern & importieren | TasteBuddy"
+  },
+  {
+    "slug": "youtube",
+    "locale": "en",
+    "title": "Import Recipes From YouTube",
+    "description": "Save recipes from YouTube cooking videos and Shorts into TasteBuddy: extract ingredients and steps into a searchable cookbook and shopping list.",
+    "primary_keyword": "import recipes from youtube",
+    "search_intent": "feature",
+    "page_type": "import_source",
+    "source_of_truth": [
+      "public/app-info.md",
+      "src/pages/terms.astro"
+    ],
+    "claims": [
+      "TasteBuddy imports recipes from YouTube cooking videos and Shorts using YouTube API Services and structured recipe extraction.",
+      "Saved YouTube recipes become readable ingredient lists and step-by-step instructions linked to your meal plan and grocery list."
+    ],
+    "cta_variant": "save-from-anywhere",
+    "last_reviewed_at": "2026-12-06",
+    "source_name": "YouTube",
+    "supported_workflows": [
+      "Share a YouTube cooking video or YouTube Short directly to TasteBuddy from the YouTube app.",
+      "Paste any YouTube video URL into TasteBuddy on iPhone, Android, or the web app.",
+      "Review extracted ingredients and preparation steps without rewinding a 15-minute video while cooking.",
+      "Scale servings, schedule the dish into your weekly meal plan, and generate a shopping list."
+    ],
+    "limitations": [
+      "Videos where ingredients are neither in the description nor spoken clearly may require light manual review after import.",
+      "Unlisted or private videos that restrict access cannot be imported via URL."
+    ],
+    "faq": [
+      {
+        "question": "How do I turn a YouTube cooking video into a written recipe?",
+        "answer": "Share the YouTube link to TasteBuddy or paste the URL into the app. TasteBuddy extracts the recipe details into a clean, readable card with ingredients and numbered steps so you do not have to pause and rewind while cooking."
+      },
+      {
+        "question": "Does TasteBuddy work with YouTube Shorts?",
+        "answer": "Yes. You can share or paste both standard long-form YouTube videos and YouTube Shorts links into TasteBuddy."
+      },
+      {
+        "question": "Can I still find the original YouTube video later?",
+        "answer": "Yes. TasteBuddy keeps the original source link attached to your saved recipe card so you can jump back to the video whenever you want to check a cooking technique."
+      },
+      {
+        "question": "Can I add YouTube recipes to a weekly meal plan and grocery list?",
+        "answer": "Yes. Once imported, YouTube recipes behave like every other recipe in TasteBuddy—searchable by ingredient, scalable by servings, and ready for your weekly meal plan and shared shopping list."
+      }
+    ],
+    "proof_points": [
+      "Supports both long-form YouTube cooking videos and YouTube Shorts on iOS, Android, and web.",
+      "Keeps the original video reference alongside a clean, hands-free step-by-step recipe card.",
+      "Connects YouTube recipe discoveries directly to meal planning and consolidated shopping lists."
+    ],
+    "seo_title": "Save & Import Recipes From YouTube | TasteBuddy"
+  },
+  {
+    "slug": "youtube",
+    "locale": "de",
+    "title": "YouTube-Rezepte speichern und importieren",
+    "description": "Rezepte aus YouTube-Kochvideos und Shorts in TasteBuddy speichern: Zutaten und Schritte automatisch erfassen für Kochbuch, Wochenplan und Einkaufsliste.",
+    "primary_keyword": "youtube rezepte speichern",
+    "search_intent": "feature",
+    "page_type": "import_source",
+    "source_of_truth": [
+      "public/app-info.md",
+      "src/pages/terms.astro"
+    ],
+    "claims": [
+      "TasteBuddy importiert Rezepte aus YouTube-Videos und Shorts über die YouTube API Services in ein strukturiertes Rezeptformat.",
+      "Aus langen Kochvideos entstehen klare Zutatenlisten und Kochschritte für Wochenplan und Einkaufsliste."
+    ],
+    "cta_variant": "save-from-anywhere",
+    "last_reviewed_at": "2026-12-06",
+    "source_name": "YouTube",
+    "supported_workflows": [
+      "Teile ein YouTube-Kochvideo oder YouTube Short direkt aus der YouTube-App an TasteBuddy.",
+      "Füge jede öffentliche YouTube-URL auf iPhone, Android oder in der Web-App ein.",
+      "Koche Schritt für Schritt nach lesbarer Rezeptkarte, statt beim Kochen ständig das Video zurückzuspulen.",
+      "Rechne Portionen um, plane das Gericht in deinem Wochenplan und übernehme die Zutaten in die Einkaufsliste."
+    ],
+    "limitations": [
+      "Bei Videos ohne Mengenangaben in der Videobeschreibung empfiehlt sich vor dem Kochen eine kurze Kontrolle der Zutaten.",
+      "Private oder eingeschränkte Videos können nicht per Link importiert werden."
+    ],
+    "faq": [
+      {
+        "question": "Wie mache ich aus einem YouTube-Kochvideo ein geschriebenes Rezept?",
+        "answer": "Teilen Sie den YouTube-Link an TasteBuddy oder fügen Sie die URL in der App ein. TasteBuddy erstellt daraus eine übersichtliche Rezeptkarte mit Zutaten und klaren Zubereitungsschritten."
+      },
+      {
+        "question": "Funktioniert der Import auch mit YouTube Shorts?",
+        "answer": "Ja. Sowohl reguläre YouTube-Kochvideos als auch YouTube Shorts lassen sich per Link in TasteBuddy importieren."
+      },
+      {
+        "question": "Bleibt der Link zum Originalvideo erhalten?",
+        "answer": "Ja. Die Originalquelle bleibt am Rezept gespeichert, sodass Sie bei bestimmten Handgriffen jederzeit direkt ins Video springen können."
+      },
+      {
+        "question": "Kann ich YouTube-Rezepte in meinen Wochenplan übernehmen?",
+        "answer": "Ja. Nach dem Import lassen sich YouTube-Rezepte wie alle anderen Rezepte nach Zutaten durchsuchen, skalieren, im Wochenplan eintragen und auf die Einkaufsliste setzen."
+      }
+    ],
+    "proof_points": [
+      "Unterstützt lange YouTube-Kochvideos und YouTube Shorts auf iOS, Android und im Web.",
+      "Verwandelt Videos in übersichtliche Rezeptkarten ohne ständiges Pausieren in der Küche.",
+      "Verbindet gespeicherte Video-Rezepte direkt mit Wochenplan und geteilter Einkaufsliste."
+    ],
+    "seo_title": "YouTube-Rezepte speichern & importieren | TasteBuddy"
   },
   {
     "slug": "pinterest",
     "locale": "en",
     "title": "Import Recipes From Pinterest",
-    "description": "Take recipe ideas from Pinterest and turn them into cook-ready recipes, meal plans, and shopping lists inside TasteBuddy.",
+    "description": "Turn Pinterest recipe Pins into structured recipes, weekly meal plans, and grocery lists in TasteBuddy—without losing ideas across giant boards.",
     "primary_keyword": "import recipes from pinterest",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -116,37 +336,52 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/android/fastlane/metadata/android/en-US/full_description.txt"
     ],
     "claims": [
-      "TasteBuddy supports recipe import from Pinterest and food blogs.",
-      "The product is designed to turn saved inspiration into a weekly plan and shopping list."
+      "TasteBuddy supports recipe import from Pinterest Pins and the food blogs they link to.",
+      "TasteBuddy turns visual Pinterest inspiration into searchable recipes, weekly meal plans, and shopping lists."
     ],
     "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-04-10",
+    "last_reviewed_at": "2026-12-06",
     "source_name": "Pinterest",
     "supported_workflows": [
-      "Save the recipe URL from a Pin into TasteBuddy",
-      "Keep imported recipes in one searchable collection",
-      "Plan the recipe and shop from it later"
+      "Open a recipe Pin on Pinterest and share the Pin or destination food-blog URL directly to TasteBuddy.",
+      "Paste the recipe website URL from a Pin into TasteBuddy on iPhone, Android, or web to strip ads and long blog stories.",
+      "Organize imported Pins into cookbooks by meal type, season, or dietary preference instead of endless scroll boards.",
+      "Add your favorite imported Pins to this week's meal plan and generate one combined grocery list."
     ],
     "limitations": [
-      "Not every Pin points to a recipe page with usable structure",
-      "Some Pinterest saves still require the original website URL"
+      "Image-only Pins without a linked recipe page require a screenshot import or manual ingredient entry.",
+      "Some Pins link to roundup posts or dead blogs; opening the final recipe page URL gives the cleanest extraction."
     ],
     "faq": [
       {
         "question": "Does Pinterest import work best from recipe Pins?",
-        "answer": "Yes. Pins that lead to recipe pages are the cleanest input because TasteBuddy can extract the recipe from the source page."
+        "answer": "Yes. Pins that lead to an actual recipe page produce the cleanest import because TasteBuddy extracts the structured ingredients, quantities, and cooking steps directly from the source."
+      },
+      {
+        "question": "Why move recipes out of Pinterest boards into TasteBuddy?",
+        "answer": "Pinterest is great for discovery, but boards make it hard to search by ingredient, avoid ad-heavy popups while cooking, scale portions, or build a shopping list. TasteBuddy turns saved Pins into a clean, cook-ready library."
+      },
+      {
+        "question": "What if a Pinterest Pin is just an infographic or recipe card image?",
+        "answer": "Save or screenshot the image and import it into TasteBuddy—our image import reads recipe cards and infographics into editable text."
+      },
+      {
+        "question": "Can I organize imported Pinterest recipes with my TikTok and blog saves?",
+        "answer": "Yes. Every recipe from Pinterest, TikTok, Instagram, food blogs, and family cards lives side by side in one searchable TasteBuddy cookbook."
       }
     ],
     "proof_points": [
-      "TasteBuddy's positioning on Pinterest is built around save -> import -> plan -> shop.",
-      "TasteBuddy supports recipe import from Pinterest and any food blog."
-    ]
+      "Built around the full save → import → plan → shop workflow so Pinterest boards actually get cooked.",
+      "Strips blog clutter and keeps ingredients, steps, and serving counts clean on mobile and web.",
+      "Works across iPhone, Android, and web with shared household cookbooks and grocery lists."
+    ],
+    "seo_title": "Import Recipes From Pinterest to Cookbook | TasteBuddy"
   },
   {
     "slug": "pinterest",
     "locale": "de",
     "title": "Rezepte aus Pinterest importieren",
-    "description": "Verwandeln Sie Pinterest-Ideen in TasteBuddy in echte Rezepte, Wochenpläne und Einkaufslisten.",
+    "description": "Pinterest-Rezept-Pins in TasteBuddy speichern: Ideen aus Pinnwänden in saubere Rezeptkarten, Wochenpläne und Einkaufslisten verwandeln.",
     "primary_keyword": "rezepte aus pinterest importieren",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -155,37 +390,52 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/android/fastlane/metadata/android/en-US/full_description.txt"
     ],
     "claims": [
-      "TasteBuddy unterstützt Rezeptimporte aus Pinterest und Food-Blogs.",
-      "Das Produkt ist darauf ausgelegt, Inspiration in Planung und Einkauf zu verwandeln."
+      "TasteBuddy unterstützt Rezeptimporte aus Pinterest-Pins und den dahinterliegenden Foodblogs.",
+      "Das Produkt verwandelt gespeicherte Inspiration in durchsuchbare Rezepte, Wochenpläne und Einkaufslisten."
     ],
     "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-04-10",
+    "last_reviewed_at": "2026-12-06",
     "source_name": "Pinterest",
     "supported_workflows": [
-      "Rezept-URL aus einem Pin in TasteBuddy speichern",
-      "Importierte Rezepte in einer Sammlung durchsuchen",
-      "Rezepte später planen und einkaufen"
+      "Teile die URL eines Rezept-Pins oder des verlinkten Foodblogs direkt aus Pinterest an TasteBuddy.",
+      "Füge den Rezept-Link auf iPhone, Android oder im Web ein – ohne Werbung und endlose Blog-Texte.",
+      "Sortiere importierte Pins in eigene Kochbücher nach Anlass, Saison oder Ernährungsform.",
+      "Ziehe ausgewählte Rezepte in den Wochenplan und erstelle automatisch eine gemeinsame Einkaufsliste."
     ],
     "limitations": [
-      "Nicht jeder Pin verweist auf eine sauber strukturierte Rezeptseite",
-      "Manche Pins benötigen die originale Website-URL"
+      "Reine Bild-Pins ohne verlinkte Rezeptseite lassen sich am besten über den Screenshot-Import übernehmen.",
+      "Manche Pins führen auf Sammelartikel oder nicht mehr aktive Blogs – die direkte Rezept-URL liefert das beste Ergebnis."
     ],
     "faq": [
       {
         "question": "Funktioniert Pinterest-Import am besten mit Rezept-Pins?",
-        "answer": "Ja. Pins mit einer echten Rezeptseite als Ziel liefern in der Regel die saubersten Ergebnisse."
+        "answer": "Ja. Pins, die auf eine echte Rezeptseite verweisen, liefern die saubersten Ergebnisse, weil TasteBuddy Zutaten, Mengen und Schritte strukturiert übernehmen kann."
+      },
+      {
+        "question": "Warum sollte ich Rezepte von Pinterest nach TasteBuddy holen?",
+        "answer": "Pinnwände sind super für Inspiration, aber unpraktisch beim Kochen: keine Zutatensuche, keine Portionsumrechnung, keine Einkaufsliste und oft viele Werbebanner auf den Zielseiten."
+      },
+      {
+        "question": "Was tun bei Pins, die nur ein Bild oder eine Infografik zeigen?",
+        "answer": "Speichern Sie das Bild oder machen Sie einen Screenshot und nutzen Sie den Foto-Import von TasteBuddy, um eine bearbeitbare Rezeptkarte zu erstellen."
+      },
+      {
+        "question": "Landen Pinterest-Rezepte in derselben Sammlung wie TikTok- und Blog-Rezepte?",
+        "answer": "Ja. Alle Quellen landen gemeinsam in einem durchsuchbaren digitalen Kochbuch auf iOS, Android und im Web."
       }
     ],
     "proof_points": [
-      "TasteBuddys Pinterest-Positionierung folgt dem Workflow save -> import -> plan -> shop.",
-      "TasteBuddy unterstützt Import aus Pinterest und Food-Blogs."
-    ]
+      "Folgt dem kompletten Workflow Speichern → Importieren → Planen → Einkaufen.",
+      "Befreit Foodblog-Rezepte von Werbung und hält Zutaten und Schritte beim Kochen übersichtlich.",
+      "Synchronisiert Kochbücher, Wochenpläne und Einkaufslisten auf iOS, Android und im Web."
+    ],
+    "seo_title": "Rezepte aus Pinterest speichern & importieren | TasteBuddy"
   },
   {
     "slug": "notion",
     "locale": "en",
     "title": "Import Recipes From Notion",
-    "description": "Move recipe notes from a Notion database into TasteBuddy so they become easier to search, plan, and cook from.",
+    "description": "Move your Notion recipe database into TasteBuddy: select specific pages, keep ingredients structured, and unlock meal planning and grocery lists.",
     "primary_keyword": "import recipes from notion",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -193,37 +443,52 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/lib/i18n/en.i18n.json"
     ],
     "claims": [
-      "TasteBuddy supports importing recipes from Notion databases.",
-      "The Notion import flow is built around selecting a database and importing recipe pages."
+      "TasteBuddy includes a dedicated Notion database import flow with selective page import.",
+      "Moving recipes from Notion into TasteBuddy unlocks ingredient scaling, step-by-step cooking mode, weekly meal planning, and automatic shopping lists."
     ],
     "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-04-10",
+    "last_reviewed_at": "2026-12-06",
     "source_name": "Notion",
     "supported_workflows": [
-      "Connect a Notion integration token",
-      "Select the recipe database",
-      "Import selected recipes into TasteBuddy"
+      "Create a read-only Notion integration token and share your recipe database with the integration.",
+      "Connect the token inside TasteBuddy's Notion import flow and pick the database you want to migrate.",
+      "Preview database entries and select all recipes or only the specific pages you want to bring over.",
+      "Import them in a batch so ingredients and instructions become cook-ready cards with scaling and grocery list support."
     ],
     "limitations": [
-      "Recipes need to live in a Notion database the integration can access",
-      "Database structure quality affects import quality"
+      "Recipes must live inside a Notion database shared with your integration token so TasteBuddy can read them.",
+      "Freeform pages without clear ingredient/step formatting may benefit from a quick pass after import."
     ],
     "faq": [
       {
-        "question": "Can I pick only some recipes from Notion?",
-        "answer": "Yes. The Notion flow lets you browse database entries and import selected recipes."
+        "question": "Can I pick only some recipes from my Notion database?",
+        "answer": "Yes. The Notion import flow lists your database entries and lets you select exactly which recipe pages to import—you never have to dump an entire workspace."
+      },
+      {
+        "question": "Why move recipes from Notion to a dedicated recipe app?",
+        "answer": "Notion is flexible for notes, but tedious in the kitchen: scaling servings, merging ingredients across a week's meals into a grocery list, and importing social videos all require manual formulas or maintenance in Notion."
+      },
+      {
+        "question": "Does importing modify or delete my original Notion pages?",
+        "answer": "No. TasteBuddy reads your selected Notion pages to create copies inside your TasteBuddy cookbook; your original Notion database stays untouched."
+      },
+      {
+        "question": "What happens to ingredients and cooking steps after import?",
+        "answer": "TasteBuddy structures your Notion recipe content into clean ingredients and steps so you can check off items while cooking, scale servings, and generate shopping lists."
       }
     ],
     "proof_points": [
-      "TasteBuddy includes a dedicated Notion import flow.",
-      "Notion import supports database selection and batch import."
-    ]
+      "Built-in Notion database connector with selective batch import—no CSV wrangling needed.",
+      "Replaces brittle Notion templates with native serving scaling, step-by-step cooking mode, and shared shopping lists.",
+      "Works alongside URL, TikTok, Instagram, YouTube, and screenshot imports in one cookbook."
+    ],
+    "seo_title": "Import Recipes From Notion to TasteBuddy | TasteBuddy"
   },
   {
     "slug": "notion",
     "locale": "de",
     "title": "Rezepte aus Notion importieren",
-    "description": "Übernehmen Sie Rezeptnotizen aus einer Notion-Datenbank in TasteBuddy, damit sie leichter durchsuchbar, planbar und kochbar werden.",
+    "description": "Rezepte aus deiner Notion-Datenbank nach TasteBuddy übernehmen: gezielt Seiten auswählen und Wochenplan, Skalierung sowie Einkaufsliste nutzen.",
     "primary_keyword": "rezepte aus notion importieren",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -231,37 +496,52 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/lib/i18n/en.i18n.json"
     ],
     "claims": [
-      "TasteBuddy unterstützt den Import aus Notion-Datenbanken.",
-      "Der Import-Flow basiert auf Datenbankauswahl und gezieltem Import."
+      "TasteBuddy bietet einen eigenen Notion-Import mit Datenbankauswahl und gezieltem Batch-Import.",
+      "Nach dem Wechsel stehen Portionsumrechnung, Kochmodus, Wochenplan und automatische Einkaufslisten bereit."
     ],
     "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-04-10",
+    "last_reviewed_at": "2026-12-06",
     "source_name": "Notion",
     "supported_workflows": [
-      "Notion-Integrationstoken verbinden",
-      "Rezeptdatenbank auswählen",
-      "Ausgewählte Rezepte in TasteBuddy importieren"
+      "Erstelle einen Notion-Integrationstoken und gib deine Rezeptdatenbank für diese Integration frei.",
+      "Verbinde den Token in TasteBuddy und wähle die gewünschte Rezeptdatenbank aus.",
+      "Markiere entweder alle Einträge oder nur ausgewählte Rezeptseiten für den Umzug.",
+      "Importiere die Auswahl per Batch-Import in strukturierte Rezeptkarten mit Wochenplan und Einkaufsliste."
     ],
     "limitations": [
-      "Rezepte müssen in einer zugreifbaren Notion-Datenbank liegen",
-      "Die Datenbankstruktur beeinflusst die Importqualität"
+      "Die Rezepte müssen in einer freigegebenen Notion-Datenbank liegen, auf die der Integrationstoken zugreifen darf.",
+      "Sehr freie Notizseiten ohne klare Trennung von Zutaten und Schritten können eine kurze Nachbearbeitung brauchen."
     ],
     "faq": [
       {
         "question": "Kann ich nur einzelne Notion-Rezepte importieren?",
-        "answer": "Ja. Der Notion-Flow erlaubt die Auswahl einzelner Rezeptseiten vor dem Import."
+        "answer": "Ja. Der Notion-Import zeigt Ihnen die Einträge Ihrer Datenbank an, sodass Sie gezielt einzelne Rezeptseiten auswählen können."
+      },
+      {
+        "question": "Warum lohnt sich der Wechsel von Notion zu einer Rezept-App?",
+        "answer": "In Notion fehlen im Küchenalltag native Funktionen wie Portions-Skalierung, automatische Einkaufslisten aus dem Wochenplan und schneller Import aus TikTok, Instagram oder Foodblogs."
+      },
+      {
+        "question": "Werden meine Seiten in Notion verändert oder gelöscht?",
+        "answer": "Nein. TasteBuddy liest Ihre ausgewählten Einträge nur aus und legt strukturierte Kopien in Ihrem TasteBuddy-Kochbuch an – Ihr Notion-Workspace bleibt unverändert."
+      },
+      {
+        "question": "Wie werden Zutaten und Zubereitungsschritte übernommen?",
+        "answer": "TasteBuddy strukturiert den Inhalt in übersichtliche Zutatenlisten und Schritte, damit Sie beim Kochen abhaken und direkt Einkaufslisten erstellen können."
       }
     ],
     "proof_points": [
-      "TasteBuddy besitzt einen dedizierten Notion-Import.",
-      "Der Import unterstützt Datenbankauswahl und Batch-Import."
-    ]
+      "Dedizierter Notion-Datenbank-Import mit Auswahl und Batch-Übernahme statt manuellem Kopieren.",
+      "Ersetzt aufwendige Notion-Vorlagen durch native Portionsumrechnung, Kochmodus und geteilte Einkaufslisten.",
+      "Kombiniert migrierte Notion-Rezepte mit neuen Importen aus Web, Social Media und Screenshots."
+    ],
+    "seo_title": "Rezepte aus Notion importieren | TasteBuddy"
   },
   {
     "slug": "obsidian",
     "locale": "en",
     "title": "Import Recipes From Obsidian",
-    "description": "Bring recipe markdown files from Obsidian into TasteBuddy when you want better search, planning, and cooking workflows than a notes folder can provide.",
+    "description": "Import recipe Markdown files from your Obsidian vault into TasteBuddy for fast ingredient search, serving scaling, meal planning, and grocery lists.",
     "primary_keyword": "import recipes from obsidian",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -269,37 +549,52 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/lib/i18n/en.i18n.json"
     ],
     "claims": [
-      "TasteBuddy supports importing recipe markdown files from an Obsidian vault.",
-      "The import flow is built around selecting folders and choosing recipe files."
+      "TasteBuddy includes a dedicated folder-based Obsidian Markdown import flow.",
+      "Imported Obsidian recipes gain native serving scaling, kitchen-friendly cooking views, weekly meal planning, and shared household shopping lists."
     ],
     "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-04-10",
+    "last_reviewed_at": "2026-12-06",
     "source_name": "Obsidian",
     "supported_workflows": [
-      "Choose a folder from your vault",
-      "Select the markdown files that contain recipes",
-      "Import the selected files into TasteBuddy"
+      "Open the Obsidian import flow in TasteBuddy and select the specific folder inside your vault that stores recipes.",
+      "Review the detected Markdown (.md) files and choose which recipes you want to bring into TasteBuddy.",
+      "Run a batch import to convert Markdown headings, ingredient bullets, and steps into clean recipe cards.",
+      "Keep cooking from mobile or web with instant scaling, weekly meal plans, and household grocery lists."
     ],
     "limitations": [
-      "Best results depend on recipe-like markdown structure",
-      "Non-recipe notes may still need cleanup after import"
+      "Markdown files with clear ingredient lists and step headings parse most cleanly.",
+      "General notes or heavily customized Dataview snippets may need minor cleanup after import."
     ],
     "faq": [
       {
-        "question": "Do I have to import the entire vault?",
-        "answer": "No. The Obsidian import flow is folder-based and lets you choose the recipe files you want."
+        "question": "Do I have to import my entire Obsidian vault?",
+        "answer": "No. The Obsidian import flow is folder-based and lets you cherry-pick only the Markdown recipe files you want to move."
+      },
+      {
+        "question": "Why use TasteBuddy alongside or instead of Obsidian for recipes?",
+        "answer": "Obsidian is great for plain-text knowledge management, but cooking from Markdown on a phone is clunky—especially when you want serving scaling, shared household grocery lists, or one-tap imports from TikTok, Instagram, and food blogs."
+      },
+      {
+        "question": "Does TasteBuddy change my local Obsidian Markdown files?",
+        "answer": "No. Importing is read-only on your vault—your local Markdown files remain untouched as your plain-text archive."
+      },
+      {
+        "question": "Can I connect TasteBuddy with AI tools like Claude as well?",
+        "answer": "Yes. TasteBuddy offers an official Claude MCP connector and developer API, so power users who love Obsidian's workflow can still query and plan their recipes with AI."
       }
     ],
     "proof_points": [
-      "TasteBuddy includes a dedicated Obsidian import flow.",
-      "The import flow supports folder selection and batch import."
-    ]
+      "Folder-based Obsidian Markdown batch importer—no manual copy-pasting or custom scripts required.",
+      "Read-only import keeps your local Obsidian vault intact while giving your household a real kitchen app.",
+      "Pairs smoothly with TasteBuddy's Claude connector and MCP developer preview for power users."
+    ],
+    "seo_title": "Import Recipes From Obsidian Vaults | TasteBuddy"
   },
   {
     "slug": "obsidian",
     "locale": "de",
     "title": "Rezepte aus Obsidian importieren",
-    "description": "Übernehmen Sie Rezept-Markdown-Dateien aus Obsidian in TasteBuddy, wenn eine Notizsammlung allein nicht mehr für Suche, Planung und Kochen reicht.",
+    "description": "Rezept-Markdown-Dateien aus deinem Obsidian Vault in TasteBuddy importieren: für Zutatensuche, Portionsumrechnung, Wochenplan und Einkaufsliste.",
     "primary_keyword": "rezepte aus obsidian importieren",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -307,30 +602,45 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/lib/i18n/en.i18n.json"
     ],
     "claims": [
-      "TasteBuddy unterstützt den Import von Rezept-Markdown-Dateien aus einem Obsidian Vault.",
-      "Der Flow basiert auf Ordnerauswahl und Dateiauswahl."
+      "TasteBuddy bietet einen ordnerbasierten Import für Rezept-Markdown-Dateien aus Obsidian Vaults.",
+      "Importierte Rezepte profitieren von Portionsumrechnung, Kochmodus, Wochenplan und geteilten Einkaufslisten."
     ],
     "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-04-10",
+    "last_reviewed_at": "2026-12-06",
     "source_name": "Obsidian",
     "supported_workflows": [
-      "Ordner aus dem Vault auswählen",
-      "Markdown-Dateien mit Rezepten markieren",
-      "Die ausgewählten Dateien in TasteBuddy importieren"
+      "Wähle im Obsidian-Import von TasteBuddy gezielt den Rezept-Ordner aus deinem Vault aus.",
+      "Prüfe die gefundenen Markdown-Dateien (.md) und markiere die gewünschten Rezepte.",
+      "Starte den Batch-Import, um Überschriften, Zutatenlisten und Zubereitungsschritte als Rezeptkarten zu übernehmen.",
+      "Nutze die importierten Rezepte am Smartphone oder im Web für Wochenplan und gemeinsame Einkaufslisten."
     ],
     "limitations": [
-      "Beste Ergebnisse mit klar strukturierten Rezept-Notizen",
-      "Nicht-Rezept-Notizen können Nacharbeit brauchen"
+      "Klar gegliederte Markdown-Dateien mit Zutatenliste und Schritten liefern die saubersten Ergebnisse.",
+      "Allgemeine Notizen oder spezielle Dataview-Blöcke können nach dem Import kurze Anpassungen erfordern."
     ],
     "faq": [
       {
-        "question": "Muss ich den ganzen Vault importieren?",
-        "answer": "Nein. Der Obsidian-Import ist ordnerbasiert und erlaubt die Auswahl einzelner Rezeptdateien."
+        "question": "Muss ich meinen ganzen Obsidian Vault importieren?",
+        "answer": "Nein. Der Obsidian-Import ist ordnerbasiert und lässt Sie gezielt nur die Markdown-Dateien auswählen, die tatsächlich Rezepte enthalten."
+      },
+      {
+        "question": "Warum TasteBuddy statt oder neben Obsidian für Rezepte nutzen?",
+        "answer": "Obsidian ist stark für Wissensnotizen, beim Kochen am Handy fehlen aber native Portions-Skalierung, geteilte Einkaufslisten für den Haushalt und der direkte Import aus TikTok, Instagram und Foodblogs."
+      },
+      {
+        "question": "Werden meine lokalen Markdown-Dateien im Vault verändert?",
+        "answer": "Nein. Der Import liest die ausgewählten Dateien lediglich aus – Ihr Obsidian Vault bleibt unverändert erhalten."
+      },
+      {
+        "question": "Lässt sich TasteBuddy auch mit KI-Tools wie Claude verbinden?",
+        "answer": "Ja. Über den offiziellen TasteBuddy-Connector für Claude (MCP) können Power-User ihre Rezeptsammlung, den Wochenplan und die Einkaufsliste direkt im Chat nutzen."
       }
     ],
     "proof_points": [
-      "TasteBuddy besitzt einen dedizierten Obsidian-Import.",
-      "Der Flow unterstützt Ordnerauswahl und Batch-Import."
-    ]
+      "Ordnerbasierter Obsidian-Markdown-Import mit Dateiauswahl und Batch-Übernahme.",
+      "Lässt Ihren lokalen Vault unangetastet und macht Rezepte auf iOS, Android und im Web alltagstauglich.",
+      "Ideal kombinierbar mit dem TasteBuddy-Connector für Claude und dem MCP-Setup."
+    ],
+    "seo_title": "Rezepte aus Obsidian importieren | TasteBuddy"
   }
 ]

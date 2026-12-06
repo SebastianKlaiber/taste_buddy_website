@@ -20,7 +20,15 @@ const description =
   "Read TasteBuddy cooking tips, recipe organization strategies, meal planning guides, and product updates.";
 ---
 
-<Layout title="TasteBuddy Blog - Cooking Tips & Recipe Organization" description={description}>
+<Layout
+  title="TasteBuddy Blog - Cooking Tips & Recipe Organization"
+  description={description}
+  alternates={{
+    en: "https://taste-buddy.app/en/blog/",
+    de: "https://taste-buddy.app/de/blog/",
+    "x-default": "https://taste-buddy.app/en/blog/",
+  }}
+>
   <Main>
     <!-- Language Switcher -->
     <div class="absolute top-6 right-6 z-10">

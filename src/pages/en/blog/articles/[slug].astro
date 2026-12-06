@@ -2,6 +2,12 @@
 import Layout from '../../../../layouts/Layout.astro';
 import Main from '../../../../components/Main.astro';
 import { getArticleAlternates, listArticles } from '../../../../lib/marketing/articles';
+import { SITE_URL } from '../../../../lib/marketing/app-links';
+import {
+  DEFAULT_ARTICLE_IMAGE,
+  TASTE_BUDDY_PUBLISHER,
+  buildBreadcrumbSchema,
+} from '../../../../lib/marketing/schema';
 
 export const prerender = true;
 
@@ -14,27 +20,40 @@ export function getStaticPaths() {
 
 const { article } = Astro.props;
 const { frontmatter, Content, slug } = article;
+const pagePath = `/en/blog/articles/${slug}/`;
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: frontmatter.title,
   description: frontmatter.description,
+  image: DEFAULT_ARTICLE_IMAGE,
   datePublished: frontmatter.date,
   dateModified: frontmatter.date,
   inLanguage: 'en',
+  url: `${SITE_URL}${pagePath}`,
+  mainEntityOfPage: `${SITE_URL}${pagePath}`,
   author: {
     '@type': 'Organization',
     name: frontmatter.author,
+    url: `${SITE_URL}/`,
   },
+  publisher: TASTE_BUDDY_PUBLISHER,
 };
+const breadcrumbStructuredData = buildBreadcrumbSchema([
+  { name: 'TasteBuddy', path: '/' },
+  { name: 'Blog', path: '/en/blog/' },
+  { name: frontmatter.title, path: pagePath },
+]);
 ---
 
 <Layout
   title={frontmatter.seo_title}
   description={frontmatter.description}
+  ogType="article"
   alternates={getArticleAlternates('en', slug)}
 >
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
   <Main>
     <article class="py-12 sm:py-16 lg:py-20">
       <div class="max-w-4xl mx-auto">

@@ -1,7 +1,12 @@
 ---
 import type { ComparisonRecord, Locale } from '../../lib/marketing/types';
-import { buildAlternates, getLocalizedPath } from '../../lib/marketing/app-links';
+import { SITE_URL, buildAlternates, getLocalizedPath } from '../../lib/marketing/app-links';
 import { findAlternativesForComparison } from '../../lib/marketing/content';
+import {
+  DEFAULT_ARTICLE_IMAGE,
+  TASTE_BUDDY_PUBLISHER,
+  buildBreadcrumbSchema,
+} from '../../lib/marketing/schema';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
@@ -53,21 +58,34 @@ const labels = {
   },
 } as const;
 
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@type': 'Article',
-  headline: record.title,
-  description: record.description,
-  inLanguage: locale,
-  dateModified: record.last_reviewed_at,
-  author: {
-    '@type': 'Organization',
-    name: 'TasteBuddy',
-  },
-};
-
 const pagePath =
   locale === 'de' ? `/de/comparisons/${record.slug}/` : `/comparisons/${record.slug}/`;
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: record.title,
+    description: record.description,
+    image: DEFAULT_ARTICLE_IMAGE,
+    inLanguage: locale,
+    datePublished: record.last_reviewed_at,
+    dateModified: record.last_reviewed_at,
+    url: `${SITE_URL}${pagePath}`,
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+    author: {
+      '@type': 'Organization',
+      name: 'TasteBuddy',
+      url: `${SITE_URL}/`,
+    },
+    publisher: TASTE_BUDDY_PUBLISHER,
+  },
+  buildBreadcrumbSchema([
+    { name: 'TasteBuddy', path: locale === 'de' ? '/de/' : '/' },
+    { name: locale === 'de' ? 'Alternativen' : 'Alternatives', path: locale === 'de' ? '/de/alternatives/' : '/alternatives/' },
+    { name: record.title, path: pagePath },
+  ]),
+];
 ---
 
 <Layout title={record.title} description={record.description} alternates={buildAlternates(pagePath)}>

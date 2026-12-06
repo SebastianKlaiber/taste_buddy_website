@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import Main from "../../components/Main.astro";
+import stats from "../../../content/stats.json";
 
 // Schema.org structured data for Software Application feature
 const structuredData = {
@@ -10,19 +11,27 @@ const structuredData = {
   "description": "Follow your favorite food blogs and recipe websites with RSS subscriptions in TasteBuddy. Never miss new recipes from your favorite food bloggers again.",
   "url": "https://taste-buddy.app/features/rss-recipe-subscriptions/",
   "isPartOf": {
-    "@type": "MobileApplication",
-    "name": "TasteBuddy",
-    "operatingSystem": "iOS, Android",
-    "applicationCategory": "LifestyleApplication",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "ratingCount": "2453"
-    }
+    "@id": "https://taste-buddy.app/#app"
   },
   "mainEntity": {
     "@type": "SoftwareApplication",
     "name": "TasteBuddy RSS Recipe Subscriptions",
+    "operatingSystem": "iOS, Android, Web",
+    "applicationCategory": "LifestyleApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    ...(stats.app_rating && {
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": stats.app_rating.rating_value,
+        "ratingCount": stats.app_rating.rating_count,
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }),
     "featureList": [
       "Follow unlimited recipe websites and food blogs",
       "Automatic new recipe notifications",
@@ -32,8 +41,7 @@ const structuredData = {
       "Background recipe monitoring",
       "Custom notification preferences",
       "Seamless integration with recipe collection"
-    ],
-    "screenshot": "/images/features/rss-subscriptions-screenshot.jpg"
+    ]
   }
 };
 
@@ -41,7 +49,7 @@ const description =
   "Follow favorite food blogs with RSS recipe subscriptions in TasteBuddy and import new recipes into your collection.";
 ---
 
-<Layout title="RSS Recipe Subscriptions - Follow Food Blogs Automatically | TasteBuddy" description={description}>
+<Layout title="RSS Recipe Subscriptions - Follow Food Blogs | TasteBuddy" description={description}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <Main>
@@ -347,10 +355,16 @@ const description =
                 <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
               </svg>
             </a>
-            <a href="/features/" class="px-8 py-4 bg-white/10 text-white font-semibold rounded-full hover:bg-white/20 transition-colors backdrop-blur-sm border border-white/20 inline-flex items-center justify-center">
-              See All Features
+            <a href="/feeds/recipe-websites-with-rss/" class="px-8 py-4 bg-white/10 text-white font-semibold rounded-full hover:bg-white/20 transition-colors backdrop-blur-sm border border-white/20 inline-flex items-center justify-center">
+              Browse Recipe RSS Feeds
+            </a>
+            <a href="/tools/rss-feed-detector/" class="px-8 py-4 bg-white/10 text-white font-semibold rounded-full hover:bg-white/20 transition-colors backdrop-blur-sm border border-white/20 inline-flex items-center justify-center">
+              Check Any Blog for RSS
             </a>
           </div>
+          <p class="mt-6 text-sm text-gray-400">
+            Looking for German food blogs? Browse <a href="/feeds/best-german-food-blogs-with-rss/" class="text-[#8FECA8] hover:underline">Best German Food Blogs With RSS</a> or view <a href="/features/" class="text-[#8FECA8] hover:underline">all TasteBuddy features</a>.
+          </p>
         </div>
       </section>
     </div>

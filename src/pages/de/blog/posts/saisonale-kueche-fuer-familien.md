@@ -1,9 +1,10 @@
 ---
 layout: "../../../../layouts/BlogPost.astro"
 title: "Saisonale Küche für Familien: Frische Ideen und einfache Rezepte durch das Jahr"
+seoTitle: "Saisonale Küche für Familien: Ideen & Rezepte | TasteBuddy"
 date: "2025-04-22"
 author: "TasteBuddy Team"
-description: "Entdecken Sie die Vorteile saisonaler Ernährung für Familien: besserer Geschmack, niedrigere Kosten und wertvolle Lernerfahrungen für Kinder. Mit einfachen Rezepten für jede Jahreszeit."
+description: "Saisonale Ernährung für Familien: besserer Geschmack, günstigere Einkäufe und einfache Rezepte für Frühling, Sommer, Herbst und Winter."
 ---
 
 Saisonal einkaufen heißt: knackiges Gemüse mit vollem Aroma, geringe Transportwege und ein spürbar kleinerer Einkaufs­bon. Gerade für Familien ist das eine Win‑win‑Situation: Kinder lernen, wie sich das Jahr "schmeckt", Eltern sparen Geld und die Umwelt freut sich.  

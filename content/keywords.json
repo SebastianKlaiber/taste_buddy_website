@@ -3,7 +3,7 @@
     "slug": "all-recipe",
     "locale": "en",
     "title": "Best App to Collect Recipes From Anywhere",
-    "description": "The best app to collect recipes from TikTok, Instagram, Pinterest, and food blogs: a criteria-based guide to recipe collection apps with one searchable place.",
+    "description": "Criteria-based guide to choosing the best app to collect recipes from TikTok, Instagram, YouTube, Pinterest, food blogs, and screenshots in one place.",
     "primary_keyword": "best app to collect recipes",
     "search_intent": "comparison",
     "page_type": "keyword_comparison",
@@ -12,27 +12,33 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/docs/website-wording-updates.md"
     ],
     "claims": [
-      "TasteBuddy imports recipes from websites and social media into one searchable collection.",
-      "TasteBuddy connects recipe saving with meal planning and shopping lists."
+      "TasteBuddy imports recipes from websites, TikTok, Instagram, YouTube, Pinterest, screenshots, handwritten cards, and notes into one searchable collection.",
+      "TasteBuddy connects saved recipes directly to weekly meal planning, shared household cookbooks, and consolidated shopping lists.",
+      "TasteBuddy syncs across iPhone, Android, and the web without requiring per-platform purchases."
     ],
     "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-10-19",
-    "hero": "If your recipes are spread across tabs, screenshots, and social saves, the best recipe collection app should do more than store links.",
+    "last_reviewed_at": "2026-12-06",
+    "hero": "If your recipes are spread across browser tabs, camera roll screenshots, and social saves, the best recipe collection app should capture every format and turn it into something you actually cook.",
     "decision_criteria": [
-      "Can it import from websites and social media without manual cleanup?",
-      "Can it turn saved recipes into a weekly plan and shopping list?",
-      "Can it keep your collection searchable across devices?"
+      "Can it import reliably from both food blogs and social video platforms (TikTok, Instagram, YouTube, Pinterest) without manual copy-pasting?",
+      "Does it also capture offline sources such as screenshots, cookbook photos, and handwritten family recipe cards?",
+      "Can you search your saved library by ingredient, tag, or cookbook in seconds when deciding what to cook?",
+      "Does it connect saved recipes directly to a weekly meal plan and an automatically grouped shopping list?",
+      "Does it sync cleanly across iOS, Android, and web for every device in your household?"
     ],
     "best_for_tastebuddy": [
-      "People who collect recipes from TikTok, Instagram, Pinterest, YouTube, and blogs",
-      "Home cooks who want saved recipes to become a real weekly plan"
+      "Home cooks who discover recipes across TikTok, Instagram, YouTube, Pinterest, and food blogs and want one clean recipe card format",
+      "Households mixing iPhone, Android, and web that want shared cookbooks, weekly meal planning, and grocery lists in one app",
+      "People moving away from scattered screenshots, browser bookmarks, and forgotten social folders into a searchable digital cookbook"
     ],
     "internal_links": [
       "/best/apps-to-save-recipes/",
-      "/alternatives/allrecipes/",
       "/import/tiktok/",
+      "/import/instagram/",
+      "/import/youtube/",
       "/import/pinterest/",
-      "/solutions/organize-saved-recipes/"
+      "/solutions/organize-saved-recipes/",
+      "/alternatives/allrecipes/"
     ],
     "seo_title": "Best App to Collect Recipes From Anywhere: Criteria Guide"
   },
@@ -40,7 +46,7 @@
     "slug": "recipe-planner",
     "locale": "en",
     "title": "Best Recipe Planner App for Saved Recipes",
-    "description": "A buyer's guide to recipe planner apps for home cooks who already save recipes and now need a faster way to plan dinners and generate grocery lists.",
+    "description": "Buyer's guide to recipe planner apps for home cooks who already save recipes and want a faster path to weekly meal plans and grocery lists.",
     "primary_keyword": "recipe planner app",
     "search_intent": "comparison",
     "page_type": "keyword_comparison",
@@ -49,97 +55,31 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/docs/prd/onboarding.md"
     ],
     "claims": [
-      "TasteBuddy includes weekly planning and shopping-list generation.",
-      "TasteBuddy helps users plan meals from recipes they already saved."
+      "TasteBuddy builds weekly meal plans directly from the recipes you already saved rather than forcing a fixed catalog.",
+      "TasteBuddy generates a merged shopping list from your planned meals so ingredients are ready before you shop.",
+      "TasteBuddy scales servings and keeps step-by-step cooking views clean on iOS, Android, and web."
     ],
     "cta_variant": "plan-from-saves",
-    "last_reviewed_at": "2026-04-10",
-    "hero": "The best meal-planning app for recipe collectors should shorten the gap between saving a recipe and actually cooking it.",
+    "last_reviewed_at": "2026-12-06",
+    "hero": "The best recipe planner app shortens the gap between saving a great recipe and getting dinner on the table—starting from the dishes your household actually wants to eat.",
     "decision_criteria": [
-      "Can it plan from recipes you already saved?",
-      "Can it generate a shopping list from the plan?",
-      "Can it support dietary preferences or planning constraints?"
+      "Can you plan the week using your own saved recipes from blogs, social media, and family cards instead of a locked meal-kit catalog?",
+      "Does selecting meals for the week automatically merge overlapping ingredients into one categorized shopping list?",
+      "Can you adjust serving counts on the fly and keep ingredient quantities in sync with your grocery list?",
+      "Does it share the weekly plan and shopping list across your household in real time on both iPhone and Android?"
     ],
     "best_for_tastebuddy": [
-      "People who already save recipes and want a weekly plan in the same workflow",
-      "Cooks who want planning and shopping in the same app"
+      "Home cooks who already have dozens of saved recipes and want a fast weekly dinner plan without retyping ingredients",
+      "Busy households that want recipe saving, weekly planning, and shared grocery shopping inside a single workflow",
+      "Cooks looking to cut weeknight decision fatigue and food waste by turning saved inspiration into a concrete plan"
     ],
     "internal_links": [
       "/best/apps-to-save-recipes/",
       "/solutions/recipe-app-with-shopping-list/",
+      "/solutions/decision-fatigue-cooking/",
       "/features/meal-planning/",
       "/guides/meal-planning-for-beginners/"
-    ]
-  },
-  {
-    "slug": "recipe",
-    "locale": "en",
-    "title": "Best Recipe Organizer App for Digital Recipe Collectors",
-    "description": "Compare recipe organizer apps based on import quality, searchability, meal-planning support, and how easily they turn saved inspiration into cook-ready recipes.",
-    "primary_keyword": "recipe app",
-    "search_intent": "comparison",
-    "page_type": "keyword_comparison",
-    "source_of_truth": [
-      "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/README.md",
-      "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/android/fastlane/metadata/android/en-US/full_description.txt"
     ],
-    "claims": [
-      "TasteBuddy supports recipe import from URLs, social posts, screenshots, and notes workflows.",
-      "TasteBuddy is built for organization, planning, and shopping instead of just browsing recipes."
-    ],
-    "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-04-10",
-    "hero": "A recipe app is only useful if it helps you find, plan, and cook the recipes you already save.",
-    "decision_criteria": [
-      "How well does it handle imported recipes from multiple sources?",
-      "How quickly can you find saved recipes later?",
-      "Does it support planning, shopping, and cooking workflows after import?"
-    ],
-    "best_for_tastebuddy": [
-      "Recipe collectors who want a clean, searchable system",
-      "People moving from bookmarks, screenshots, or social saves to a real recipe workflow"
-    ],
-    "internal_links": [
-      "/best/apps-to-save-recipes/",
-      "/guides/how-to-organize-recipes/",
-      "/comparisons/tastebuddy-vs-paprika/",
-      "/features/recipe-organizer/"
-    ]
-  },
-  {
-    "slug": "yummly-alternative",
-    "locale": "en",
-    "title": "Best Yummly Alternative for Former Users",
-    "description": "Yummly shut down in December 2024. Compare what former users need next: recipe saving, import, meal planning, shopping lists, and a private collection.",
-    "primary_keyword": "yummly alternative",
-    "search_intent": "comparison",
-    "page_type": "keyword_comparison",
-    "source_of_truth": [
-      "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/android/fastlane/metadata/android/en-US/full_description.txt",
-      "Live SERP review on 2026-04-27 confirmed current demand for Yummly replacement pages after shutdown."
-    ],
-    "claims": [
-      "TasteBuddy imports recipes from websites, social platforms, screenshots, and notes into one searchable collection.",
-      "TasteBuddy connects saved recipes with meal planning and shopping lists."
-    ],
-    "cta_variant": "shopping-from-plan",
-    "last_reviewed_at": "2026-04-27",
-    "hero": "Former Yummly users need a current home for saved recipes, not another dead-end discovery feed.",
-    "decision_criteria": [
-      "Can it rebuild a personal recipe collection after Yummly?",
-      "Can it save recipes from the open web and social platforms?",
-      "Can it turn saved recipes into meal plans and shopping lists?"
-    ],
-    "best_for_tastebuddy": [
-      "Former Yummly users who want an active replacement for saving and organizing recipes",
-      "Home cooks rebuilding a recipe library around planning and grocery shopping"
-    ],
-    "internal_links": [
-      "/best/apps-to-save-recipes/",
-      "/alternatives/yummly/",
-      "/comparisons/tastebuddy-vs-yummly/",
-      "/features/recipe-organizer/",
-      "/solutions/recipe-app-with-shopping-list/"
-    ]
+    "seo_title": "Best Recipe Planner App for Saved Recipes | TasteBuddy"
   }
 ]

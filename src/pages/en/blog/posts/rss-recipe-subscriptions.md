@@ -1,9 +1,10 @@
 ---
 layout: "../../../../layouts/BlogPost.astro"
 title: "Never Miss Another Recipe from Your Favorite Food Bloggers Again"
+seoTitle: "RSS Recipe Subscriptions: Follow Food Blogs | TasteBuddy"
 date: "2025-08-09"
 author: "TasteBuddy Team"
-description: "Introducing RSS Recipe Subscriptions in TasteBuddy - automatically discover new recipes from your favorite food blogs and cooking websites the moment they're published."
+description: "Follow your favorite food blogs with RSS Recipe Subscriptions in TasteBuddy and import new recipes into your collection the moment they publish."
 image: "/images/tastebuddy-app-screenshots.webp"
 ---
 

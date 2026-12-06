@@ -3,7 +3,7 @@
     "slug": "organize-saved-recipes",
     "locale": "en",
     "title": "How to Organize Saved Recipes Without Losing Them Again",
-    "description": "A practical system for turning recipe screenshots, bookmarks, TikTok saves, and blog links into one searchable recipe library.",
+    "description": "A practical system for turning recipe screenshots, browser bookmarks, TikTok saves, and blog links into one searchable digital cookbook.",
     "primary_keyword": "organize saved recipes",
     "search_intent": "problem_solution",
     "page_type": "solution",
@@ -12,21 +12,24 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/README.md"
     ],
     "claims": [
-      "TasteBuddy imports recipes from websites, social media, screenshots, and notes workflows.",
-      "TasteBuddy keeps recipes searchable in one place."
+      "TasteBuddy imports recipes from websites, TikTok, Instagram, YouTube, Pinterest, screenshots, handwritten cards, and notes into one uniform recipe card format.",
+      "Every saved recipe becomes searchable by title, ingredient, or cookbook across iPhone, Android, and the web.",
+      "Organized recipes feed directly into weekly meal planning and shared grocery lists so saved ideas actually get cooked."
     ],
     "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-04-10",
-    "problem": "Recipes are scattered across social saves, tabs, screenshots, and bookmarks.",
+    "last_reviewed_at": "2026-12-06",
+    "problem": "Most home cooks do not have a recipe shortage—they have a retrieval problem. Great dishes end up scattered across TikTok Favorites, Instagram Saved folders, browser bookmarks, camera-roll screenshots, and handwritten index cards, so when it is time to cook dinner you fall back to the same five meals.",
     "outcomes": [
-      "One searchable recipe collection",
-      "Less duplicate saving",
-      "Faster planning and cooking"
+      "One searchable cookbook where social videos, food blogs, screenshots, and family cards share the same clean layout",
+      "Instant retrieval by ingredient or cookbook instead of scrolling through hundreds of unlabelled screenshots and bookmarks",
+      "A direct bridge from saved recipes to weekly meal plans and automatically merged household shopping lists"
     ],
     "steps": [
-      "Capture recipes from every source into one system.",
-      "Tag or group recipes by the way you actually cook.",
-      "Use the saved collection as the base for planning and shopping."
+      "Pick one single capture inbox: send every new TikTok, Instagram Reel, YouTube video, Pinterest Pin, or blog link straight into TasteBuddy instead of platform-specific bookmark folders.",
+      "Convert existing screenshots and handwritten family recipe cards into editable text so offline favorites sit beside web recipes.",
+      "Group recipes into 4–6 practical cookbooks based on how you actually decide dinner—such as Weeknight 25-Min, Batch & Meal Prep, Vegetarian, and Guests—rather than rigid taxonomy trees.",
+      "Review and prune after cooking: tag dishes your household loved and delete uninspiring saves so your library stays trustworthy.",
+      "Pull 3–5 recipes from your organized library each weekend into a weekly meal plan and generate one shared shopping list."
     ]
   },
   {
@@ -42,21 +45,24 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/README.md"
     ],
     "claims": [
-      "TasteBuddy importiert Rezepte aus Websites, Social Media, Screenshots und Notes-Workflows.",
-      "TasteBuddy hält Rezepte an einem Ort durchsuchbar."
+      "TasteBuddy importiert Rezepte aus Websites, TikTok, Instagram, YouTube, Pinterest, Screenshots, handgeschriebenen Karten und Notizen in ein einheitliches Format.",
+      "Jedes gespeicherte Rezept ist nach Titel, Zutat oder Kochbuch auf iPhone, Android und im Web sofort durchsuchbar.",
+      "Eine geordnete Sammlung bildet die direkte Basis für Wochenpläne und gemeinsame Einkaufslisten."
     ],
     "cta_variant": "organize-recipes",
-    "last_reviewed_at": "2026-10-19",
-    "problem": "Rezepte liegen verteilt in Social Saves, Tabs, Screenshots und Bookmarks.",
+    "last_reviewed_at": "2026-12-06",
+    "problem": "Die meisten Hobbyköche haben keinen Mangel an Ideen, sondern ein Wiederfinde-Problem. Gute Gerichte verteilen sich auf TikTok-Favoriten, Instagram-Ordner, Browser-Lesezeichen, Screenshots in der Fotogalerie und Zettel in der Küche – am Abend landet man dann doch wieder bei denselben fünf Gerichten.",
     "outcomes": [
-      "Eine durchsuchbare Rezeptsammlung",
-      "Weniger doppelte Saves",
-      "Schnellere Planung und Kochroutine"
+      "Eine zentrale, durchsuchbare Rezeptsammlung für Social-Videos, Foodblogs, Screenshots und Familienrezepte",
+      "Schnelles Finden nach Zutaten oder Anlass statt endlosem Scrollen durch unsortierte Screenshots und Tabs",
+      "Direkte Verbindung von gespeicherten Rezepten zu Wochenplan und gemeinsamer Einkaufsliste"
     ],
     "steps": [
-      "Rezeptquellen in ein einziges System übernehmen.",
-      "Rezepte so gruppieren, wie Sie wirklich kochen.",
-      "Die Sammlung als Basis für Planung und Einkauf nutzen."
+      "Legen Sie einen einzigen Sammelort fest: Teilen Sie jeden neuen Link aus TikTok, Instagram, YouTube, Pinterest oder Foodblogs direkt an TasteBuddy statt in getrennte App-Ordner.",
+      "Übernehmen Sie bestehende Screenshots und abfotografierte Familienrezepte als bearbeitbare Rezeptkarten, damit alles an einem Ort liegt.",
+      "Ordnen Sie Rezepte in 4 bis 6 alltagsnahe Kochbücher (z. B. Feierabend unter 30 Min., Meal Prep, Vegetarisch, Gäste) statt in zu tiefe Ordnerstrukturen.",
+      "Pflegen Sie die Sammlung nach dem Kochen: Markieren Sie Favoriten und löschen Sie Rezepte, die Sie doch nicht mehr kochen möchten.",
+      "Wählen Sie am Wochenende 3 bis 5 Gerichte direkt aus Ihrer Sammlung für den Wochenplan und erzeugen Sie daraus eine Einkaufsliste."
     ],
     "seo_title": "Rezepte organisieren: Gespeicherte Rezepte ordnen | TasteBuddy"
   },
@@ -64,7 +70,7 @@
     "slug": "recipe-app-with-shopping-list",
     "locale": "en",
     "title": "Why a Recipe App With a Shopping List Changes the Workflow",
-    "description": "A recipe organizer is much more useful when it can turn planned meals into a grocery list you can actually shop from.",
+    "description": "Turn saved recipes and weekly meal plans into one merged grocery list automatically—fewer forgotten ingredients, less food waste, and faster shopping.",
     "primary_keyword": "recipe app with shopping list",
     "search_intent": "problem_solution",
     "page_type": "solution",
@@ -73,28 +79,32 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/docs/prd/onboarding.md"
     ],
     "claims": [
-      "TasteBuddy generates shopping lists from your meal plan.",
-      "TasteBuddy links recipe saving, planning, and shopping."
+      "TasteBuddy generates a consolidated shopping list directly from selected recipes or your weekly meal plan.",
+      "Household members can view and check off items together across iOS, Android, and the web.",
+      "Scaling servings on a recipe updates ingredient quantities before they land on your grocery list."
     ],
     "cta_variant": "shopping-from-plan",
-    "last_reviewed_at": "2026-04-10",
-    "problem": "Saved recipes do not help much if shopping is still manual and fragmented.",
+    "last_reviewed_at": "2026-12-06",
+    "problem": "Saving great recipes does not help on a busy Tuesday if you still have to copy ingredients by hand into a separate notes app. Manual transcription leads to missed spices, duplicate produce, and last-minute supermarket detours.",
     "outcomes": [
-      "Fewer forgotten ingredients",
-      "Less back-and-forth during grocery runs",
-      "A shorter path from saved recipe to cooked meal"
+      "Zero manual copying between recipe cards and a separate grocery notes app",
+      "Fewer forgotten ingredients and less food waste thanks to scaled, combined quantities across the week's meals",
+      "Real-time shared household shopping lists so anyone can pick up groceries without texting back and forth"
     ],
     "steps": [
-      "Save recipes into a personal collection.",
-      "Choose the recipes you want this week.",
-      "Generate one shopping list from the final plan."
-    ]
+      "Collect your go-to meals from blogs, social videos, and screenshots in one structured TasteBuddy cookbook.",
+      "Pick the 3–5 recipes you want to cook this week and adjust serving counts for guests or leftovers.",
+      "Send the planned meals to your TasteBuddy shopping list in one tap so overlapping ingredients are ready together.",
+      "Remove pantry staples you already have at home before heading to the store.",
+      "Share the live list with your household so checked-off items sync instantly on iPhone and Android."
+    ],
+    "seo_title": "Recipe App With Shopping List & Meal Planner | TasteBuddy"
   },
   {
     "slug": "recipe-app-with-shopping-list",
     "locale": "de",
     "title": "Warum eine Rezept-App mit Einkaufsliste den Unterschied macht",
-    "description": "Eine Rezept-App ist deutlich nützlicher, wenn sie aus geplanten Mahlzeiten direkt eine alltagstaugliche Einkaufsliste macht.",
+    "description": "Rezept-App mit Einkaufsliste: Geplante Gerichte direkt in eine gemeinsame Einkaufsliste verwandeln – weniger vergessene Zutaten, weniger Stress.",
     "primary_keyword": "rezept app mit einkaufsliste",
     "search_intent": "problem_solution",
     "page_type": "solution",
@@ -103,28 +113,32 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/docs/prd/onboarding.md"
     ],
     "claims": [
-      "TasteBuddy erzeugt Einkaufslisten aus dem Wochenplan.",
-      "TasteBuddy verbindet Speichern, Planen und Einkaufen."
+      "TasteBuddy erzeugt aus ausgewählten Rezepten oder dem gesamten Wochenplan automatisch eine übersichtliche Einkaufsliste.",
+      "Haushaltsmitglieder haken Artikel gemeinsam in Echtzeit auf iPhone, Android und im Web ab.",
+      "Portionsänderungen passen die Zutatenmengen an, bevor sie auf der Einkaufsliste landen."
     ],
     "cta_variant": "shopping-from-plan",
-    "last_reviewed_at": "2026-04-10",
-    "problem": "Gespeicherte Rezepte helfen wenig, wenn der Einkauf weiterhin manuell und chaotisch bleibt.",
+    "last_reviewed_at": "2026-12-06",
+    "problem": "Gespeicherte Rezepte helfen im Alltag wenig, wenn Sie jede Zutat noch von Hand auf Zettel oder in eine separate Notiz-App übertragen müssen. Dabei gehen Gewürze unter, Gemüse wird doppelt gekauft und der Wocheneinkauf dauert unnötig lange.",
     "outcomes": [
-      "Weniger vergessene Zutaten",
-      "Weniger Hin und Her beim Einkauf",
-      "Kürzerer Weg vom Save zum gekochten Gericht"
+      "Kein manuelles Abschreiben mehr zwischen Rezeptkarte und Einkaufszettel",
+      "Weniger vergessene Zutaten und weniger Lebensmittelverschwendung durch sauber skalierte Mengen",
+      "Gemeinsame Haushalts-Einkaufsliste in Echtzeit auf iOS und Android ohne ständiges Nachfragen"
     ],
     "steps": [
-      "Rezepte in einer persönlichen Sammlung speichern.",
-      "Die Rezepte für diese Woche auswählen.",
-      "Eine gemeinsame Einkaufsliste aus dem Plan erzeugen."
-    ]
+      "Speichern Sie Ihre Lieblingsrezepte aus Blogs, Social Media und Screenshots strukturiert in TasteBuddy.",
+      "Wählen Sie 3 bis 5 Gerichte für die kommende Woche aus und passen Sie die Portionszahl bei Bedarf an.",
+      "Übernehmen Sie alle Zutaten aus dem Wochenplan mit einem Tipp auf Ihre Einkaufsliste.",
+      "Streichen Sie Vorräte, die bereits in Küche oder Kühlschrank vorhanden sind, kurz ab.",
+      "Teilen Sie die Liste im Haushalt, damit jeder Einkauf synchron auf iPhone und Android abgehakt wird."
+    ],
+    "seo_title": "Rezept-App mit Einkaufsliste & Wochenplan | TasteBuddy"
   },
   {
     "slug": "decision-fatigue-cooking",
     "locale": "en",
     "title": "How to Beat Decision Fatigue Around Dinner",
-    "description": "A practical approach to reducing the daily mental load of figuring out what to cook using saved recipes, weekly planning, and repeatable defaults.",
+    "description": "Reduce daily dinner stress with a simple workflow: curate cookable saved recipes, set repeatable weekly defaults, and shop once from your plan.",
     "primary_keyword": "decision fatigue cooking",
     "search_intent": "problem_solution",
     "page_type": "solution",
@@ -133,28 +147,32 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/docs/tiktok_strategy.md"
     ],
     "claims": [
-      "TasteBuddy supports weekly planning from your saved recipes.",
-      "TasteBuddy reduces the gap between inspiration and execution."
+      "TasteBuddy turns your saved recipes into a low-friction weekly dinner plan before the workweek begins.",
+      "Searching your own collection by ingredient helps you cook what is already in the fridge without starting from scratch.",
+      "Connecting your plan to a shopping list removes last-minute grocery friction at 6 PM."
     ],
     "cta_variant": "plan-from-saves",
-    "last_reviewed_at": "2026-04-10",
-    "problem": "You save plenty of recipes but still do not know what to cook tonight.",
+    "last_reviewed_at": "2026-12-06",
+    "problem": "After a full workday, deciding 'what is for dinner?' every single evening drains willpower—even when you have dozens of recipes saved across social apps. Without a short list of ready-to-cook options and ingredients already at home, takeout wins by default.",
     "outcomes": [
-      "Less weekday stress",
-      "More repeatable planning habits",
-      "Better use of recipes you already saved"
+      "Calmer weeknights because dinner is already decided and ingredients are already in the kitchen",
+      "Repeatable weekly anchor nights (pasta night, sheet-pan night, soup/bowl night) that cut planning to 10 minutes",
+      "Higher follow-through on the recipes you actually wanted to try instead of endless scrolling at 6 PM"
     ],
     "steps": [
-      "Collect the recipes you are actually willing to cook.",
-      "Plan a small set of dinners before the week starts.",
-      "Use the shopping list to remove last-minute friction."
-    ]
+      "Separate aspiration from reality: build a dedicated 'Weeknight Staples' cookbook of 15–20 reliable recipes under 30 minutes.",
+      "Plan just 3–4 dinners before Monday starts—leaving room for leftovers, spontaneous meals, or eating out.",
+      "Include at most one brand-new recipe per week so cooking feels exciting without adding midweek stress.",
+      "Generate one combined grocery list from your weekly plan so every needed ingredient is waiting in the fridge.",
+      "Search your saved recipes by leftover ingredients midweek whenever plans shift unexpectedly."
+    ],
+    "seo_title": "How to Beat Cooking Decision Fatigue | TasteBuddy"
   },
   {
     "slug": "decision-fatigue-cooking",
     "locale": "de",
     "title": "Weniger Entscheidungsstress beim Kochen",
-    "description": "Ein praktischer Ansatz gegen täglichen Dinner-Stress mit gespeicherten Rezepten, Wochenplanung und wiederholbaren Routinen.",
+    "description": "Täglichen Abendessen-Stress reduzieren: erprobte Rezepte sammeln, feste Wochenroutinen nutzen und einmal gezielt nach Wochenplan einkaufen.",
     "primary_keyword": "entscheidungsmüdigkeit kochen",
     "search_intent": "problem_solution",
     "page_type": "solution",
@@ -163,21 +181,25 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/docs/tiktok_strategy.md"
     ],
     "claims": [
-      "TasteBuddy unterstützt Wochenplanung aus gespeicherten Rezepten.",
-      "TasteBuddy verringert die Lücke zwischen Inspiration und Umsetzung."
+      "TasteBuddy macht aus gespeicherten Rezepten vor Wochenstart einen entspannten Wochenplan.",
+      "Die Zutatensuche zeigt sofort, welche gespeicherten Gerichte zu vorhandenen Vorräten passen.",
+      "Die automatische Einkaufsliste verhindert Stress und spontane Notkäufe um 18 Uhr."
     ],
     "cta_variant": "plan-from-saves",
-    "last_reviewed_at": "2026-04-10",
-    "problem": "Sie speichern viele Rezepte und wissen trotzdem abends nicht, was Sie kochen sollen.",
+    "last_reviewed_at": "2026-12-06",
+    "problem": "Nach einem langen Arbeitstag jeden Abend neu zu entscheiden, was auf den Tisch kommt, kostet enorm viel Energie – selbst wenn Dutzende Rezepte irgendwo gespeichert sind. Ohne klare Vorauswahl und passende Zutaten im Kühlschrank gewinnt am Ende oft der Lieferdienst.",
     "outcomes": [
-      "Weniger Alltagsstress",
-      "Stabilere Planungsroutinen",
-      "Mehr Nutzung der bereits gespeicherten Rezepte"
+      "Entspanntere Feierabende, weil das Gericht feststeht und alle Zutaten schon zu Hause sind",
+      "Wiederholbare Wochen-Anker (Pasta-Tag, Blechgericht, schnelle Bowl), die Planung auf 10 Minuten verkürzen",
+      "Mehr Freude an gespeicherten Rezept-Ideen statt planlosem Scrollen kurz vor dem Abendessen"
     ],
     "steps": [
-      "Nur die Rezepte sammeln, die Sie wirklich kochen würden.",
-      "Vor Wochenstart ein kleines Dinner-Set planen.",
-      "Mit der Einkaufsliste letzte Reibung entfernen."
-    ]
+      "Legen Sie ein Kochbuch 'Schnelle Feierabendküche' mit 15 bis 20 erprobten Gerichten unter 30 Minuten an.",
+      "Planen Sie vor Montag bewusst nur 3 bis 4 Abendessen – so bleibt genug Spielraum für Reste oder spontane Pläne.",
+      "Nehmen Sie maximal ein völlig neues Rezept pro Woche auf, damit der Alltag entspannt bleibt.",
+      "Erstellen Sie direkt aus dem Plan eine Einkaufsliste, damit abends keine Zutat fehlt.",
+      "Nutzen Sie die Zutatensuche in Ihrer Sammlung, um übrig gebliebenes Gemüse spontan sinnvoll zu verwerten."
+    ],
+    "seo_title": "Weniger Entscheidungsstress beim Kochen | TasteBuddy"
   }
 ]

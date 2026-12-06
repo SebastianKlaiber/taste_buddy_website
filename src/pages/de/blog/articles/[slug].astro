@@ -2,6 +2,12 @@
 import Layout from '../../../../layouts/Layout.astro';
 import Main from '../../../../components/Main.astro';
 import { getArticleAlternates, listArticles } from '../../../../lib/marketing/articles';
+import { SITE_URL } from '../../../../lib/marketing/app-links';
+import {
+  DEFAULT_ARTICLE_IMAGE,
+  TASTE_BUDDY_PUBLISHER,
+  buildBreadcrumbSchema,
+} from '../../../../lib/marketing/schema';
 
 export const prerender = true;
 
@@ -14,27 +20,40 @@ export function getStaticPaths() {
 
 const { article } = Astro.props;
 const { frontmatter, Content, slug } = article;
+const pagePath = `/de/blog/articles/${slug}/`;
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: frontmatter.title,
   description: frontmatter.description,
+  image: DEFAULT_ARTICLE_IMAGE,
   datePublished: frontmatter.date,
   dateModified: frontmatter.date,
   inLanguage: 'de',
+  url: `${SITE_URL}${pagePath}`,
+  mainEntityOfPage: `${SITE_URL}${pagePath}`,
   author: {
     '@type': 'Organization',
     name: frontmatter.author,
+    url: `${SITE_URL}/`,
   },
+  publisher: TASTE_BUDDY_PUBLISHER,
 };
+const breadcrumbStructuredData = buildBreadcrumbSchema([
+  { name: 'TasteBuddy', path: '/de/' },
+  { name: 'Blog', path: '/de/blog/' },
+  { name: frontmatter.title, path: pagePath },
+]);
 ---
 
 <Layout
   title={frontmatter.seo_title}
   description={frontmatter.description}
+  ogType="article"
   alternates={getArticleAlternates('de', slug)}
 >
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
   <Main>
     <article class="py-12 sm:py-16 lg:py-20">
       <div class="max-w-4xl mx-auto">
@@ -53,7 +72,7 @@ const structuredData = {
         </div>
 
         <section class="mt-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
-          <h2 class="mb-4 text-2xl font-semibold text-white">Gepruefte Quellen</h2>
+          <h2 class="mb-4 text-2xl font-semibold text-white">Geprüfte Quellen</h2>
           <ul class="space-y-2 text-gray-300">
             {frontmatter.source_refs.map((item: string) => (
               <li>{item}</li>

@@ -38,8 +38,15 @@ Name note: "TasteBuddy" here always means the recipe saver and organizer app at 
 - Android app: https://play.google.com/store/apps/details?id=app.tastebuddy
 - Recipe organizer feature: https://taste-buddy.app/features/recipe-organizer/
 - Meal planning feature: https://taste-buddy.app/features/meal-planning/
+- RSS recipe subscriptions: https://taste-buddy.app/features/rss-recipe-subscriptions/
+- TasteBuddy for Claude (MCP connector): https://taste-buddy.app/claude/
 - Developer preview: Recipe API and MCP: https://taste-buddy.app/developers/api/
-- Yummly alternative: https://taste-buddy.app/best-yummly-alternative-app/
+- Import from TikTok: https://taste-buddy.app/import/tiktok/ (German: https://taste-buddy.app/de/import/tiktok/)
+- Import from Instagram: https://taste-buddy.app/import/instagram/ (German: https://taste-buddy.app/de/import/instagram/)
+- Import from YouTube: https://taste-buddy.app/import/youtube/ (German: https://taste-buddy.app/de/import/youtube/)
+- Import from Pinterest: https://taste-buddy.app/import/pinterest/ (German: https://taste-buddy.app/de/import/pinterest/)
+- Import from Notion: https://taste-buddy.app/import/notion/ (German: https://taste-buddy.app/de/import/notion/)
+- Import from Obsidian: https://taste-buddy.app/import/obsidian/ (German: https://taste-buddy.app/de/import/obsidian/)
 - TasteBuddy vs Paprika: https://taste-buddy.app/comparisons/tastebuddy-vs-paprika/
 - TasteBuddy vs Allrecipes: https://taste-buddy.app/comparisons/tastebuddy-vs-allrecipes/
 - TasteBuddy vs AnyList: https://taste-buddy.app/comparisons/tastebuddy-vs-anylist/

@@ -1,12 +1,55 @@
 ---
 import Layout from "./Layout.astro";
 import Main from "../components/Main.astro";
+import { SITE_URL } from "../lib/marketing/app-links";
+import {
+  DEFAULT_ARTICLE_IMAGE,
+  TASTE_BUDDY_PUBLISHER,
+  buildBreadcrumbSchema,
+} from "../lib/marketing/schema";
 
 const { frontmatter } = Astro.props;
-const { title, seoTitle, description, date, author, image } = frontmatter;
+const { title, seoTitle, description, date, author, image, alternates } = frontmatter;
+const isGerman = Astro.url.pathname.startsWith('/de/');
+const canonicalPath = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const resolvedImage = image ? `${SITE_URL}${image}` : DEFAULT_ARTICLE_IMAGE;
+
+const blogPostingStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: title,
+  description,
+  image: resolvedImage,
+  datePublished: date,
+  dateModified: date,
+  inLanguage: isGerman ? "de" : "en",
+  url: `${SITE_URL}${canonicalPath}`,
+  mainEntityOfPage: `${SITE_URL}${canonicalPath}`,
+  author: {
+    "@type": "Organization",
+    name: author || "TasteBuddy",
+    url: `${SITE_URL}/`,
+  },
+  publisher: TASTE_BUDDY_PUBLISHER,
+};
+
+const breadcrumbStructuredData = buildBreadcrumbSchema([
+  { name: "TasteBuddy", path: isGerman ? "/de/" : "/" },
+  { name: "Blog", path: isGerman ? "/de/blog/" : "/en/blog/" },
+  { name: title, path: canonicalPath },
+]);
 ---
 
-<Layout title={seoTitle ?? title} description={description}>
+<Layout
+  title={seoTitle ?? title}
+  description={description}
+  socialImage={resolvedImage}
+  socialImageAlt={title}
+  ogType="article"
+  alternates={alternates ?? null}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(blogPostingStructuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
   <Main>
     <article class="py-12 sm:py-16 lg:py-20">
       <div class="max-w-4xl mx-auto">
@@ -15,6 +58,10 @@ const { title, seoTitle, description, date, author, image } = frontmatter;
             <img 
               src={image} 
               alt={title}
+              width="1200"
+              height="800"
+              loading="eager"
+              decoding="async"
               class="w-full h-auto object-contain aspect-[3/2]"
             />
           </div>

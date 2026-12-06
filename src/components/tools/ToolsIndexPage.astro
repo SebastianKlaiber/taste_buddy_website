@@ -48,6 +48,11 @@ const kitchenTools: Tool[] = isDe
         title: 'Portionsrechner',
         description: 'Wie viel Nudeln, Reis, Fleisch und Getränke pro Person? Mengen für Feiern und Buffets.',
       },
+      {
+        href: '/de/taste/',
+        title: 'Geschmackstyp-Quiz',
+        description: 'Tippe auf Gerichte, die du liebst, und finde in 30 Sekunden deinen persönlichen Geschmackstyp heraus.',
+      },
     ]
   : [
       {
@@ -79,6 +84,37 @@ const kitchenTools: Tool[] = isDe
         href: '/tools/party-food-calculator/',
         title: 'Party Food Calculator',
         description: 'How much pasta, rice, meat, sides and drinks per person for dinners, buffets and parties.',
+      },
+      {
+        href: '/taste/',
+        title: 'Taste Type Quiz',
+        description: 'Tap the dishes you love and discover your personal taste profile in 30 seconds.',
+      },
+    ];
+
+const directoryLinks: Tool[] = isDe
+  ? [
+      {
+        href: '/de/feeds/recipe-websites-with-rss/',
+        title: 'Rezept-Websites mit RSS',
+        description: 'Kuratierte Foodblogs und Rezeptseiten mit RSS-Feed, denen du direkt in TasteBuddy folgen kannst.',
+      },
+      {
+        href: '/de/feeds/best-german-food-blogs-with-rss/',
+        title: 'Deutsche Foodblogs mit RSS',
+        description: 'Die besten deutschsprachigen Koch- und Backblogs mit RSS-Feed für deinen persönlichen Rezept-Stream.',
+      },
+    ]
+  : [
+      {
+        href: '/feeds/recipe-websites-with-rss/',
+        title: 'Recipe Websites With RSS',
+        description: 'Curated English and international recipe blogs with active RSS feeds you can follow in TasteBuddy.',
+      },
+      {
+        href: '/feeds/best-german-food-blogs-with-rss/',
+        title: 'German Food Blogs With RSS',
+        description: 'Curated German-language recipe blogs and magazines with RSS feeds for everyday cooking and baking.',
       },
     ];
 
@@ -181,6 +217,21 @@ const structuredData = {
           </div>
         </>
       )}
+
+      <h2 class="mb-5 mt-12 text-2xl font-semibold text-[var(--tb-text-strong)]">
+        {isDe ? 'Kuratierte RSS-Verzeichnisse' : 'Curated RSS recipe directories'}
+      </h2>
+      <div class="grid gap-5 sm:grid-cols-2">
+        {directoryLinks.map((tool) => (
+          <a
+            href={tool.href}
+            class="block rounded-2xl border border-[var(--tb-border)] bg-[var(--tb-surface)] p-6 transition hover:border-[var(--tb-accent)]"
+          >
+            <h3 class="mb-2 text-xl font-semibold text-[var(--tb-text-strong)]">{tool.title}</h3>
+            <p class="text-[var(--tb-muted)]">{tool.description}</p>
+          </a>
+        ))}
+      </div>
     </section>
   </Main>
 </Layout>

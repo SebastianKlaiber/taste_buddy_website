@@ -1,10 +1,11 @@
 ---
 layout: "../../../../layouts/BlogPost.astro"
 title: "Schluss mit dem Feierabend-Chaos: Meal Prep Hacks für gestresste Eltern"
+seoTitle: "Meal Prep Hacks für Eltern: Stressfrei kochen | TasteBuddy"
 date: "2025-04-10"
 author: "TasteBuddy Team"
-description: "Entdecken Sie praktische Meal Prep Strategien für berufstätige Eltern. Lernen Sie, wie Sie mit cleverer Essensvorbereitung Zeit sparen, Stress reduzieren und trotzdem gesunde Mahlzeiten für die ganze Familie zubereiten können."
-image: "/images/blog/meal-prep-parents.png"
+description: "Praktische Meal-Prep-Hacks für berufstätige Eltern: Zeit sparen, Feierabendstress reduzieren und gesunde Familienmahlzeiten clever vorbereiten."
+image: "/images/blog/meal-prep-parents.webp"
 ---
 
 Eltern zu sein ist ein Vollzeitjob – oft zusätzlich zum eigentlichen Beruf. Zwischen Arbeit, Kita/Schule, Hausaufgaben und Freizeitaktivitäten bleibt oft wenig Zeit und Energie für das tägliche Kochen. Viele berufstätige Eltern, besonders die mit kleinen Kindern, kennen den Stress nur zu gut: Der Zeitdruck ist enorm, die Frage "Was gibt's heute Abend zu essen?" führt zu Entscheidungsermüdung und der Wunsch, trotzdem etwas Gesundes und Familienfreundliches auf den Tisch zu bringen, scheint manchmal unerreichbar.

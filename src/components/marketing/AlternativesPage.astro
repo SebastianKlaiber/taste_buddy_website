@@ -2,6 +2,11 @@
 import type { AlternativesRecord, Locale } from '../../lib/marketing/types';
 import { SITE_URL, buildAlternates, getLocalizedPath } from '../../lib/marketing/app-links';
 import { getAlternativeApp, getComparison, listAlternatives } from '../../lib/marketing/content';
+import {
+  DEFAULT_ARTICLE_IMAGE,
+  TASTE_BUDDY_PUBLISHER,
+  buildBreadcrumbSchema,
+} from '../../lib/marketing/schema';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
@@ -87,10 +92,20 @@ const structuredData = [
     '@type': 'Article',
     headline: record.title,
     description: record.description,
+    image: DEFAULT_ARTICLE_IMAGE,
     inLanguage: locale,
+    datePublished: record.last_reviewed_at,
     dateModified: record.last_reviewed_at,
-    author: { '@type': 'Organization', name: 'TasteBuddy' },
+    url: `${SITE_URL}${pagePath}`,
+    mainEntityOfPage: `${SITE_URL}${pagePath}`,
+    author: { '@type': 'Organization', name: 'TasteBuddy', url: `${SITE_URL}/` },
+    publisher: TASTE_BUDDY_PUBLISHER,
   },
+  buildBreadcrumbSchema([
+    { name: 'TasteBuddy', path: locale === 'de' ? '/de/' : '/' },
+    { name: locale === 'de' ? 'Alternativen' : 'Alternatives', path: locale === 'de' ? '/de/alternatives/' : '/alternatives/' },
+    { name: record.title, path: pagePath },
+  ]),
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',

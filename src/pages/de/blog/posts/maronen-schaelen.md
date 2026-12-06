@@ -4,8 +4,8 @@ title: "Maronen schälen ohne Frust: Ofen, Kochtopf oder Mikrowelle?"
 seoTitle: "Maronen schälen: 3 Methoden & der Küchentuch-Trick"
 date: "2026-11-04"
 author: "TasteBuddy Team"
-description: "So lassen sich Maronen leicht schälen: richtig einritzen, im Ofen rösten, kochen oder in der Mikrowelle garen – plus der Küchentuch-Trick gegen die pelzige Innenhaut und ein schnelles Rezept für die Hähnchen-Maronen-Pfanne."
-image: "/images/blog/maronen-schaelen.jpg"
+description: "Maronen leicht schälen: richtig einritzen, im Ofen, Topf oder der Mikrowelle garen – plus der Küchentuch-Trick gegen die pelzige Innenhaut."
+image: "/images/blog/maronen-schaelen.webp"
 ---
 
 Auf dem Weihnachtsmarkt kosten zehn heiße Maronen schnell fünf Euro. Zu Hause bekommst du dieselbe Menge für einen Bruchteil davon – wenn da nicht das Schälen wäre. Die harte Schale ist selten das Problem. Der eigentliche Gegner ist die dünne, pelzige Innenhaut, die bitter schmeckt und an der Frucht klebt.

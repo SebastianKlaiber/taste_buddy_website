@@ -1,6 +1,12 @@
 ---
 import type { ImportSourceRecord, Locale } from '../../lib/marketing/types';
-import { buildAlternates } from '../../lib/marketing/app-links';
+import { SITE_URL, buildAlternates, getLocalizedPath } from '../../lib/marketing/app-links';
+import { listImportSources } from '../../lib/marketing/content';
+import {
+  DEFAULT_ARTICLE_IMAGE,
+  TASTE_BUDDY_PUBLISHER,
+  buildBreadcrumbSchema,
+} from '../../lib/marketing/schema';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
@@ -12,19 +18,31 @@ interface Props {
 
 const { record, locale } = Astro.props;
 const pagePath = locale === 'de' ? `/de/import/${record.slug}/` : `/import/${record.slug}/`;
+const otherImportSources = listImportSources(locale).filter((entry) => entry.slug !== record.slug);
 const showTikTokDemo = locale === 'de' && record.slug === 'tiktok';
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: record.title,
   description: record.description,
+  image: DEFAULT_ARTICLE_IMAGE,
   inLanguage: locale,
+  datePublished: record.last_reviewed_at,
   dateModified: record.last_reviewed_at,
+  url: `${SITE_URL}${pagePath}`,
+  mainEntityOfPage: `${SITE_URL}${pagePath}`,
   author: {
     '@type': 'Organization',
     name: 'TasteBuddy',
+    url: `${SITE_URL}/`,
   },
+  publisher: TASTE_BUDDY_PUBLISHER,
 };
+const breadcrumbStructuredData = buildBreadcrumbSchema([
+  { name: 'TasteBuddy', path: locale === 'de' ? '/de/' : '/' },
+  { name: locale === 'de' ? 'Ratgeber' : 'Guides', path: locale === 'de' ? '/de/ratgeber/' : '/guides/' },
+  { name: record.title, path: pagePath },
+]);
 const faqStructuredData = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -43,12 +61,16 @@ const labels = {
     limitations: 'Known limitations',
     proof: 'What TasteBuddy can do',
     faq: 'FAQ',
+    moreImports: 'More recipe import sources',
+    compareRoundup: 'Compare the best apps to save recipes (2026)',
   },
   de: {
     supported: 'Unterstützte Workflows',
     limitations: 'Bekannte Grenzen',
     proof: 'Was TasteBuddy kann',
     faq: 'FAQ',
+    moreImports: 'Weitere Rezept-Importquellen',
+    compareRoundup: 'Die besten Apps zum Rezepte speichern im Vergleich',
   },
 } as const;
 ---
@@ -56,6 +78,7 @@ const labels = {
 <Layout title={record.seo_title ?? record.title} description={record.description} alternates={buildAlternates(pagePath)}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqStructuredData)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbStructuredData)} />
   <Main>
     <article class="max-w-5xl mx-auto py-12">
       <header class="mb-12 rounded-3xl border border-[#2A2D24]/30 bg-[#1C2513]/80 p-8">
@@ -126,7 +149,7 @@ const labels = {
         </ul>
       </section>
 
-      <section class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
+      <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
         <h2 class="mb-4 text-2xl font-semibold text-white">{labels[locale].faq}</h2>
         <div class="space-y-6">
           {record.faq.map((entry) => (
@@ -136,6 +159,28 @@ const labels = {
             </div>
           ))}
         </div>
+      </section>
+
+      <section class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
+        <h2 class="mb-4 text-2xl font-semibold text-white">{labels[locale].moreImports}</h2>
+        <div class="flex flex-wrap gap-3">
+          {otherImportSources.map((source) => (
+            <a
+              class="rounded-full border border-[#2A2D24]/50 bg-[#1C2513]/80 px-4 py-2 text-sm text-[#8FECA8] hover:border-[#00CE31]/60"
+              href={getLocalizedPath(locale, `/import/${source.slug}/`)}
+            >
+              {source.title}
+            </a>
+          ))}
+        </div>
+        <p class="mt-5 text-sm">
+          <a
+            class="text-[#8FECA8] hover:underline"
+            href={getLocalizedPath(locale, '/best/apps-to-save-recipes/')}
+          >
+            {labels[locale].compareRoundup} →
+          </a>
+        </p>
       </section>
     </article>
   </Main>

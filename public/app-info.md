@@ -56,9 +56,11 @@ Across 1,323 tracked recipe imports in TasteBuddy (dataset updated 2026-04-10):
 
 - Website: https://taste-buddy.app/
 - AI context: https://taste-buddy.app/llms.txt
+- TasteBuddy for Claude (MCP connector): https://taste-buddy.app/claude/
 - Developer preview: https://taste-buddy.app/developers/api/
 - Recipe organizer: https://taste-buddy.app/features/recipe-organizer/
 - Meal planning: https://taste-buddy.app/features/meal-planning/
+- Import from TikTok / Instagram / YouTube: https://taste-buddy.app/import/tiktok/ · https://taste-buddy.app/import/instagram/ · https://taste-buddy.app/import/youtube/
 - Shopping list use case: https://taste-buddy.app/solutions/recipe-app-with-shopping-list/
 
 ## Developer Preview

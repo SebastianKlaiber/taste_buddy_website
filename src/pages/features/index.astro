@@ -3,7 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import Main from "../../components/Main.astro";
 
 const description =
-  "Explore TasteBuddy features for recipe organization, meal planning, and RSS recipe subscriptions.";
+  "Explore TasteBuddy features for recipe organization, social and blog imports, meal planning, RSS subscriptions, and the Claude MCP connector.";
 
 const features = [
   {
@@ -21,10 +21,24 @@ const features = [
     title: "RSS Recipe Subscriptions",
     description: "Follow recipe websites and food blogs, then import new recipes into TasteBuddy.",
   },
+  {
+    href: "/claude/",
+    title: "TasteBuddy for Claude",
+    description: "Connect your TasteBuddy cookbook, weekly meal plan, and shopping list to Claude via MCP.",
+  },
+];
+
+const importSources = [
+  { href: "/import/tiktok/", label: "Import from TikTok" },
+  { href: "/import/instagram/", label: "Import from Instagram" },
+  { href: "/import/youtube/", label: "Import from YouTube" },
+  { href: "/import/pinterest/", label: "Import from Pinterest" },
+  { href: "/import/notion/", label: "Import from Notion" },
+  { href: "/import/obsidian/", label: "Import from Obsidian" },
 ];
 ---
 
-<Layout title="TasteBuddy Features" description={description}>
+<Layout title="TasteBuddy Features: Recipe Organizer & Planner" description={description}>
   <Main>
     <section class="mx-auto max-w-5xl py-12 sm:py-16 lg:py-20">
       <header class="mb-12 rounded-3xl border border-[#2A2D24]/30 bg-[#1C2513]/80 p-8">
@@ -32,7 +46,7 @@ const features = [
         <p class="max-w-3xl text-lg text-gray-300">{description}</p>
       </header>
 
-      <div class="grid gap-6 md:grid-cols-3">
+      <div class="grid gap-6 md:grid-cols-2">
         {features.map((feature) => (
           <a
             class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6 transition hover:border-[#00CE31]/40"
@@ -43,6 +57,23 @@ const features = [
           </a>
         ))}
       </div>
+
+      <section class="mt-12 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6 sm:p-8">
+        <h2 class="mb-3 text-2xl font-semibold text-white">Import Recipes From Anywhere</h2>
+        <p class="mb-6 text-gray-300">
+          Bring scattered recipe links, videos, and note collections into one structured cookbook.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          {importSources.map((source) => (
+            <a
+              href={source.href}
+              class="rounded-full border border-[#2A2D24]/50 bg-[#1C2513]/80 px-4 py-2 text-sm font-medium text-[#8FECA8] transition hover:border-[#00CE31]/60"
+            >
+              {source.label}
+            </a>
+          ))}
+        </div>
+      </section>
     </section>
   </Main>
 </Layout>
