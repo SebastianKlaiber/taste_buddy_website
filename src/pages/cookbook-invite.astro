@@ -1,6 +1,8 @@
 ---
 import Layout from "../layouts/Layout.astro";
 
+export const prerender = false;
+
 const title = "Join this cookbook on TasteBuddy | TasteBuddy";
 const description = "Accept a TasteBuddy cookbook invite, see who invited you, and jump into the app with the right permissions.";
 const supportEmail = "support@tastebuddy.app";
@@ -16,7 +18,7 @@ const appArgument = inviteToken
     <div class="max-w-5xl mx-auto space-y-12">
       <header class="text-center space-y-5">
         <div class="flex justify-center">
-          <img src="/Icon.png" alt="TasteBuddy logo" class="h-16 w-16 rounded-2xl shadow-lg border border-[#2A2D24]/50" loading="lazy" decoding="async" />
+          <img src="/images/icon-96.webp" alt="TasteBuddy logo" width="64" height="64" class="h-16 w-16 rounded-2xl shadow-lg border border-[#2A2D24]/50" loading="lazy" decoding="async" />
         </div>
         <h1 class="text-4xl sm:text-5xl font-bold text-white">Join this cookbook on TasteBuddy</h1>
         <p class="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto">

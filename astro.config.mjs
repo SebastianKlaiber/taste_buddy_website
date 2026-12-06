@@ -3,9 +3,26 @@ import mdx from '@astrojs/mdx';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import netlify from '@astrojs/netlify';
-import { createRequire } from 'module';
+import fs from 'fs';
+import path from 'path';
 
-const require = createRequire(import.meta.url);
+function hasIngredientGuides(locale) {
+  const dir = path.join(process.cwd(), 'content', 'ingredients', locale);
+  if (!fs.existsSync(dir)) return false;
+  return fs.readdirSync(dir).some((file) => file.endsWith('.mdx') || file.endsWith('.md'));
+}
+
+const excludedSitemapPaths = new Set([
+  '/404/',
+  '/cookbook-invite/',
+  '/link_identity_success/',
+  '/oauth/consent/',
+  '/verify-email/',
+  ...(!hasIngredientGuides('en') ? ['/ingredients/'] : []),
+  ...(!hasIngredientGuides('de') ? ['/de/warenkunde/'] : []),
+]);
+
+const buildDateIso = new Date().toISOString();
 
 // https://astro.build/config
 export default defineConfig({
@@ -16,31 +33,22 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const pathname = new URL(page).pathname;
-        return !new Set(['/404/', '/cookbook-invite/', '/link_identity_success/', '/oauth/consent/']).has(pathname);
+        return !excludedSitemapPaths.has(pathname);
       },
+      serialize: (item) => ({
+        ...item,
+        lastmod: buildDateIso,
+      }),
     }),
   ],
   adapter: netlify({
     mode: 'functions',
-    functionPerRoute: true
+    functionPerRoute: true,
   }),
-  output: 'server',
-  prerender: {
-    default: true
-  },
+  output: 'static',
   outDir: './dist',
   // Optimize for better static content handling
   build: {
-    format: 'directory'
+    format: 'directory',
   },
-  // Comment out the built-in i18n configuration as we're using astro-i18n package
-  /*
-  i18n: {
-    defaultLocale: 'en',
-    locales: ['en', 'de'],
-    routing: {
-      prefixDefaultLocale: false,
-    },
-  },
-  */
 });

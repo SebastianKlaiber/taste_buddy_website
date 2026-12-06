@@ -543,6 +543,9 @@ function validateSeoMetadata() {
     const title = stripHtml(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? '');
     const description = html.match(/<meta\s+name="description"\s+content="([^"]*)"/i)?.[1]?.trim() ?? '';
     const robots = html.match(/<meta\s+name="robots"\s+content="([^"]*)"/i)?.[1]?.toLowerCase() ?? '';
+    if (robots.includes('noindex')) {
+      continue;
+    }
     const h1Count = (html.match(/<h1\b/gi) ?? []).length;
     const expectedCanonical = htmlFileToUrl(relativeFile);
 

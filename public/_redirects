@@ -43,9 +43,15 @@
 
 # share_recipe routes are handled by SSR (Netlify Functions)
 
+# Consolidate legacy cannibalizing keyword pages to primary hubs
+/best-yummly-alternative-app   /alternatives/yummly/          301
+/best-yummly-alternative-app/  /alternatives/yummly/          301
+/best-recipe-app               /best/apps-to-save-recipes/    301
+/best-recipe-app/              /best/apps-to-save-recipes/    301
+
 # Handle common redirect patterns
-/recipes/*  /en/recipes/:splat  302
-/blog/*     /en/blog/:splat     302
+/recipes/*  /en/recipes/:splat  301
+/blog/*     /en/blog/:splat     301
 
 # Catch-all 404 handler for any unmatched routes (but allow static pages to work)
 /*  /404.html  404 
