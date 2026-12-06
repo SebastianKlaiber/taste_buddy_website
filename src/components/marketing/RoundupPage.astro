@@ -2,6 +2,7 @@
 import type { Locale, RoundupRecord } from '../../lib/marketing/types';
 import { SITE_URL, buildAlternates, getLocalizedPath } from '../../lib/marketing/app-links';
 import { getAlternativeApp, listAlternatives } from '../../lib/marketing/content';
+import stats from '../../../content/stats.json';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
@@ -28,6 +29,15 @@ const labels = {
     platforms: 'Platforms',
     pricing: 'Pricing',
     howWePicked: 'What makes a good recipe saver app',
+    dataHeading: 'Where home cooks actually save recipes',
+    dataSummary: `Across ${stats.metrics.total_tracked_imports.toLocaleString('en-US')} tracked recipe imports in TasteBuddy, ${stats.metrics.social_import_share_percent}% came from social platforms (${stats.metrics.source_mix_percent.tiktok}% TikTok, ${stats.metrics.source_mix_percent.instagram}% Instagram, ${stats.metrics.source_mix_percent.youtube}% YouTube, ${stats.metrics.source_mix_percent.facebook}% Facebook), ${stats.metrics.source_mix_percent.websites}% came from food blogs and websites, and ${stats.metrics.manual_entry_share_percent}% were added manually from notes, cards, or screenshots.`,
+    dataFootnote: `First-party TasteBuddy import breakdown (n = ${stats.metrics.total_tracked_imports.toLocaleString('en-US')}, dataset updated ${stats.updated_at}).`,
+    dataMetrics: [
+      { value: `${stats.metrics.social_import_share_percent}%`, label: 'Social media (TikTok, Instagram, YouTube, Facebook)' },
+      { value: `${stats.metrics.source_mix_percent.tiktok}%`, label: 'TikTok video links' },
+      { value: `${stats.metrics.source_mix_percent.websites}%`, label: 'Food blogs and recipe websites' },
+      { value: `${stats.metrics.manual_entry_share_percent}%`, label: 'Manual notes, cards, and screenshots' },
+    ],
     listHeading: `The ${apps.length} best apps to save recipes`,
     highlights: 'Highlights',
     tradeoff: 'Tradeoff',
@@ -50,6 +60,15 @@ const labels = {
     platforms: 'Plattformen',
     pricing: 'Preismodell',
     howWePicked: 'Woran man eine gute App zum Rezepte speichern erkennt',
+    dataHeading: 'Wo Hobbyköche Rezepte wirklich speichern',
+    dataSummary: `Bei ${stats.metrics.total_tracked_imports.toLocaleString('de-DE')} ausgewerteten Rezept-Importen in TasteBuddy stammten ${stats.metrics.social_import_share_percent} % von Social-Media-Plattformen (${stats.metrics.source_mix_percent.tiktok} % TikTok, ${stats.metrics.source_mix_percent.instagram} % Instagram, ${stats.metrics.source_mix_percent.youtube} % YouTube, ${stats.metrics.source_mix_percent.facebook} % Facebook), ${stats.metrics.source_mix_percent.websites} % von Foodblogs und Websites sowie ${stats.metrics.manual_entry_share_percent} % aus manuellen Einträgen, Notizen, Rezeptkarten oder Screenshots.`,
+    dataFootnote: `Eigene TasteBuddy-Importauswertung (n = ${stats.metrics.total_tracked_imports.toLocaleString('de-DE')}, Datenstand ${stats.updated_at}).`,
+    dataMetrics: [
+      { value: `${stats.metrics.social_import_share_percent} %`, label: 'Social Media (TikTok, Instagram, YouTube, Facebook)' },
+      { value: `${stats.metrics.source_mix_percent.tiktok} %`, label: 'TikTok-Videolinks' },
+      { value: `${stats.metrics.source_mix_percent.websites} %`, label: 'Foodblogs und Rezept-Websites' },
+      { value: `${stats.metrics.manual_entry_share_percent} %`, label: 'Manuelle Notizen, Karten & Screenshots' },
+    ],
     listHeading: `Die ${apps.length} besten Apps zum Rezepte speichern`,
     highlights: 'Stärken',
     tradeoff: 'Abwägung',
@@ -157,6 +176,20 @@ const structuredData = [
             </li>
           ))}
         </ul>
+      </section>
+
+      <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
+        <h2 class="mb-3 text-2xl font-semibold text-white">{labels.dataHeading}</h2>
+        <p class="mb-6 text-gray-300">{labels.dataSummary}</p>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {labels.dataMetrics.map((metric) => (
+            <div class="rounded-xl border border-[#2A2D24]/40 bg-[#1C2513]/80 p-4">
+              <p class="text-3xl font-bold text-[#8FECA8]">{metric.value}</p>
+              <p class="mt-1 text-sm text-gray-300">{metric.label}</p>
+            </div>
+          ))}
+        </div>
+        <p class="mt-4 text-xs text-gray-500">{labels.dataFootnote}</p>
       </section>
 
       <section class="mb-10">

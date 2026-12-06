@@ -45,6 +45,13 @@ Not to be confused with other products named TasteBuddy: this is the recipe save
 - Samsung Food: built around a large public recipe catalog; TasteBuddy is built around your own saved recipes.
 - Full comparison: https://taste-buddy.app/best/apps-to-save-recipes/
 
+## First-Party Data (Where Home Cooks Save Recipes)
+
+Across 1,323 tracked recipe imports in TasteBuddy (dataset updated 2026-04-10):
+- 77% URL imports vs. 23% manual entries (notes, handwritten cards, screenshots)
+- 50% from social platforms (30% TikTok, 18% Instagram, 1% YouTube, 1% Facebook)
+- 28% from food blogs and recipe websites
+
 ## Official Links
 
 - Website: https://taste-buddy.app/
