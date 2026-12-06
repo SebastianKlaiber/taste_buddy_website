@@ -62,13 +62,6 @@ const structuredData = {
     "position": index + 1,
     "text": instruction
   })),
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.6",
-    "reviewCount": "78",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "nutrition": {
     "@type": "NutritionInformation",
     "calories": "380 Kalorien",
@@ -76,22 +69,22 @@ const structuredData = {
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/mushroom-risotto.png",
+    "url": "https://taste-buddy.app/images/recipes/mushroom-risotto.webp",
     "width": 1200,
     "height": 800
   }
 };
 const title = `${recipe.name} Rezept | TasteBuddy`;
-const description = `Lernen Sie, wie man authentisches ${recipe.name} mit unserer Schritt-für-Schritt-Anleitung zubereitet. ${recipe.description}. Fertig in ${recipe.totalTime.replace('PT', '').replace('M', ' Minuten')}.`;
+const description = `Cremiges Pilzrisotto Rezept mit Arborio-Reis, gebratenen Pilzen, Weißwein und Parmesan – klare Schritt-für-Schritt-Anleitung in 40 Minuten.`;
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/creamy-mushroom-risotto/", de: "https://taste-buddy.app/de/recipes/cremiges-pilzrisotto/", "x-default": "https://taste-buddy.app/en/recipes/creamy-mushroom-risotto/" }}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
       <img 
-        src="/images/recipes/mushroom-risotto.png" 
+        src="/images/recipes/mushroom-risotto.webp" 
         alt={recipe.name}
         class="w-full h-full object-cover"
         loading="eager"

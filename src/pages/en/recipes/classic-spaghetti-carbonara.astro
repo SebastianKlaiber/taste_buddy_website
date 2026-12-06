@@ -58,13 +58,6 @@ const structuredData = {
     "position": index + 1,
     "text": instruction
   })),
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "156",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "nutrition": {
     "@type": "NutritionInformation",
     "calories": "520 calories",
@@ -72,22 +65,22 @@ const structuredData = {
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/spaghetti-cabonara.png",
+    "url": "https://taste-buddy.app/images/recipes/spaghetti-cabonara.webp",
     "width": 1200,
     "height": 800
   }
 };
 const title = `${recipe.name} Recipe | TasteBuddy`;
-const description = `Learn how to make authentic ${recipe.name} with our step-by-step recipe. ${recipe.description}. Ready in ${recipe.totalTime.replace('PT', '').replace('M', ' minutes')}.`;
+const description = `Authentic Classic Spaghetti Carbonara recipe with eggs, Pecorino, guanciale, and black pepper—creamy Italian pasta ready in 25 minutes.`;
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/classic-spaghetti-carbonara/", de: "https://taste-buddy.app/de/recipes/klassische-spaghetti-carbonara/", "x-default": "https://taste-buddy.app/en/recipes/classic-spaghetti-carbonara/" }}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
       <img 
-        src="/images/recipes/spaghetti-cabonara.png" 
+        src="/images/recipes/spaghetti-cabonara.webp" 
         alt={recipe.name}
         class="w-full h-full object-cover"
         loading="eager"

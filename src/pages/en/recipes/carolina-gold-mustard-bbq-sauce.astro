@@ -60,13 +60,6 @@ const structuredData = {
     "position": index + 1,
     "text": instruction
   })),
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "89",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "nutrition": {
     "@type": "NutritionInformation",
     "calories": "35 calories",
@@ -74,14 +67,14 @@ const structuredData = {
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/bbq-sauce.png",
+    "url": "https://taste-buddy.app/images/recipes/bbq-sauce.webp",
     "width": 1200,
     "height": 800
   }
 };
 
 const title = `${recipe.name} Recipe | TasteBuddy`;
-const description = `Learn how to make authentic ${recipe.name} with our step-by-step recipe. ${recipe.description}. Makes 1½ cups in just ${recipe.totalTime.replace('PT', '').replace('M', ' minutes')}.`;
+const description = `Homemade Carolina Gold Mustard BBQ Sauce recipe: tangy, sweet, and smoky mustard barbecue sauce ready in 20 minutes with simple ingredients.`;
 ---
 
 <Layout title={title} description={description} skipDefaultStructuredData={true}>
@@ -90,7 +83,7 @@ const description = `Learn how to make authentic ${recipe.name} with our step-by
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
       <img 
-        src="/images/recipes/bbq-sauce.png" 
+        src="/images/recipes/bbq-sauce.webp" 
         alt={recipe.name}
         class="w-full h-full object-cover"
         loading="eager"

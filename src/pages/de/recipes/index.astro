@@ -13,7 +13,7 @@ const recipes = [
     difficulty: "Einfach",
     cuisine: "Italienisch",
     category: "Hauptgericht",
-    image: "/images/recipes/spaghetti-cabonara.png",
+    image: "/images/recipes/spaghetti-cabonara.webp",
     keywords: "carbonara, spaghetti, italienische pasta, pancetta, eier, traditionelles rezept",
     ingredients: ["400g Spaghetti", "150g Pancetta", "3 Eier", "60g Parmesan", "2 Knoblauchzehen", "Salz und Pfeffer"],
     instructions: ["Spaghetti al dente kochen", "Pancetta knusprig braten", "Eier und Käse vermengen", "Pasta mit Pancetta vermengen", "Eimischung ohne Hitze unterrühren", "Sofort servieren"],
@@ -31,7 +31,7 @@ const recipes = [
     difficulty: "Mittel",
     cuisine: "Italienisch",
     category: "Hauptgericht",
-    image: "/images/recipes/mushroom-risotto.png",
+    image: "/images/recipes/mushroom-risotto.webp",
     keywords: "risotto, pilzrisotto, italienischer reis, cremiges risotto, vegetarisch",
     ingredients: ["300g Arborio-Reis", "400g gemischte Pilze", "1L Gemüsebrühe", "100ml Weißwein", "50g Parmesan", "1 Zwiebel", "2 Knoblauchzehen"],
     instructions: ["Zwiebel und Knoblauch anbraten", "Reis hinzufügen und rösten", "Wein hinzufügen und verdampfen lassen", "Brühe nach und nach unter Rühren hinzufügen", "Pilze separat zubereiten", "Alles vermengen und mit Käse abschließen"],
@@ -49,7 +49,7 @@ const recipes = [
     difficulty: "Einfach",
     cuisine: "Indisch",
     category: "Hauptgericht",
-    image: "/images/recipes/chicken-curry.png",
+    image: "/images/recipes/chicken-curry.webp",
     keywords: "hähnchen curry, indisches curry, kokos curry, einfaches curry, würziges hähnchen",
     ingredients: ["600g Hähnchenbrust", "400ml Kokosmilch", "2 EL Currypulver", "1 Zwiebel", "3 Knoblauchzehen", "2cm Ingwer", "Tomaten"],
     instructions: ["Hähnchen in Stücke schneiden", "Aromaten anbraten", "Currypulver hinzufügen", "Hähnchen hinzufügen und anbraten", "Kokosmilch und Tomaten hinzufügen", "Köcheln bis gar"],
@@ -67,7 +67,7 @@ const recipes = [
     difficulty: "Einfach",
     cuisine: "Mexikanisch",
     category: "Hauptgericht",
-    image: "/images/recipes/chili-con-carne.png",
+    image: "/images/recipes/chili-con-carne.webp",
     keywords: "chili con carne, rindfleisch chili, scharfes chili, mexikanisches chili, kidneybohnen, hackfleisch rezept",
     ingredients: ["500g Rinderhackfleisch", "400g Kidneybohnen", "400g gehackte Tomaten", "1 Zwiebel", "2 Knoblauchzehen", "Chilipulver", "Kreuzkümmel"],
     instructions: ["Hackfleisch anbraten", "Zwiebel und Knoblauch anbraten", "Gewürze hinzufügen", "Tomaten und Bohnen hinzufügen", "20-30 Minuten köcheln", "Heiß servieren"],
@@ -85,7 +85,7 @@ const recipes = [
     difficulty: "Einfach",
     cuisine: "Mexikanisch",
     category: "Hauptgericht",
-    image: "/images/recipes/chili-sin-carne.png",
+    image: "/images/recipes/chili-sin-carne.webp",
     isVegan: true,
     keywords: "chili sin carne, veganes chili, vegetarisches chili, bohnen chili, pflanzliches chili, gesundes chili",
     ingredients: ["400g Kidneybohnen", "400g schwarze Bohnen", "400g gehackte Tomaten", "1 Paprika", "1 Zucchini", "1 Zwiebel", "Gewürze"],
@@ -104,7 +104,7 @@ const recipes = [
     difficulty: "Einfach",
     cuisine: "International",
     category: "Dessert",
-    image: "/images/recipes/vegan-chocolate-mousse.png",
+    image: "/images/recipes/vegan-chocolate-mousse.webp",
     isVegan: true,
     keywords: "vegane schokoladenmousse, milchfreies dessert, kokos mousse, veganes dessert, schokoladen dessert",
     ingredients: ["200g Zartbitterschokolade", "400ml Kokoscreme", "3 EL Ahornsirup", "1 TL Vanilleextrakt", "Prise Salz"],
@@ -158,10 +158,10 @@ const structuredData = {
 };
 
 const title = "Köstliche Rezepte | TasteBuddy";
-const description = "Entdecken Sie unsere Sammlung einfach zu befolgender Rezepte mit Schritt-für-Schritt-Anleitungen. Von italienischen Klassikern bis zu internationalen Favoriten - finden Sie Ihr nächstes Lieblingsgericht.";
+const description = "Einfache Rezepte mit Schritt-für-Schritt-Anleitungen: von italienischen Klassikern bis zu schnellen Familiengerichten zum Nachkochen.";
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/", de: "https://taste-buddy.app/de/recipes/", "x-default": "https://taste-buddy.app/en/recipes/" }}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <div class="max-w-6xl mx-auto">

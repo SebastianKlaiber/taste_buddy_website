@@ -56,13 +56,6 @@ const structuredData = {
     "position": index + 1,
     "text": instruction
   })),
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "127",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "nutrition": {
     "@type": "NutritionInformation",
     "calories": "280 calories",
@@ -70,23 +63,23 @@ const structuredData = {
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/vegan-chocolate-mousse.png",
+    "url": "https://taste-buddy.app/images/recipes/vegan-chocolate-mousse.webp",
     "width": 1200,
     "height": 800
   }
 };
 
 const title = `${recipe.name} Recipe | TasteBuddy`;
-const description = `Learn how to make delicious ${recipe.name} with our step-by-step recipe. ${recipe.description}. Ready in ${recipe.totalTime.replace('PT', '').replace('H', ' hours ').replace('M', ' minutes')}.`;
+const description = `Rich, airy Vegan Chocolate Mousse recipe made with simple plant-based ingredients and step-by-step instructions for an easy dessert.`;
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/vegan-chocolate-mousse/", de: "https://taste-buddy.app/de/recipes/vegane-schokoladenmousse/", "x-default": "https://taste-buddy.app/en/recipes/vegan-chocolate-mousse/" }}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
       <img 
-        src="/images/recipes/vegan-chocolate-mousse.png" 
+        src="/images/recipes/vegan-chocolate-mousse.webp" 
         alt={recipe.name}
         class="w-full h-full object-cover"
         loading="eager"

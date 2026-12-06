@@ -63,13 +63,6 @@ const structuredData = {
     "position": index + 1,
     "text": instruction
   })),
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "73",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "nutrition": {
     "@type": "NutritionInformation",
     "calories": "380 calories",
@@ -77,7 +70,7 @@ const structuredData = {
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/chili-con-carne.png",
+    "url": "https://taste-buddy.app/images/recipes/chili-con-carne.webp",
     "width": 1200,
     "height": 800
   }
@@ -86,7 +79,7 @@ const title = `${recipe.name} Recipe | TasteBuddy`;
 const description = `Learn how to make authentic ${recipe.name} with our step-by-step recipe. ${recipe.description}. Ready in ${recipe.totalTime.replace('PT', '').replace('M', ' minutes')}.`;
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/chili-con-carne/", de: "https://taste-buddy.app/de/recipes/chili-con-carne/", "x-default": "https://taste-buddy.app/en/recipes/chili-con-carne/" }}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">

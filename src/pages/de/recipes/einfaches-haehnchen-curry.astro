@@ -61,13 +61,6 @@ const structuredData = {
     "position": index + 1,
     "text": instruction
   })),
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.7",
-    "reviewCount": "64",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "nutrition": {
     "@type": "NutritionInformation",
     "calories": "420 Kalorien",
@@ -75,23 +68,23 @@ const structuredData = {
   },
   "image": {
     "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/chicken-curry.png",
+    "url": "https://taste-buddy.app/images/recipes/chicken-curry.webp",
     "width": 1200,
     "height": 800
   }
 };
 
 const title = `${recipe.name} Rezept | TasteBuddy`;
-const description = `Lernen Sie, wie man authentisches ${recipe.name} mit unserer Schritt-für-Schritt-Anleitung zubereitet. ${recipe.description}. Fertig in ${recipe.totalTime.replace('PT', '').replace('M', ' Minuten')}.`;
+const description = `Einfaches Hähnchen-Curry Rezept mit zartem Hähnchen, Tomaten und aromatischen Gewürzen – schnelle Schritt-für-Schritt-Anleitung in 40 Minuten.`;
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/easy-chicken-curry/", de: "https://taste-buddy.app/de/recipes/einfaches-haehnchen-curry/", "x-default": "https://taste-buddy.app/en/recipes/easy-chicken-curry/" }}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
       <img 
-        src="/images/recipes/chicken-curry.png" 
+        src="/images/recipes/chicken-curry.webp" 
         alt={recipe.name}
         class="w-full h-full object-cover"
         loading="eager"

@@ -26,9 +26,9 @@ const navLinks = isGerman
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex justify-between items-center h-16 sm:h-20">
       <!-- Logo -->
-      <a href="/" class="flex items-center space-x-3" aria-label="TasteBuddy Homepage">
+      <a href={isGerman ? "/de/" : "/"} class="flex items-center space-x-3" aria-label={isGerman ? "TasteBuddy Startseite" : "TasteBuddy Homepage"}>
         <img 
-          src="/Icon.png" 
+          src="/images/icon-96.webp" 
           alt="TasteBuddy App Icon" 
           class="w-10 h-10 rounded-xl"
           width="40"
@@ -97,13 +97,13 @@ const navLinks = isGerman
             href={getWebAppHref()}
             class="btn-secondary text-sm"
           >
-            Open App
+            {isGerman ? "Web-App öffnen" : "Open App"}
           </a>
           <a
             href={getGoHref('homepage-download')}
             class="btn-primary text-sm"
           >
-            Download App
+            {isGerman ? "App laden" : "Download App"}
           </a>
         </div>
       </div>
@@ -156,13 +156,13 @@ const navLinks = isGerman
         href={getGoHref('homepage-download', 'ios')}
         class="tb-mobile-download mobile-store-badge-ios block px-3 py-2 text-base font-medium"
       >
-        Download on the App Store
+        {isGerman ? "Im App Store laden" : "Download on the App Store"}
       </a>
       <a
         href={getGoHref('homepage-download', 'android')}
         class="tb-mobile-download mobile-store-badge-android px-3 py-2 text-base font-medium"
       >
-        Get it on Google Play
+        {isGerman ? "Bei Google Play holen" : "Get it on Google Play"}
       </a>
     </div>
   </div>

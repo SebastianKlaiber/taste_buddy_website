@@ -14,6 +14,7 @@ interface Props {
   landingPage?: boolean;
   socialImage?: string;
   socialImageAlt?: string;
+  ogType?: 'website' | 'article';
   lang?: 'en' | 'de';
   /** URL passed to the iOS app when opened from the Safari Smart App Banner. */
   appArgument?: string;
@@ -29,6 +30,7 @@ const {
   landingPage = false,
   socialImage,
   socialImageAlt,
+  ogType = 'website',
   lang,
   appArgument,
 } = Astro.props;
@@ -148,8 +150,7 @@ const websiteStructuredData = {
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"></noscript>
     
     <!-- Preload critical above-the-fold images -->
-    <link rel="preload" href="/Icon.png" as="image" type="image/png">
-    <link rel="preload" href="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" as="image" type="image/svg+xml" fetchpriority="high">
+    <link rel="preload" href="/images/icon-96.webp" as="image" type="image/webp">
     
     <!-- Social meta tags -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -159,7 +160,7 @@ const websiteStructuredData = {
     <meta name="twitter:image:alt" content={resolvedSocialImageAlt} />
 
     <!-- Open Graph -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />

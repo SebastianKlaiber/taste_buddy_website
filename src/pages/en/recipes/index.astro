@@ -13,7 +13,7 @@ const recipes = [
     difficulty: "Easy",
     cuisine: "Italian",
     category: "Main Course",
-    image: "/images/recipes/spaghetti-cabonara.png",
+    image: "/images/recipes/spaghetti-cabonara.webp",
     keywords: "carbonara, spaghetti, italian pasta, pancetta, eggs, traditional recipe",
     ingredients: ["400g spaghetti", "150g pancetta", "3 eggs", "60g Parmesan cheese", "2 cloves garlic", "Salt and pepper"],
     instructions: ["Cook spaghetti until al dente", "Fry pancetta until crispy", "Mix eggs and cheese", "Combine pasta with pancetta", "Add egg mixture off heat", "Serve immediately"],
@@ -31,7 +31,7 @@ const recipes = [
     difficulty: "Medium",
     cuisine: "Italian",
     category: "Main Course",
-    image: "/images/recipes/mushroom-risotto.png",
+    image: "/images/recipes/mushroom-risotto.webp",
     keywords: "risotto, mushroom risotto, italian rice, creamy risotto, vegetarian",
     ingredients: ["300g Arborio rice", "400g mixed mushrooms", "1L vegetable stock", "100ml white wine", "50g Parmesan cheese", "1 onion", "2 cloves garlic"],
     instructions: ["Sauté onion and garlic", "Add rice and toast", "Add wine and let evaporate", "Add stock gradually while stirring", "Cook mushrooms separately", "Combine and finish with cheese"],
@@ -49,7 +49,7 @@ const recipes = [
     difficulty: "Easy",
     cuisine: "Indian",
     category: "Main Course",
-    image: "/images/recipes/chicken-curry.png",
+    image: "/images/recipes/chicken-curry.webp",
     keywords: "chicken curry, indian curry, coconut curry, easy curry, spicy chicken",
     ingredients: ["600g chicken breast", "400ml coconut milk", "2 tbsp curry powder", "1 onion", "3 cloves garlic", "2cm ginger", "Tomatoes"],
     instructions: ["Cut chicken into pieces", "Sauté aromatics", "Add curry powder", "Add chicken and brown", "Add coconut milk and tomatoes", "Simmer until cooked"],
@@ -67,7 +67,7 @@ const recipes = [
     difficulty: "Easy",
     cuisine: "Mexican",
     category: "Main Course",
-    image: "/images/recipes/chili-con-carne.png",
+    image: "/images/recipes/chili-con-carne.webp",
     keywords: "chili con carne, beef chili, spicy chili, mexican chili, kidney beans, ground beef recipe",
     ingredients: ["500g ground beef", "400g kidney beans", "400g chopped tomatoes", "1 onion", "2 cloves garlic", "Chili powder", "Cumin"],
     instructions: ["Brown the ground beef", "Sauté onion and garlic", "Add spices", "Add tomatoes and beans", "Simmer for 20-30 minutes", "Serve hot"],
@@ -85,7 +85,7 @@ const recipes = [
     difficulty: "Easy",
     cuisine: "Mexican",
     category: "Main Course",
-    image: "/images/recipes/chili-sin-carne.png",
+    image: "/images/recipes/chili-sin-carne.webp",
     isVegan: true,
     keywords: "chili sin carne, vegan chili, vegetarian chili, bean chili, plant-based chili, healthy chili",
     ingredients: ["400g kidney beans", "400g black beans", "400g chopped tomatoes", "1 bell pepper", "1 zucchini", "1 onion", "Spices"],
@@ -104,7 +104,7 @@ const recipes = [
     difficulty: "Easy",
     cuisine: "International",
     category: "Dessert",
-    image: "/images/recipes/vegan-chocolate-mousse.png",
+    image: "/images/recipes/vegan-chocolate-mousse.webp",
     isVegan: true,
     keywords: "vegan chocolate mousse, dairy-free dessert, coconut mousse, vegan dessert, chocolate dessert",
     ingredients: ["200g dark chocolate", "400ml coconut cream", "3 tbsp maple syrup", "1 tsp vanilla extract", "Pinch of salt"],
@@ -123,7 +123,7 @@ const recipes = [
     difficulty: "Easy",
     cuisine: "Southern American",
     category: "Sauce",
-    image: "/images/recipes/bbq-sauce.png",
+    image: "/images/recipes/bbq-sauce.webp",
     keywords: "carolina gold sauce, mustard bbq sauce, south carolina bbq sauce, yellow mustard sauce, pork bbq sauce, chicken bbq sauce",
     ingredients: ["1 cup prepared yellow mustard", "1/2 cup honey", "1/4 cup apple cider vinegar", "2 tbsp ketchup", "1 tbsp light brown sugar", "2 tsp Worcestershire sauce", "1 tsp garlic powder", "1/2 tsp cayenne pepper", "1/2 tsp black pepper"],
     instructions: ["Combine all ingredients in a small saucepan", "Whisk everything together until smooth", "Place over medium-low heat and simmer", "Let simmer for 5-10 minutes", "Remove from heat and let cool", "Store in refrigerator"],
@@ -141,7 +141,7 @@ const recipes = [
     difficulty: "Easy",
     cuisine: "American",
     category: "Sauce",
-    image: "/images/recipes/smokey-bbq-sace.png",
+    image: "/images/recipes/smokey-bbq-sace.webp",
     keywords: "bbq sauce, smoky bbq sauce, chipotle bbq sauce, homemade bbq sauce, grilling sauce, barbecue sauce recipe",
     ingredients: ["1 tbsp olive oil", "1 medium onion, finely chopped", "3 cloves garlic, minced", "1 can tomato sauce", "1/2 cup apple cider vinegar", "1/2 cup dark brown sugar", "1/4 cup molasses", "2-3 chipotle peppers in adobo", "2 tbsp Worcestershire sauce", "1 tbsp smoked paprika"],
     instructions: ["Heat olive oil and sauté onion", "Add garlic and cook until fragrant", "Stir in remaining ingredients", "Bring to gentle simmer", "Cook for 15-20 minutes until thickened", "Blend for smooth consistency and store"],
@@ -195,7 +195,7 @@ const title = "Delicious Recipes | TasteBuddy";
 const description = "Discover our collection of easy-to-follow recipes with step-by-step instructions. From Italian classics to international favorites, find your next favorite dish.";
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/", de: "https://taste-buddy.app/de/recipes/", "x-default": "https://taste-buddy.app/en/recipes/" }}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <div class="max-w-6xl mx-auto">
