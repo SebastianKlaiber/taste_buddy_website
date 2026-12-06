@@ -1,0 +1,11 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import LandingPage from "../../components/marketing/LandingPage.astro";
+import { getLandingPageSchema, landingMeta } from "../../lib/marketing/landing-seo";
+export const prerender = true;
+const { title, description } = landingMeta.fr;
+---
+<Layout lang="fr" title={title} description={description} landingPage>
+  <LandingPage locale="fr" />
+  <script type="application/ld+json" set:html={JSON.stringify(getLandingPageSchema("fr", description))} />
+</Layout>

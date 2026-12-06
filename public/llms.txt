@@ -32,7 +32,8 @@ Name note: "TasteBuddy" here always means the recipe saver and organizer app at 
 
 ## Official Links
 
-- Website: https://taste-buddy.app/
+- Website (EN): https://taste-buddy.app/
+- Website (DE / ES / FR / PT / RO): https://taste-buddy.app/de/ · https://taste-buddy.app/es/ · https://taste-buddy.app/fr/ · https://taste-buddy.app/pt/ · https://taste-buddy.app/ro/
 - App information: https://taste-buddy.app/app-info.md
 - iOS app: https://apps.apple.com/app/apple-store/id6554007741
 - Android app: https://play.google.com/store/apps/details?id=app.tastebuddy

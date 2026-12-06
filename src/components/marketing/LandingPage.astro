@@ -1,28 +1,40 @@
 ---
 import { landingCopy } from '../../lib/marketing/landing-copy';
 import { getGoHref, getWebAppHref } from '../../lib/marketing/app-links';
+import { LOCALE_CONFIG, SUPPORTED_LOCALES, type SiteLocale } from '../../lib/i18n';
 import LandingFaq from './LandingFaq.astro';
 import LandingBenefits from './LandingBenefits.astro';
 import PhoneFrame from './PhoneFrame.astro';
-interface Props { locale: 'en' | 'de' }
+interface Props { locale: SiteLocale }
 const { locale } = Astro.props;
 const copy = landingCopy[locale];
+const cfg = LOCALE_CONFIG[locale];
 const screenSuffix = locale === 'de' ? '-de' : '';
 const collectionScreen = `/images/landing-recipe-collection${screenSuffix}.webp`;
 const detailScreen = `/images/landing-recipe-detail${screenSuffix}.webp`;
 ---
 <div class="landing">
   <header class="landing-header">
-    <a class="brand" href={locale === 'de' ? '/de/' : '/'}>TasteBuddy</a>
-    <nav class="page-nav" aria-label={locale === 'de' ? 'Hauptnavigation' : 'Main navigation'}>
-      <a href={locale === 'de' ? '/de/so-funktioniert-es/' : '/how-it-works/'}>{locale === 'de' ? 'So funktioniert’s' : 'How it works'}</a>
-      <a href={locale === 'de' ? '/de/ratgeber/' : '/guides/'}>{locale === 'de' ? 'Ratgeber' : 'Guides'}</a>
-      <a href={locale === 'de' ? '/de/blog/' : '/en/blog/'}>Blog</a>
+    <a class="brand" href={cfg.homePath}>TasteBuddy</a>
+    <nav class="page-nav" aria-label={copy.nav.mainLabel}>
+      <a href={cfg.howItWorksPath}>{copy.nav.howItWorks}</a>
+      <a href={cfg.guidesPath}>{copy.nav.guides}</a>
+      <a href={cfg.blogPath}>{copy.nav.blog}</a>
     </nav>
-    <nav class="languages" aria-label={locale === 'de' ? 'Sprache' : 'Language'}>
-      <a href="/" lang="en" aria-current={locale === 'en' ? 'page' : undefined}>EN</a>
-      <span aria-hidden="true">/</span>
-      <a href="/de/" lang="de" aria-current={locale === 'de' ? 'page' : undefined}>DE</a>
+    <nav class="languages" aria-label={copy.nav.languageLabel}>
+      {SUPPORTED_LOCALES.map((code, idx) => (
+        <>
+          {idx > 0 && <span aria-hidden="true">/</span>}
+          <a
+            href={LOCALE_CONFIG[code].homePath}
+            lang={code}
+            data-lang-choice={code}
+            aria-current={locale === code ? 'page' : undefined}
+          >
+            {LOCALE_CONFIG[code].label}
+          </a>
+        </>
+      ))}
     </nav>
   </header>
   <section class="hero" aria-labelledby="landing-title">
@@ -30,10 +42,10 @@ const detailScreen = `/images/landing-recipe-detail${screenSuffix}.webp`;
       <h1 id="landing-title">{copy.title}</h1>
       <p>{copy.intro}</p>
       <div class="store-links">
-        <a class="mobile-store-badge-ios" href={getGoHref('homepage-download', 'ios')} aria-label={locale === 'de' ? 'Im App Store laden' : 'Download on the App Store'}>
+        <a class="mobile-store-badge-ios" href={getGoHref('homepage-download', 'ios')} aria-label={copy.nav.iosAria}>
           <img src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="App Store" width="144" height="48" />
         </a>
-        <a class="mobile-store-badge-android" href={getGoHref('homepage-download', 'android')} aria-label={locale === 'de' ? 'Bei Google Play laden' : 'Get it on Google Play'}>
+        <a class="mobile-store-badge-android" href={getGoHref('homepage-download', 'android')} aria-label={copy.nav.androidAria}>
           <img src="/images/Google_Play_Badge.png" alt="Google Play" width="162" height="48" />
         </a>
       </div>
@@ -122,10 +134,10 @@ const detailScreen = `/images/landing-recipe-detail${screenSuffix}.webp`;
 </script>
 <style>
   .landing { max-width: 1304px; margin: auto; padding: 0 32px; color: var(--tb-text-strong); }
-  .landing-header { display: flex; align-items: center; gap: 40px; padding: 28px 0; }
+  .landing-header { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; padding: 28px 0; }
   .brand { font-size: 24px; font-weight: 600; letter-spacing: -.04em; margin-right: auto; }
   .page-nav { display: flex; gap: 28px; font-size: 15px; }
-  .languages { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+  .languages { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; }
   .languages a { color: var(--tb-muted); padding: 4px 0; }
   .languages a[aria-current] { color: var(--tb-text-strong); border-bottom: 2px solid currentColor; }
   .hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; padding: 38px 0 72px; }

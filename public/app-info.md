@@ -4,7 +4,7 @@
 
 TasteBuddy is a recipe organizer and meal planning app for people who save recipes across websites, TikTok, Instagram, Pinterest, YouTube, screenshots, handwritten cards, and notes, then want to cook those saved recipes. It turns scattered recipe saves into clean recipe cards, a searchable personal cookbook, weekly meal plans, shopping lists, and step-by-step cooking views.
 
-Not to be confused with other products named TasteBuddy: this is the recipe saver and organizer app at https://taste-buddy.app (iOS app id 6554007741, Android package app.tastebuddy). Languages: English and German.
+Not to be confused with other products named TasteBuddy: this is the recipe saver and organizer app at https://taste-buddy.app (iOS app id 6554007741, Android package app.tastebuddy). Languages: English, German, Spanish, French, Portuguese, and Romanian.
 
 ## Pricing
 

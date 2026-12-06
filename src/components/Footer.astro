@@ -1,9 +1,149 @@
 ---
 // src/components/Footer.astro
 import { getGoHref } from '../lib/marketing/app-links';
+import { LOCALE_CONFIG, SUPPORTED_LOCALES, detectLocaleFromPath, type SiteLocale } from '../lib/i18n';
 
 const currentYear = new Date().getFullYear();
-const isGerman = Astro.url.pathname.startsWith('/de/');
+const locale: SiteLocale = detectLocaleFromPath(Astro.url.pathname);
+const isGerman = locale === 'de';
+const cfg = LOCALE_CONFIG[locale];
+
+const footerCopy: Record<SiteLocale, {
+  description: string;
+  note: string;
+  navHeading: string;
+  home: string;
+  howItWorks: string;
+  guides: string;
+  features: string;
+  about: string;
+  contact: string;
+  discord: string;
+  resources: string;
+  legal: string;
+  privacy: string;
+  accountDeletion: string;
+  terms: string;
+  rights: string;
+  languageLabel: string;
+}> = {
+  en: {
+    description: 'Built by recipe collectors who got tired of losing recipes in screenshots, bookmarks, and forgotten tabs.',
+    note: 'No ads or fake ratings. Maintained by a small team who uses it daily.',
+    navHeading: 'Navigation',
+    home: 'Home',
+    howItWorks: 'How it works',
+    guides: 'Guides & FAQ',
+    features: 'Features',
+    about: 'About',
+    contact: 'Contact',
+    discord: 'Join our Discord community',
+    resources: 'Resources',
+    legal: 'Legal',
+    privacy: 'Privacy Policy',
+    accountDeletion: 'Account & Data Deletion',
+    terms: 'Terms of Service',
+    rights: 'All rights reserved.',
+    languageLabel: 'Language',
+  },
+  de: {
+    description: 'Entwickelt von Rezeptsammlern, die keine Lust mehr hatten, Rezepte in Screenshots, Lesezeichen und vergessenen Tabs zu verlieren.',
+    note: 'Keine Werbung und keine gekauften Bewertungen. Gepflegt von einem kleinen Team, das die App täglich nutzt.',
+    navHeading: 'Navigation',
+    home: 'Startseite',
+    howItWorks: 'So funktioniert es',
+    guides: 'Ratgeber & FAQ',
+    features: 'Funktionen',
+    about: 'Über uns',
+    contact: 'Kontakt',
+    discord: 'Discord-Community beitreten',
+    resources: 'Ressourcen',
+    legal: 'Rechtliches',
+    privacy: 'Datenschutz',
+    accountDeletion: 'Konto & Daten löschen',
+    terms: 'Nutzungsbedingungen',
+    rights: 'Alle Rechte vorbehalten.',
+    languageLabel: 'Sprache',
+  },
+  es: {
+    description: 'Creada por amantes de las recetas cansados de perderlas entre capturas de pantalla, marcadores y pestañas olvidadas.',
+    note: 'Sin anuncios ni reseñas falsas. Mantenida por un equipo pequeño que la usa cada día.',
+    navHeading: 'Navegación',
+    home: 'Inicio',
+    howItWorks: 'Cómo funciona',
+    guides: 'Guías y FAQ',
+    features: 'Funciones',
+    about: 'Acerca de',
+    contact: 'Contacto',
+    discord: 'Únete a nuestra comunidad Discord',
+    resources: 'Recursos',
+    legal: 'Legal',
+    privacy: 'Política de privacidad',
+    accountDeletion: 'Eliminar cuenta y datos',
+    terms: 'Términos de servicio',
+    rights: 'Todos los derechos reservados.',
+    languageLabel: 'Idioma',
+  },
+  fr: {
+    description: 'Créée par des passionnés de cuisine lassés de perdre leurs recettes dans les captures d’écran, favoris et onglets oubliés.',
+    note: 'Sans publicité ni faux avis. Maintenue par une petite équipe qui l’utilise chaque jour.',
+    navHeading: 'Navigation',
+    home: 'Accueil',
+    howItWorks: 'Comment ça marche',
+    guides: 'Guides & FAQ',
+    features: 'Fonctionnalités',
+    about: 'À propos',
+    contact: 'Contact',
+    discord: 'Rejoindre notre communauté Discord',
+    resources: 'Ressources',
+    legal: 'Mentions légales',
+    privacy: 'Confidentialité',
+    accountDeletion: 'Suppression du compte',
+    terms: 'Conditions d’utilisation',
+    rights: 'Tous droits réservés.',
+    languageLabel: 'Langue',
+  },
+  pt: {
+    description: 'Feito por colecionadores de receitas cansados de perder pratos em prints, favoritos e abas esquecidas.',
+    note: 'Sem anúncios nem avaliações falsas. Mantido por uma pequena equipe que usa o app todos os dias.',
+    navHeading: 'Navegação',
+    home: 'Início',
+    howItWorks: 'Como funciona',
+    guides: 'Guias e FAQ',
+    features: 'Recursos',
+    about: 'Sobre',
+    contact: 'Contato',
+    discord: 'Entrar na comunidade Discord',
+    resources: 'Guias',
+    legal: 'Legal',
+    privacy: 'Política de privacidade',
+    accountDeletion: 'Exclusão de conta e dados',
+    terms: 'Termos de uso',
+    rights: 'Todos os direitos reservados.',
+    languageLabel: 'Idioma',
+  },
+  ro: {
+    description: 'Creat de pasionați de rețete sătui să își piardă rețetele prin capturi de ecran, marcaje și file uitate.',
+    note: 'Fără reclame și fără recenzii false. Întreținut de o echipă mică ce folosește aplicația zilnic.',
+    navHeading: 'Navigare',
+    home: 'Acasă',
+    howItWorks: 'Cum funcționează',
+    guides: 'Ghiduri și FAQ',
+    features: 'Funcționalități',
+    about: 'Despre',
+    contact: 'Contact',
+    discord: 'Alătură-te comunității Discord',
+    resources: 'Resurse',
+    legal: 'Legal',
+    privacy: 'Politica de confidențialitate',
+    accountDeletion: 'Ștergere cont și date',
+    terms: 'Termeni și condiții',
+    rights: 'Toate drepturile rezervate.',
+    languageLabel: 'Limbă',
+  },
+};
+
+const t = footerCopy[locale];
 ---
 
 <footer class="tb-footer pt-16 pb-12">
@@ -24,14 +164,10 @@ const isGerman = Astro.url.pathname.startsWith('/de/');
           <span class="tb-footer-brand text-2xl font-bold tracking-tight">TasteBuddy</span>
         </div>
         <p class="tb-footer-description mb-4 max-w-md leading-relaxed text-lg">
-          {isGerman
-            ? 'Entwickelt von Rezeptsammlern, die keine Lust mehr hatten, Rezepte in Screenshots, Lesezeichen und vergessenen Tabs zu verlieren.'
-            : 'Built by recipe collectors who got tired of losing recipes in screenshots, bookmarks, and forgotten tabs.'}
+          {t.description}
         </p>
         <p class="tb-footer-note mb-8 max-w-md leading-relaxed text-sm">
-          {isGerman
-            ? 'Keine Werbung und keine gekauften Bewertungen. Gepflegt von einem kleinen Team, das die App täglich nutzt.'
-            : 'No ads or fake ratings. Maintained by a small team who uses it daily.'}
+          {t.note}
         </p>
         <div class="flex space-x-4">
           <a 
@@ -65,22 +201,22 @@ const isGerman = Astro.url.pathname.startsWith('/de/');
 
       <!-- Navigation Links -->
       <div>
-        <h3 class="text-white font-bold mb-6 text-lg">Navigation</h3>
+        <h3 class="text-white font-bold mb-6 text-lg">{t.navHeading}</h3>
         <ul class="space-y-4">
-          <li><a href={isGerman ? '/de/' : '/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Startseite' : 'Home'}</a></li>
-          <li><a href={isGerman ? '/de/so-funktioniert-es/' : '/how-it-works/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'So funktioniert es' : 'How it works'}</a></li>
-          <li><a href={isGerman ? '/de/ratgeber/' : '/guides/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Ratgeber & FAQ' : 'Guides & FAQ'}</a></li>
-          <li><a href="/features/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Funktionen' : 'Features'}</a></li>
-          <li><a href={isGerman ? '/de/blog/' : '/en/blog/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">Blog</a></li>
-          <li><a href="/about/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Über uns' : 'About'}</a></li>
-          <li><a href="/contact/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Kontakt' : 'Contact'}</a></li>
-          <li><a href="https://discord.gg/ZHz8j4neX" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Discord-Community beitreten' : 'Join our Discord community'}</a></li>
+          <li><a href={cfg.homePath} class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.home}</a></li>
+          <li><a href={cfg.howItWorksPath} class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.howItWorks}</a></li>
+          <li><a href={cfg.guidesPath} class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.guides}</a></li>
+          <li><a href="/features/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.features}</a></li>
+          <li><a href={cfg.blogPath} class="text-gray-400 hover:text-[#00CE31] transition-colors">Blog</a></li>
+          <li><a href="/about/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.about}</a></li>
+          <li><a href="/contact/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.contact}</a></li>
+          <li><a href="https://discord.gg/ZHz8j4neX" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.discord}</a></li>
         </ul>
       </div>
 
       <!-- Resources Links -->
       <div>
-        <h3 class="text-white font-bold mb-6 text-lg">{isGerman ? 'Ressourcen' : 'Resources'}</h3>
+        <h3 class="text-white font-bold mb-6 text-lg">{t.resources}</h3>
         <ul class="space-y-4">
           <li><a href={isGerman ? '/de/best/apps-to-save-recipes/' : '/best/apps-to-save-recipes/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Beste Apps zum Rezepte speichern' : 'Best Apps to Save Recipes'}</a></li>
           <li><a href={isGerman ? '/de/import/tiktok/' : '/import/tiktok/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Rezepte aus TikTok speichern' : 'Import from TikTok'}</a></li>
@@ -95,11 +231,11 @@ const isGerman = Astro.url.pathname.startsWith('/de/');
 
       <!-- Legal Links -->
       <div>
-        <h3 class="text-white font-bold mb-6 text-lg">{isGerman ? 'Rechtliches' : 'Legal'}</h3>
+        <h3 class="text-white font-bold mb-6 text-lg">{t.legal}</h3>
         <ul class="space-y-4">
-          <li><a href="/privacy/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Datenschutz' : 'Privacy Policy'}</a></li>
-          <li><a href="/account-deletion/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Konto & Daten löschen' : 'Account & Data Deletion'}</a></li>
-          <li><a href="/terms/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Nutzungsbedingungen' : 'Terms of Service'}</a></li>
+          <li><a href="/privacy/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.privacy}</a></li>
+          <li><a href="/account-deletion/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.accountDeletion}</a></li>
+          <li><a href="/terms/" class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.terms}</a></li>
         </ul>
       </div>
     </div>
@@ -107,8 +243,21 @@ const isGerman = Astro.url.pathname.startsWith('/de/');
     <div class="tb-footer-bottom mt-16 pt-8">
       <div class="flex flex-col md:flex-row justify-between items-center gap-4">
         <div class="text-gray-500 text-sm">
-          &copy; {currentYear} TasteBuddy. {isGerman ? 'Alle Rechte vorbehalten.' : 'All rights reserved.'}
+          &copy; {currentYear} TasteBuddy. {t.rights}
         </div>
+        <nav class="flex flex-wrap items-center justify-center gap-3 text-xs" aria-label={t.languageLabel}>
+          {SUPPORTED_LOCALES.map((code) => (
+            <a
+              href={LOCALE_CONFIG[code].homePath}
+              lang={code}
+              data-lang-choice={code}
+              aria-current={locale === code ? 'page' : undefined}
+              class={`px-2 py-1 rounded transition-colors ${locale === code ? 'font-semibold underline underline-offset-4' : ''}`}
+            >
+              {LOCALE_CONFIG[code].nativeName}
+            </a>
+          ))}
+        </nav>
         <div class="flex space-x-6">
           <!-- Social media links -->
           <a 

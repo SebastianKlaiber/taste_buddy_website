@@ -1,32 +1,114 @@
 ---
 import { getGoHref, getWebAppHref } from '../lib/marketing/app-links';
+import { LOCALE_CONFIG, SUPPORTED_LOCALES, detectLocaleFromPath, type SiteLocale } from '../lib/i18n';
 
 const currentPath = Astro.url.pathname;
-const isGerman = currentPath.startsWith('/de/');
+const locale: SiteLocale = detectLocaleFromPath(currentPath);
+const cfg = LOCALE_CONFIG[locale];
+
+const labels: Record<SiteLocale, {
+  home: string;
+  homeAria: string;
+  howItWorks: string;
+  guides: string;
+  blog: string;
+  contact: string;
+  openApp: string;
+  downloadApp: string;
+  iosDownload: string;
+  androidDownload: string;
+}> = {
+  en: {
+    home: 'Home',
+    homeAria: 'TasteBuddy Homepage',
+    howItWorks: 'How it works',
+    guides: 'Guides & FAQ',
+    blog: 'Blog',
+    contact: 'Contact',
+    openApp: 'Open App',
+    downloadApp: 'Download App',
+    iosDownload: 'Download on the App Store',
+    androidDownload: 'Get it on Google Play',
+  },
+  de: {
+    home: 'Startseite',
+    homeAria: 'TasteBuddy Startseite',
+    howItWorks: "So funktioniert's",
+    guides: 'Ratgeber & FAQ',
+    blog: 'Blog',
+    contact: 'Kontakt',
+    openApp: 'Web-App öffnen',
+    downloadApp: 'App laden',
+    iosDownload: 'Im App Store laden',
+    androidDownload: 'Bei Google Play holen',
+  },
+  es: {
+    home: 'Inicio',
+    homeAria: 'Inicio de TasteBuddy',
+    howItWorks: 'Cómo funciona',
+    guides: 'Guías y FAQ',
+    blog: 'Blog',
+    contact: 'Contacto',
+    openApp: 'Abrir App',
+    downloadApp: 'Descargar',
+    iosDownload: 'Descargar en el App Store',
+    androidDownload: 'Disponible en Google Play',
+  },
+  fr: {
+    home: 'Accueil',
+    homeAria: 'Accueil TasteBuddy',
+    howItWorks: 'Comment ça marche',
+    guides: 'Guides & FAQ',
+    blog: 'Blog',
+    contact: 'Contact',
+    openApp: 'Ouvrir l’app',
+    downloadApp: 'Télécharger',
+    iosDownload: 'Télécharger dans l’App Store',
+    androidDownload: 'Disponible sur Google Play',
+  },
+  pt: {
+    home: 'Início',
+    homeAria: 'Página inicial TasteBuddy',
+    howItWorks: 'Como funciona',
+    guides: 'Guias e FAQ',
+    blog: 'Blog',
+    contact: 'Contato',
+    openApp: 'Abrir App',
+    downloadApp: 'Baixar App',
+    iosDownload: 'Baixar na App Store',
+    androidDownload: 'Disponível no Google Play',
+  },
+  ro: {
+    home: 'Acasă',
+    homeAria: 'Pagina principală TasteBuddy',
+    howItWorks: 'Cum funcționează',
+    guides: 'Ghiduri și FAQ',
+    blog: 'Blog',
+    contact: 'Contact',
+    openApp: 'Deschide App',
+    downloadApp: 'Descarcă',
+    iosDownload: 'Descarcă din App Store',
+    androidDownload: 'Disponibil pe Google Play',
+  },
+};
+
+const t = labels[locale];
 
 // Define navigation links
-const navLinks = isGerman
-  ? [
-      { text: "Startseite", href: "/de/" },
-      { text: "So funktioniert's", href: "/de/so-funktioniert-es/" },
-      { text: "Ratgeber & FAQ", href: "/de/ratgeber/" },
-      { text: "Blog", href: "/de/blog/" },
-      { text: "Kontakt", href: "/contact/" },
-    ]
-  : [
-      { text: "Home", href: "/" },
-      { text: "How it works", href: "/how-it-works/" },
-      { text: "Guides & FAQ", href: "/guides/" },
-      { text: "Blog", href: "/en/blog/" },
-      { text: "Contact", href: "/contact/" },
-    ];
+const navLinks = [
+  { text: t.home, href: cfg.homePath },
+  { text: t.howItWorks, href: cfg.howItWorksPath },
+  { text: t.guides, href: cfg.guidesPath },
+  { text: t.blog, href: cfg.blogPath },
+  { text: t.contact, href: '/contact/' },
+];
 ---
 
 <header class="tb-header sticky top-0 z-50 backdrop-blur-xl">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex justify-between items-center h-16 sm:h-20">
       <!-- Logo -->
-      <a href={isGerman ? "/de/" : "/"} class="flex items-center space-x-3" aria-label={isGerman ? "TasteBuddy Startseite" : "TasteBuddy Homepage"}>
+      <a href={cfg.homePath} class="flex items-center space-x-3" aria-label={t.homeAria}>
         <img 
           src="/images/icon-96.webp" 
           alt="TasteBuddy App Icon" 
@@ -97,13 +179,13 @@ const navLinks = isGerman
             href={getWebAppHref()}
             class="btn-secondary text-sm"
           >
-            {isGerman ? "Web-App öffnen" : "Open App"}
+            {t.openApp}
           </a>
           <a
             href={getGoHref('homepage-download')}
             class="btn-primary text-sm"
           >
-            {isGerman ? "App laden" : "Download App"}
+            {t.downloadApp}
           </a>
         </div>
       </div>
@@ -152,17 +234,31 @@ const navLinks = isGerman
           </svg>
         </button>
       </div>
+      <div class="flex flex-wrap gap-2 px-3 py-2" role="navigation" aria-label="Language">
+        {SUPPORTED_LOCALES.map((code) => (
+          <a
+            href={LOCALE_CONFIG[code].homePath}
+            lang={code}
+            data-lang-choice={code}
+            class={`rounded-full px-2.5 py-1 text-xs font-medium ${
+              locale === code ? 'tb-pill-active' : 'tb-pill'
+            }`}
+          >
+            {LOCALE_CONFIG[code].label}
+          </a>
+        ))}
+      </div>
       <a
         href={getGoHref('homepage-download', 'ios')}
         class="tb-mobile-download mobile-store-badge-ios block px-3 py-2 text-base font-medium"
       >
-        {isGerman ? "Im App Store laden" : "Download on the App Store"}
+        {t.iosDownload}
       </a>
       <a
         href={getGoHref('homepage-download', 'android')}
         class="tb-mobile-download mobile-store-badge-android px-3 py-2 text-base font-medium"
       >
-        {isGerman ? "Bei Google Play holen" : "Get it on Google Play"}
+        {t.androidDownload}
       </a>
     </div>
   </div>

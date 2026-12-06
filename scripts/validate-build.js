@@ -234,6 +234,8 @@ function collectExpectedRoutes() {
   routes.push('/de/feeds/recipe-websites-with-rss/');
   routes.push('/de/feeds/best-german-food-blogs-with-rss/');
   routes.push('/account-deletion/');
+  routes.push('/es/', '/fr/', '/pt/', '/ro/');
+  routes.push('/es/como-funciona/', '/fr/comment-ca-marche/', '/pt/como-funciona/', '/ro/cum-functioneaza/');
   articleFiles.forEach((slug) => routes.push(`/en/blog/articles/${slug}/`));
   articleFilesDe.forEach((slug) => routes.push(`/de/blog/articles/${slug}/`));
 
@@ -266,6 +268,16 @@ function validateExpectedRoutes() {
       (!html.includes('mailto:support@taste-buddy.app') || !html.includes('Delete Account'))
     ) {
       errors.push('Account deletion route is missing its support request or in-app deletion instructions');
+    }
+
+    if (
+      ['/es/', '/fr/', '/pt/', '/ro/', '/es/como-funciona/', '/fr/comment-ca-marche/', '/pt/como-funciona/', '/ro/cum-functioneaza/'].includes(route)
+    ) {
+      for (const code of ['en', 'de', 'es', 'fr', 'pt', 'ro', 'x-default']) {
+        if (!html.includes(`hreflang="${code}"`)) {
+          errors.push(`Missing hreflang="${code}" alternate: ${route}`);
+        }
+      }
     }
 
     if (

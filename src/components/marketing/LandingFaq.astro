@@ -1,12 +1,15 @@
 ---
 import { landingFaqs } from '../../lib/marketing/landing-seo';
+import { landingCopy } from '../../lib/marketing/landing-copy';
+import type { SiteLocale } from '../../lib/i18n';
 
 interface Props {
-  locale: 'en' | 'de';
+  locale: SiteLocale;
 }
 
 const { locale } = Astro.props;
 const faqs = landingFaqs[locale];
+const heading = landingCopy[locale].faqHeading;
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -19,7 +22,7 @@ const schema = {
 ---
 
 <section id="faq" aria-labelledby="faq-heading">
-  <h2 id="faq-heading">{locale === 'de' ? 'Noch Fragen?' : 'Good questions.'}</h2>
+  <h2 id="faq-heading">{heading}</h2>
   <div>
     {faqs.map(({ question, answer }) => (
       <details>
