@@ -95,7 +95,7 @@ export const howItWorksCopy: Record<SiteLocale, HowItWorksCopy> = {
       { label: 'Aufräumen', title: 'Erhalte eine klare Rezeptkarte', body: 'Zutaten, Schritte, Zeit, Portionen, Bild und Originalquelle landen an einem Ort statt in Video, Caption und Browser-Tab verteilt zu bleiben.', detail: 'Das importierte Rezept bleibt editierbar.', image: '/images/tastebuddy-rezept-details.webp', alt: 'TasteBuddy Rezeptkarte mit Zutaten, Schritten, Zeit und Portionen' },
       { label: 'Wiederfinden', title: 'Suche in deinem eigenen Kochbuch', body: 'Finde gespeicherte Rezepte nach Quelle, Kategorie oder Appetit wieder, ohne gespeicherte Beiträge, Screenshots oder Lesezeichen zu durchsuchen.', detail: 'Deine Sammlung wird zum Ausgangspunkt, nicht noch ein weiterer Feed.', image: '/images/tastebuddy-rezepte-finden.webp', alt: 'Gespeicherte Rezepte in TasteBuddy schnell wiederfinden' },
       { label: 'Planen und einkaufen', title: 'Mache aus Rezepten einen Wochenplan', body: 'Wähle die Gerichte, die du wirklich kochen willst. TasteBuddy verbindet den Plan mit einer Einkaufsliste aus den benötigten Zutaten.', detail: 'So führt dein gespeichertes Rezept direkt zum nächsten Einkauf.', image: '/images/tastebuddy-wochenplanung.webp', alt: 'Wochenplan und Einkaufsliste aus gespeicherten Rezepten in TasteBuddy' },
-      { label: 'Kochen', title: 'Folge den Schritten am Herd', body: 'Öffne das Rezept beim Kochen und arbeite die Zubereitungsschritte Schritt für Schritt ab, statt im Originalvideo vor- und zurückzuspulen.', detail: 'Das Rezept bleibt sichtbar, während du kochst.', image: '/images/tastebuddy-kochschritte.webp', alt: 'Schritt-für-Schritt-Kochmodus in TasteBuddy' },
+      { label: 'Kochen', title: 'Folge den Schritten am Herd', body: 'Öffne das Rezept beim Kochen und arbeite es Schritt für Schritt ab, statt im Originalvideo vor- und zurückzuspulen.', detail: 'Das Rezept bleibt sichtbar, während du kochst.', image: '/images/tastebuddy-kochschritte.webp', alt: 'Schritt-für-Schritt-Kochmodus in TasteBuddy' },
     ],
     proofTitle: 'Was TasteBuddy dabei nicht versteckt',
     proofItems: [
@@ -134,7 +134,7 @@ export const howItWorksCopy: Record<SiteLocale, HowItWorksCopy> = {
       { label: 'Organizar', title: 'Obtén una ficha clara y ordenada', body: 'Ingredientes, pasos, tiempo, porciones, foto y enlace original se reúnen en una sola tarjeta fácil de leer.', detail: 'Cada receta importada se puede editar.', image: '/images/tastebuddy-recipe-details.webp', alt: 'Tarjeta de receta en TasteBuddy con ingredientes y pasos' },
       { label: 'Encontrar', title: 'Busca en tu propio recetario', body: 'Encuentra recetas por ingrediente, etiqueta o antojo sin volver a bucear en marcadores ni capturas antiguas.', detail: 'Tu colección es el punto de partida, no otro feed infinito.', image: '/images/tastebuddy-find-recipes.webp', alt: 'Buscar recetas guardadas rápidamente en TasteBuddy' },
       { label: 'Planificar y comprar', title: 'Convierte tus recetas en un plan de comidas', body: 'Elige los platos que realmente quieres cocinar. TasteBuddy genera una lista de compras con los ingredientes necesarios.', detail: 'Del guardado directo al supermercado.', image: '/images/tastebuddy-meal-planning.webp', alt: 'Plan de comidas y lista de compras en TasteBuddy' },
-      { label: 'Cocinar', title: 'Sigue los pasos en la cocina', body: 'Abre la receta al cocinar y avanza paso a paso sin regresar videos ni pelear con anuncios emergentes.', detail: 'La receta permanece clara mientras cocinas.', image: '/images/tastebuddy-cooking-steps.webp', alt: 'Modo cocina paso a paso en TasteBuddy' },
+      { label: 'Cocinar', title: 'Sigue los pasos en la cocina', body: 'Abre la receta al cocinar y avanza paso a paso sin retroceder en los videos ni pelear con anuncios emergentes.', detail: 'La receta permanece clara mientras cocinas.', image: '/images/tastebuddy-cooking-steps.webp', alt: 'Modo cocina paso a paso en TasteBuddy' },
     ],
     proofTitle: 'Transparencia en cada paso',
     proofItems: [
@@ -218,7 +218,7 @@ export const howItWorksCopy: Record<SiteLocale, HowItWorksCopy> = {
     proofItems: [
       ['A fonte original fica salva', 'Você sempre pode voltar ao blog ou vídeo de origem.'],
       ['Importações são editáveis', 'Ajuste medidas ou anote seus toques pessoais quando quiser.'],
-      ['Suas receitas guiam o cardápio', 'Planeje com os pratos que você salvou, não com um feed genérico.'],
+      ['Suas receitas guiam o plano semanal', 'Planeje com os pratos que você salvou, não com um feed genérico.'],
     ],
     faqTitle: 'Dúvidas sobre o fluxo',
     faqs: [
