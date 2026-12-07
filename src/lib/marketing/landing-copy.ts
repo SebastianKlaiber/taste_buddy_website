@@ -81,7 +81,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     sourceList: ['TikTok', 'Instagram', 'Pinterest', 'YouTube', 'Foodblogs', 'Screenshots & Notizen'],
     heading: 'Weniger suchen. Mehr kochen.',
     steps: [
-      { title: 'Etwas Leckeres entdeckt? Speichern.', body: 'Teile einen Rezept-Link mit TasteBuddy oder importiere einen Screenshot oder eine Notiz. Zutaten, Zubereitung und Quelle bleiben zusammen.', link: 'So funktioniert der Import', href: '/de/so-funktioniert-es/', screen: '/images/tastebuddy-rezepte-speichern.webp', alt: 'Ein Rezept über das iPhone-Teilen-Menü in TasteBuddy speichern' },
+      { title: 'Etwas Leckeres entdeckt? Speichern.', body: 'Teile einen Rezeptlink mit TasteBuddy oder importiere einen Screenshot oder eine Notiz. Zutaten, Zubereitung und Quelle bleiben zusammen.', link: 'So funktioniert der Import', href: '/de/so-funktioniert-es/', screen: '/images/tastebuddy-rezepte-speichern.webp', alt: 'Ein Rezept über das iPhone-Teilen-Menü in TasteBuddy speichern' },
       { title: 'Deine Rezepte an einem Ort.', body: 'Die schnelle Pasta. Der Kuchen, nach dem alle fragen. Suche in deinem eigenen Kochbuch statt in alten gespeicherten Beiträgen.', link: 'Rezepte organisieren', href: '/de/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-rezepte-finden.webp', alt: 'Gespeicherte Rezepte in TasteBuddy nach Zutat durchsuchen' },
       { title: 'Planen, einkaufen, Essen auf den Tisch.', body: 'Wähle Rezepte für die Woche, übernimm die Zutaten in deine Einkaufsliste und koche Schritt für Schritt.', link: 'Mehr über die Rezept-App', href: '/de/so-funktioniert-es/', screen: '/images/tastebuddy-wochenplanung.webp', alt: 'Wochenplan aus gespeicherten Rezepten in TasteBuddy' },
     ],
@@ -110,7 +110,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
   },
   es: {
     title: 'Recetas que guardas. Por fin las cocinas.',
-    intro: '¿Esa receta que guardaste en algún sitio? Dale un hogar. Reúne tus vídeos guardados, capturas de pantalla y recetas familiares en una sola app.',
+    intro: '¿Esa receta que guardaste en algún lugar? Dale un hogar. Reúne tus videos guardados, capturas de pantalla y recetas familiares en una sola app.',
     web: 'O abrir la app web',
     download: 'Descargar TasteBuddy',
     sources: 'Desde cualquier lugar donde encuentres tu próximo plato favorito',
@@ -118,8 +118,8 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     heading: 'Busca menos. Cocina más.',
     steps: [
       { title: '¿Viste algo rico? Guárdalo.', body: 'Comparte el enlace de una receta con TasteBuddy o importa una captura o nota. Ingredientes, pasos y fuente original siempre juntos.', link: 'Cómo funciona la importación', href: '/es/como-funciona/', screen: '/images/tastebuddy-save-recipes.webp', alt: 'Compartir una receta en TasteBuddy desde el menú compartir del teléfono' },
-      { title: 'Tus recetas, todas en un solo lugar.', body: 'La pasta entre semana. La tarta que todos te piden. Busca en tu propio recetario en vez de rebuscar en publicaciones antiguas.', link: 'Organizar recetas guardadas', href: '/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-find-recipes.webp', alt: 'Buscar recetas guardadas por ingrediente en TasteBuddy' },
-      { title: 'Planifica y pon la cena en la mesa.', body: 'Elige recetas para la semana, añade los ingredientes a tu lista de la compra y sigue los pasos al cocinar.', link: 'Explorar planificación semanal', href: '/features/meal-planning/', screen: '/images/tastebuddy-meal-planning.webp', alt: 'Menú semanal creado con tus recetas guardadas en TasteBuddy' },
+      { title: 'Tus recetas, todas en un solo lugar.', body: 'La pasta entre semana. El pastel que todos te piden. Busca en tu propio recetario en vez de rebuscar en publicaciones antiguas.', link: 'Organizar recetas guardadas', href: '/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-find-recipes.webp', alt: 'Buscar recetas guardadas por ingrediente en TasteBuddy' },
+      { title: 'Planifica y pon la cena en la mesa.', body: 'Elige recetas para la semana, añade los ingredientes a tu lista de compras y sigue los pasos al cocinar.', link: 'Explorar plan de comidas', href: '/features/meal-planning/', screen: '/images/tastebuddy-meal-planning.webp', alt: 'Plan de comidas creado con tus recetas guardadas en TasteBuddy' },
     ],
     screenAlt: 'Colección de recetas y vista de detalles de TasteBuddy',
     shareCard: '/images/share-card.webp',
@@ -153,8 +153,8 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     heading: 'Cherchez moins. Cuisinez plus.',
     steps: [
       { title: 'Une bonne idée ? Enregistrez-la.', body: 'Partagez un lien de recette vers TasteBuddy ou importez une capture ou une note. Ingrédients, étapes et source restent ensemble.', link: 'Voir comment fonctionne l’import', href: '/fr/comment-ca-marche/', screen: '/images/tastebuddy-save-recipes.webp', alt: 'Partager une recette vers TasteBuddy depuis le menu de partage' },
-      { title: 'Toutes vos recettes au même endroit.', body: 'Les pâtes du soir. Le gâteau que tout le monde réclame. Recherchez dans votre propre carnet au lieu de fouiller d’anciens favoris.', link: 'Organiser ses recettes', href: '/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-find-recipes.webp', alt: 'Rechercher une recette par ingrédient dans TasteBuddy' },
-      { title: 'Planifiez. Passez à table.', body: 'Choisissez les repas de la semaine, ajoutez les ingrédients à votre liste de courses et suivez la recette étape par étape.', link: 'Découvrir le menu de la semaine', href: '/features/meal-planning/', screen: '/images/tastebuddy-meal-planning.webp', alt: 'Planification des repas de la semaine dans TasteBuddy' },
+      { title: 'Toutes vos recettes au même endroit.', body: 'Les pâtes du soir. Le gâteau que tout le monde réclame. Recherchez dans votre propre livre de recettes au lieu de fouiller d’anciens favoris.', link: 'Organiser vos recettes', href: '/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-find-recipes.webp', alt: 'Rechercher une recette par ingrédient dans TasteBuddy' },
+      { title: 'Planifiez. Passez à table.', body: 'Choisissez les repas de la semaine, ajoutez les ingrédients à votre liste de courses et suivez la recette étape par étape.', link: 'Découvrir le planning de repas', href: '/features/meal-planning/', screen: '/images/tastebuddy-meal-planning.webp', alt: 'Planning de repas de la semaine dans TasteBuddy' },
     ],
     screenAlt: 'Collection de recettes et fiche détaillée TasteBuddy',
     shareCard: '/images/share-card.webp',
@@ -189,7 +189,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     steps: [
       { title: 'Achou algo gostoso? Salve.', body: 'Compartilhe o link de uma receita com o TasteBuddy ou importe um print ou nota. Ingredientes, modo de preparo e fonte ficam juntos.', link: 'Veja como funciona a importação', href: '/pt/como-funciona/', screen: '/images/tastebuddy-save-recipes.webp', alt: 'Compartilhar uma receita com o TasteBuddy pelo menu de compartilhamento' },
       { title: 'Suas receitas em um só lugar.', body: 'A massa rápida da semana. O bolo que todo mundo pede. Pesquise no seu próprio livro de receitas em vez de rolar posts antigos.', link: 'Organizar receitas salvas', href: '/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-find-recipes.webp', alt: 'Buscar receitas salvas por ingrediente no TasteBuddy' },
-      { title: 'Planeje a semana e vá para a cozinha.', body: 'Escolha as receitas da semana, leve os ingredientes para a lista de compras e siga o passo a passo na hora de cozinhar.', link: 'Explorar cardápio semanal', href: '/features/meal-planning/', screen: '/images/tastebuddy-meal-planning.webp', alt: 'Planejamento semanal de refeições no TasteBuddy' },
+      { title: 'Planeje a semana e vá para a cozinha.', body: 'Escolha as receitas da semana, leve os ingredientes para a lista de compras e siga o passo a passo na hora de cozinhar.', link: 'Explorar plano semanal', href: '/features/meal-planning/', screen: '/images/tastebuddy-meal-planning.webp', alt: 'Plano semanal de refeições no TasteBuddy' },
     ],
     screenAlt: 'Coleção de receitas e detalhes de receita no TasteBuddy',
     shareCard: '/images/share-card.webp',
@@ -222,8 +222,8 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     sourceList: ['TikTok', 'Instagram', 'Pinterest', 'YouTube', 'Bloguri culinare', 'Capturi și notițe'],
     heading: 'Cauți mai puțin. Gătești mai mult.',
     steps: [
-      { title: 'Ai găsit ceva bun? Salvează.', body: 'Trimite linkul unei rețete în TasteBuddy sau importă o captură de ecran ori o notiță. Ingredientele, pașii și sursa rămân împreună.', link: 'Vezi cum funcționează importul', href: '/ro/cum-functioneaza/', screen: '/images/tastebuddy-save-recipes.webp', alt: 'Partajarea unei rețete în TasteBuddy din meniul telefonului' },
-      { title: 'Toate rețetele tale într-un singur loc.', body: 'Pastele rapide din timpul săptămânii. Prăjitura cerută de toți. Caută în propria carte de rețete în loc să derulezi postări vechi.', link: 'Organizează rețetele salvate', href: '/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-find-recipes.webp', alt: 'Căutarea rețetelor salvate după ingredient în TasteBuddy' },
+      { title: 'Ai găsit ceva bun? Salvează.', body: 'Trimite linkul unei rețete în TasteBuddy sau importă o captură de ecran ori o notiță. Ingredientele, pașii și sursa rămân împreună.', link: 'Vezi cum funcționează importul', href: '/ro/cum-functioneaza/', screen: '/images/tastebuddy-save-recipes.webp', alt: 'Distribuirea unei rețete în TasteBuddy din meniul telefonului' },
+      { title: 'Toate rețetele tale într-un singur loc.', body: 'Pastele rapide din timpul săptămânii. Prăjitura cerută de toți. Caută în propria carte de bucate în loc să derulezi postări vechi.', link: 'Organizează rețetele salvate', href: '/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-find-recipes.webp', alt: 'Căutarea rețetelor salvate după ingredient în TasteBuddy' },
       { title: 'Fă un plan și pune cina pe masă.', body: 'Alege rețetele săptămânii, adaugă ingredientele în lista de cumpărături și urmează pașii simpli când gătești.', link: 'Planificarea meselor', href: '/features/meal-planning/', screen: '/images/tastebuddy-meal-planning.webp', alt: 'Plan săptămânal de mese creat în TasteBuddy' },
     ],
     screenAlt: 'Colecția de rețete și detaliile unei rețete în TasteBuddy',
