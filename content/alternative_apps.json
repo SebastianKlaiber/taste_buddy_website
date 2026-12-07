@@ -29,7 +29,7 @@
       "Macht aus gespeicherten Rezepten einen Wochenplan und eine Einkaufsliste",
       "Eine durchsuchbare persönliche Sammlung auf iOS, Android und im Web"
     ],
-    "tradeoff": "Gebaut für die Organisation von Rezepten, die Sie anderswo finden, nicht für einen großen eigenen Rezeptkatalog",
+    "tradeoff": "Gebaut für die Organisation von Rezepten, die du anderswo findest, nicht für einen großen eigenen Rezeptkatalog",
     "source_of_truth": ["public/app-info.md", "content/comparisons.json"],
     "last_reviewed_at": "2026-10-19"
   },

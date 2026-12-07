@@ -85,19 +85,19 @@
     "faq": [
       {
         "question": "Wie speichere ich Rezepte aus TikTok?",
-        "answer": "Teilen Sie den TikTok-Link direkt an TasteBuddy oder fügen Sie die URL in der App ein. Daraus entsteht eine übersichtliche Rezeptkarte in Ihrer Sammlung, die Sie durchsuchen, im Wochenplan eintragen und für die Einkaufsliste nutzen können."
+        "answer": "Teile den TikTok-Link direkt mit TasteBuddy oder füge die URL in der App ein. Daraus entsteht ein übersichtliches Rezept in deiner Sammlung, das du durchsuchen, im Wochenplan eintragen und für die Einkaufsliste nutzen kannst."
       },
       {
         "question": "Kann ich TikTok-Rezepte kostenlos speichern?",
-        "answer": "Ja. TasteBuddy können Sie kostenlos auf iOS, Android und im Web starten; Premium-Funktionen sind optional."
+        "answer": "Ja. Du kannst TasteBuddy kostenlos auf iOS, Android und im Web starten; TasteBuddy Premium schaltet unbegrenzte Importe sowie Wochenplan, Einkaufsliste und Kochmodus frei."
       },
       {
         "question": "Was tun, wenn das Rezept im Link-in-Bio steht?",
-        "answer": "Kopieren Sie einfach die Ziel-URL des verlinkten Foodblogs und fügen Sie sie direkt in TasteBuddy ein – die App übernimmt Zutaten und Schritte automatisch."
+        "answer": "Kopiere einfach die Ziel-URL des verlinkten Foodblogs und füge sie direkt in TasteBuddy ein – die App übernimmt Zutaten und Schritte automatisch."
       },
       {
         "question": "Was passiert nach dem Import?",
-        "answer": "Das Rezept bleibt dauerhaft in Ihrer durchsuchbaren Sammlung, lässt sich auf beliebige Portionen umrechnen und direkt in Wochenplan und Einkaufsliste übernehmen."
+        "answer": "Das Rezept bleibt dauerhaft in deiner durchsuchbaren Sammlung, lässt sich auf beliebige Portionen umrechnen und direkt in Wochenplan und Einkaufsliste übernehmen."
       }
     ],
     "proof_points": [
@@ -193,15 +193,15 @@
     "faq": [
       {
         "question": "Wie speichere ich ein Rezept aus einem Instagram-Reel?",
-        "answer": "Tippen Sie beim Reel auf Teilen und wählen Sie TasteBuddy aus – oder kopieren Sie den Link in die App. TasteBuddy erstellt daraus eine übersichtliche Rezeptkarte mit Zutaten und Schritten."
+        "answer": "Tippe beim Reel auf Teilen und wähle TasteBuddy aus – oder kopiere den Link in die App. TasteBuddy erstellt daraus ein übersichtliches Rezept mit Zutaten und Schritten."
       },
       {
         "question": "Kann ich auch Rezepte aus Instagram-Stories speichern?",
-        "answer": "Ja. Machen Sie einfach einen Screenshot der Story oder Karussell-Folie und importieren Sie das Bild in TasteBuddy, bevor die Story nach 24 Stunden verschwindet."
+        "answer": "Ja. Mach einfach einen Screenshot der Story oder Karussell-Folie und importiere das Bild in TasteBuddy, bevor die Story nach 24 Stunden verschwindet."
       },
       {
         "question": "Warum reicht der Gespeichert-Ordner in Instagram nicht aus?",
-        "answer": "In Instagram können Sie nicht nach Zutaten filtern, keine Portionen umrechnen und keine Einkaufsliste erzeugen. Zudem gehen Rezepte verloren, sobald ein Post gelöscht wird."
+        "answer": "In Instagram kannst du nicht nach Zutaten filtern, keine Portionen umrechnen und keine Einkaufsliste erzeugen. Zudem gehen Rezepte verloren, sobald ein Post gelöscht wird."
       },
       {
         "question": "Funktioniert der Instagram-Import auf iPhone und Android?",
@@ -301,7 +301,7 @@
     "faq": [
       {
         "question": "Wie mache ich aus einem YouTube-Kochvideo ein geschriebenes Rezept?",
-        "answer": "Teilen Sie den YouTube-Link an TasteBuddy oder fügen Sie die URL in der App ein. TasteBuddy erstellt daraus eine übersichtliche Rezeptkarte mit Zutaten und klaren Zubereitungsschritten."
+        "answer": "Teile den YouTube-Link mit TasteBuddy oder füge die URL in der App ein. TasteBuddy erstellt daraus ein übersichtliches Rezept mit Zutaten und klaren Zubereitungsschritten."
       },
       {
         "question": "Funktioniert der Import auch mit YouTube Shorts?",
@@ -309,7 +309,7 @@
       },
       {
         "question": "Bleibt der Link zum Originalvideo erhalten?",
-        "answer": "Ja. Die Originalquelle bleibt am Rezept gespeichert, sodass Sie bei bestimmten Handgriffen jederzeit direkt ins Video springen können."
+        "answer": "Ja. Die Originalquelle bleibt am Rezept gespeichert, sodass du bei bestimmten Handgriffen jederzeit direkt ins Video springen kannst."
       },
       {
         "question": "Kann ich YouTube-Rezepte in meinen Wochenplan übernehmen?",
@@ -417,7 +417,7 @@
       },
       {
         "question": "Was tun bei Pins, die nur ein Bild oder eine Infografik zeigen?",
-        "answer": "Speichern Sie das Bild oder machen Sie einen Screenshot und nutzen Sie den Foto-Import von TasteBuddy, um eine bearbeitbare Rezeptkarte zu erstellen."
+        "answer": "Speichere das Bild oder mach einen Screenshot und nutze den Foto-Import von TasteBuddy, um ein bearbeitbares Rezept zu erstellen."
       },
       {
         "question": "Landen Pinterest-Rezepte in derselben Sammlung wie TikTok- und Blog-Rezepte?",
@@ -515,7 +515,7 @@
     "faq": [
       {
         "question": "Kann ich nur einzelne Notion-Rezepte importieren?",
-        "answer": "Ja. Der Notion-Import zeigt Ihnen die Einträge Ihrer Datenbank an, sodass Sie gezielt einzelne Rezeptseiten auswählen können."
+        "answer": "Ja. Der Notion-Import zeigt dir die Einträge deiner Datenbank an, sodass du gezielt einzelne Rezeptseiten auswählen kannst."
       },
       {
         "question": "Warum lohnt sich der Wechsel von Notion zu einer Rezept-App?",
@@ -523,11 +523,11 @@
       },
       {
         "question": "Werden meine Seiten in Notion verändert oder gelöscht?",
-        "answer": "Nein. TasteBuddy liest Ihre ausgewählten Einträge nur aus und legt strukturierte Kopien in Ihrem TasteBuddy-Kochbuch an – Ihr Notion-Workspace bleibt unverändert."
+        "answer": "Nein. TasteBuddy liest deine ausgewählten Einträge nur aus und legt strukturierte Kopien in deinem TasteBuddy-Kochbuch an – dein Notion-Workspace bleibt unverändert."
       },
       {
         "question": "Wie werden Zutaten und Zubereitungsschritte übernommen?",
-        "answer": "TasteBuddy strukturiert den Inhalt in übersichtliche Zutatenlisten und Schritte, damit Sie beim Kochen abhaken und direkt Einkaufslisten erstellen können."
+        "answer": "TasteBuddy strukturiert den Inhalt in übersichtliche Zutatenlisten und Schritte, damit du beim Kochen abhaken und direkt Einkaufslisten erstellen kannst."
       }
     ],
     "proof_points": [
@@ -621,7 +621,7 @@
     "faq": [
       {
         "question": "Muss ich meinen ganzen Obsidian Vault importieren?",
-        "answer": "Nein. Der Obsidian-Import ist ordnerbasiert und lässt Sie gezielt nur die Markdown-Dateien auswählen, die tatsächlich Rezepte enthalten."
+        "answer": "Nein. Der Obsidian-Import ist ordnerbasiert und lässt dich gezielt nur die Markdown-Dateien auswählen, die tatsächlich Rezepte enthalten."
       },
       {
         "question": "Warum TasteBuddy statt oder neben Obsidian für Rezepte nutzen?",
@@ -638,7 +638,7 @@
     ],
     "proof_points": [
       "Ordnerbasierter Obsidian-Markdown-Import mit Dateiauswahl und Batch-Übernahme.",
-      "Lässt Ihren lokalen Vault unangetastet und macht Rezepte auf iOS, Android und im Web alltagstauglich.",
+      "Lässt deinen lokalen Vault unangetastet und macht Rezepte auf iOS, Android und im Web alltagstauglich.",
       "Ideal kombinierbar mit dem TasteBuddy-Connector für Claude und dem MCP-Setup."
     ],
     "seo_title": "Rezepte aus Obsidian importieren | TasteBuddy"

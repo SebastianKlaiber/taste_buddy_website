@@ -137,7 +137,7 @@ export function getFeedDirectoryPage(locale: Locale, slug: string) {
       'recipe-websites-with-rss': {
         title: 'Rezept-Websites mit RSS-Feeds',
         description:
-          'Eine kuratierte Liste von Rezept-Websites mit RSS-Feeds, die Sie in TasteBuddy abonnieren koennen.',
+          'Eine kuratierte Liste von Rezept-Websites mit RSS-Feeds, die du in TasteBuddy abonnieren kannst.',
         primary_keyword: 'rezept websites mit rss',
       },
       'best-german-food-blogs-with-rss': {
