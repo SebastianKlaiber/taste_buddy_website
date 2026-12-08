@@ -188,6 +188,48 @@ const pageTitle = recipe ? `${title} | TasteBuddy` : 'Open this recipe in TasteB
 const pageDescription = recipe
   ? description || 'Preview this shared recipe and save the full recipe in TasteBuddy.'
   : 'This shared TasteBuddy recipe is no longer available.';
+
+const toIsoDuration = (value: unknown) => {
+  if (typeof value === 'number' && Number.isFinite(value) && value > 0) {
+    return `PT${Math.round(value)}M`;
+  }
+  return undefined;
+};
+
+const recipeStructuredData = recipe
+  ? {
+      "@context": "https://schema.org",
+      "@type": "Recipe",
+      name: title,
+      ...(description ? { description } : {}),
+      ...(imageUrl ? { image: [imageUrl] } : {}),
+      ...(recipe?.servings ? { recipeYield: String(recipe.servings) } : {}),
+      ...(toIsoDuration(recipe?.prep_time ?? recipe?.prepTime ?? recipe?.preparation_time)
+        ? { prepTime: toIsoDuration(recipe?.prep_time ?? recipe?.prepTime ?? recipe?.preparation_time) }
+        : {}),
+      ...(toIsoDuration(recipe?.cook_time ?? recipe?.cookTime ?? recipe?.cooking_time)
+        ? { cookTime: toIsoDuration(recipe?.cook_time ?? recipe?.cookTime ?? recipe?.cooking_time) }
+        : {}),
+      ...(ingredients.length > 0 ? { recipeIngredient: ingredients } : {}),
+      ...(instructions.length > 0
+        ? {
+            recipeInstructions: instructions.map((text) => ({
+              "@type": "HowToStep",
+              text,
+            })),
+          }
+        : {}),
+      author: {
+        "@type": "Organization",
+        name: "TasteBuddy",
+        url: "https://taste-buddy.app",
+      },
+    }
+  : null;
+
+const safeRecipeStructuredDataJson = recipeStructuredData
+  ? JSON.stringify(recipeStructuredData).replace(/</g, '\\u003c')
+  : null;
 ---
 
 <Layout
@@ -197,6 +239,9 @@ const pageDescription = recipe
   socialImageAlt={title}
   appArgument={appArgument}
 >
+  {safeRecipeStructuredDataJson && (
+    <script slot="head" type="application/ld+json" set:html={safeRecipeStructuredDataJson} />
+  )}
   <Main>
     <section class="py-8 sm:py-12">
       <div class="mx-auto max-w-5xl px-4 sm:px-6">

@@ -148,6 +148,57 @@ export async function getSharedTaste(token) {
 }
 
 /**
+ * Fetches a short-lived shopping list export snapshot from the shopping-list-export Edge Function.
+ * @param {string} token - Export UUID token from /export/shopping-list/<token>
+ * @returns {Promise<{ status: 'found', data: { title: string, items: string[], locale: string | null, expires_at: string | null } } | { status: 'expired' } | { status: 'not_found' } | { status: 'error' }>}
+ */
+export async function getShoppingListExport(token) {
+  const normalizedToken = String(token ?? '').trim();
+  if (!uuidPattern.test(normalizedToken)) {
+    return { status: 'not_found' };
+  }
+
+  const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL;
+  const supabaseAnonKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY;
+
+  if (!supabaseUrl || !supabaseAnonKey) {
+    console.error('Missing Supabase public credentials');
+    return { status: 'error' };
+  }
+
+  try {
+    const response = await fetch(`${supabaseUrl}/functions/v1/shopping-list-export`, {
+      method: 'POST',
+      headers: {
+        apikey: supabaseAnonKey,
+        authorization: `Bearer ${supabaseAnonKey}`,
+        'content-type': 'application/json',
+      },
+      body: JSON.stringify({ token: normalizedToken }),
+      signal: AbortSignal.timeout(6000),
+    });
+
+    if (response.status === 410) {
+      return { status: 'expired' };
+    }
+
+    if (response.status === 404 || response.status === 400) {
+      return { status: 'not_found' };
+    }
+
+    if (!response.ok) {
+      console.error('Error fetching shopping list export:', response.status);
+      return { status: 'error' };
+    }
+
+    return { status: 'found', data: await response.json() };
+  } catch (err) {
+    console.error('Unexpected error fetching shopping list export:', err instanceof Error ? err.message : err);
+    return { status: 'error' };
+  }
+}
+
+/**
  * Fetches recipe data directly from the recipes table
  * @param {string|number} id - The recipe ID to fetch
  * @returns {Promise<Object|null>} - The formatted recipe data or null if not found
