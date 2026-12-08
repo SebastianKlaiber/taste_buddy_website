@@ -163,21 +163,21 @@
     "slug": "seo-instagram-de",
     "source": "website",
     "medium": "seo_landing",
-    "campaign": "instagram-rezepte-speichern",
+    "campaign": "de-import-instagram",
     "content": "de-landing",
     "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-instagram-de&mt=8",
-    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dinstagram-rezepte-speichern%26utm_content%3Dde-landing",
-    "fallback_url": "https://taste-buddy.app/instagram-rezepte-speichern/"
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dde-import-instagram%26utm_content%3Dde-landing",
+    "fallback_url": "https://taste-buddy.app/de/import/instagram/"
   },
   {
     "slug": "seo-tiktok-de",
     "source": "website",
     "medium": "seo_landing",
-    "campaign": "tiktok-rezepte-speichern",
+    "campaign": "de-import-tiktok",
     "content": "de-landing",
     "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-tiktok-de&mt=8",
-    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dtiktok-rezepte-speichern%26utm_content%3Dde-landing",
-    "fallback_url": "https://taste-buddy.app/tiktok-rezepte-speichern/"
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dde-import-tiktok%26utm_content%3Dde-landing",
+    "fallback_url": "https://taste-buddy.app/de/import/tiktok/"
   },
   {
     "slug": "seo-no-sub-de",
@@ -193,20 +193,20 @@
     "slug": "seo-instagram-en",
     "source": "website",
     "medium": "seo_landing",
-    "campaign": "save-instagram-recipes",
+    "campaign": "import-instagram",
     "content": "en-landing",
     "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-instagram-en&mt=8",
-    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dsave-instagram-recipes%26utm_content%3Den-landing",
-    "fallback_url": "https://taste-buddy.app/save-instagram-recipes/"
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dimport-instagram%26utm_content%3Den-landing",
+    "fallback_url": "https://taste-buddy.app/import/instagram/"
   },
   {
     "slug": "seo-recime-en",
     "source": "website",
     "medium": "seo_landing",
-    "campaign": "recime-alternative",
+    "campaign": "alternatives-recime",
     "content": "en-landing",
     "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-recime-en&mt=8",
-    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Drecime-alternative%26utm_content%3Den-landing",
-    "fallback_url": "https://taste-buddy.app/recime-alternative/"
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dalternatives-recime%26utm_content%3Den-landing",
+    "fallback_url": "https://taste-buddy.app/alternatives/recime/"
   }
 ]

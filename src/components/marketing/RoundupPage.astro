@@ -11,6 +11,7 @@ import stats from '../../../content/stats.json';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
+import PricingSection from './PricingSection.astro';
 
 interface Props {
   record: RoundupRecord;
@@ -137,19 +138,14 @@ const structuredData = [
 
   <Main>
     <article class="max-w-5xl mx-auto py-12">
-      <header class="mb-10 rounded-3xl border border-[#2A2D24]/30 bg-[#1C2513]/80 p-6 sm:p-8">
-        <p class="mb-4 text-sm uppercase tracking-[0.2em] text-[#8FECA8]">{record.primary_keyword}</p>
-        <h1 class="mb-4 text-3xl font-bold text-white sm:text-5xl">{record.title}</h1>
+      <header class="mb-8 rounded-3xl border border-[#2A2D24]/30 bg-[#1C2513]/80 p-6 sm:p-8">
+        <p class="mb-3 text-sm uppercase tracking-[0.2em] text-[#8FECA8]">{record.primary_keyword}</p>
+        <h1 class="mb-3 text-3xl font-bold text-white sm:text-5xl">{record.title}</h1>
         <p class="max-w-3xl text-lg text-gray-300">{record.intro}</p>
-        <p class="mt-6 max-w-3xl text-sm text-gray-400">{labels.disclosure}</p>
+        <p class="mt-4 max-w-3xl text-sm text-gray-400">{labels.disclosure}</p>
       </header>
 
-      <section class="mb-10 rounded-2xl border border-[#00CE31]/40 bg-[#1C2513]/80 p-6">
-        <h2 class="mb-4 text-2xl font-semibold text-white">{labels.quickAnswer}</h2>
-        <p class="text-lg text-gray-200">{record.quick_answer}</p>
-      </section>
-
-      <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
+      <section class="mb-10 rounded-2xl border border-[#00CE31]/40 bg-[#14180F] p-6">
         <h2 class="mb-4 text-2xl font-semibold text-white">{labels.comparisonTable}</h2>
         <div class="overflow-x-auto">
           <table class="w-full min-w-[640px] border-collapse text-left text-sm text-gray-300">
@@ -164,8 +160,8 @@ const structuredData = [
             </thead>
             <tbody>
               {apps.map((app, index) => (
-                <tr class="border-b border-[#2A2D24]/30 last:border-b-0">
-                  <td class="p-3 text-[#8FECA8]">{index + 1}</td>
+                <tr class:list={['border-b border-[#2A2D24]/30 last:border-b-0', app.slug === 'tastebuddy' && 'bg-[#1C2513]/60']}>
+                  <td class="p-3 font-semibold text-[#8FECA8]">{index + 1}</td>
                   <td class="p-3 font-medium text-white">
                     <a class="hover:text-[#8FECA8]" href={`#${app.slug}`}>{app.name}</a>
                   </td>
@@ -177,6 +173,12 @@ const structuredData = [
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#1C2513]/80 p-6">
+        <h2 class="mb-3 text-2xl font-semibold text-white">{labels.quickAnswer}</h2>
+        <p class="mb-6 text-lg text-gray-200">{record.quick_answer}</p>
+        <DownloadCtas slug={record.cta_variant} primaryLabel={labels.ctaPrimary} secondaryLabel={labels.ctaSecondary} />
       </section>
 
       <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
@@ -270,6 +272,8 @@ const structuredData = [
           })}
         </ol>
       </section>
+
+      <PricingSection locale={locale} ctaSlug={record.cta_variant} compact />
 
       <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
         <h2 class="mb-4 text-2xl font-semibold text-white">{labels.faq}</h2>

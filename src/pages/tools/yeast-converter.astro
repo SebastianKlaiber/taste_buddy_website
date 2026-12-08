@@ -8,9 +8,9 @@ import '../../components/tools/yeast-tool-page.css';
 
 export const prerender = true;
 
-const title = 'Yeast Converter: Fresh, Active Dry & Instant | TasteBuddy';
+const title = 'Yeast Converter: 0.25 oz = 2 ¼ tsp (1 Packet) | Free Tool';
 const description =
-  'Free yeast converter: fresh yeast to dry yeast, instant to active dry, packets, tsp and grams. Plus sourdough starter swaps and baking powder vs. baking soda.';
+  '0.25 oz yeast equals 2 ¼ tsp (7 g / 1 packet). Convert fresh, active dry & instant yeast, packets, tsp, oz & grams instantly with our free baking tool.';
 const url = `${SITE_URL}/tools/yeast-converter/`;
 const alternates = {
   en: url,
@@ -19,6 +19,11 @@ const alternates = {
 };
 
 const faq = [
+  {
+    question: 'How many teaspoons is 0.25 oz of yeast?',
+    answer:
+      '0.25 oz (¼ oz) of dry yeast equals 2 ¼ teaspoons, which is 7 grams or 1 standard US yeast packet. That volume applies to both active dry and instant yeast; by baking strength, use about 20% less instant yeast (≈ 1 ¾ tsp) when substituting for active dry yeast.',
+  },
   {
     question: 'How do I convert fresh yeast to dry yeast?',
     answer:
@@ -82,15 +87,35 @@ const appStructuredData = {
   <script type="application/ld+json" set:html={JSON.stringify(faqStructuredData)} />
   <Main>
     <div class="ytool mx-auto max-w-4xl py-10 sm:py-14">
-      <header class="mb-8">
+      <header class="mb-6">
         <p class="ytool-eyebrow"><a href="/tools/">Free kitchen tools</a></p>
-        <h1 class="ytool-h1">Yeast converter: fresh, active dry and instant yeast</h1>
+        <h1 class="ytool-h1">Yeast converter: 0.25 oz to tsp, packets, fresh &amp; instant</h1>
         <p class="ytool-lead">
           Convert fresh yeast to dry yeast, instant yeast to active dry, and packets, teaspoons, ounces or cubes to
           grams. Work out how much yeast your flour needs, swap yeast for sourdough starter, and check baking powder
           versus baking soda.
         </p>
       </header>
+
+      <section
+        class="mb-8 rounded-2xl border border-[#00CE31]/40 bg-[#1C2513]/80 p-5 sm:p-6"
+        aria-labelledby="quick-answer-heading"
+      >
+        <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#8FECA8] mb-1">Quick answer</p>
+        <h2 id="quick-answer-heading" class="text-xl sm:text-2xl font-bold text-white">
+          0.25 oz yeast = 2 ¼ tsp = 7 g (1 standard US packet)
+        </h2>
+        <p class="mt-2 text-sm sm:text-base text-gray-300">
+          One ¼ oz (0.25 oz) packet of active dry or instant yeast measures <strong>2 ¼ teaspoons</strong> (7 grams)
+          and replaces about <strong>21 g (¾ oz) of fresh cake yeast</strong>. Swapping active dry for instant? Use
+          about <strong>1 ¾ tsp</strong> (≈ 20% less) instant yeast.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium text-gray-200">
+          <span class="rounded-full border border-[#2A2D24] bg-[#14180F] px-3 py-1">0.25 oz = 2 ¼ tsp = 7 g</span>
+          <span class="rounded-full border border-[#2A2D24] bg-[#14180F] px-3 py-1">1 tsp dry yeast ≈ 3.1 g</span>
+          <span class="rounded-full border border-[#2A2D24] bg-[#14180F] px-3 py-1">1 EU cube (42 g fresh) = 2 packets (14 g instant)</span>
+        </div>
+      </section>
 
       <YeastConverter lang="en" />
 
@@ -168,11 +193,11 @@ const appStructuredData = {
           </a>
           <a
             class="btn-secondary"
-            href="/features/recipe-organizer/"
+            href="/best/apps-to-save-recipes/"
             data-track-event="marketing_cta_clicked"
-            data-track-payload={JSON.stringify({ cta_slug: 'yeast-converter', cta_label: 'How the recipe organizer works', cta_variant: 'secondary', destination: 'recipe_organizer_feature' })}
+            data-track-payload={JSON.stringify({ cta_slug: 'yeast-converter', cta_label: 'Best apps to save recipes', cta_variant: 'secondary', destination: 'best_apps_roundup' })}
           >
-            How the recipe organizer works
+            Compare the best recipe apps
           </a>
         </div>
       </section>

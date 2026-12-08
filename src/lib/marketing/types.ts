@@ -57,6 +57,12 @@ export interface AlternativesFaq {
   answer: string;
 }
 
+export interface HeadToHeadRow {
+  criterion: string;
+  tastebuddy: string;
+  competitor: string;
+}
+
 export interface AlternativesRecord extends BaseMarketingRecord {
   page_type: 'alternatives';
   competitor: string;
@@ -64,6 +70,16 @@ export interface AlternativesRecord extends BaseMarketingRecord {
   intro: string;
   switch_reasons: string[];
   switch_steps?: string[];
+  migration_callout?: {
+    heading: string;
+    summary: string;
+  };
+  head_to_head?: {
+    heading: string;
+    intro: string;
+    rows: HeadToHeadRow[];
+    note?: string;
+  };
   selection_criteria: string[];
   app_slugs: string[];
   faq: AlternativesFaq[];
@@ -106,9 +122,17 @@ export interface ImportSourceFaq {
   answer: string;
 }
 
+export interface ImportSourceHighlight {
+  title: string;
+  body: string;
+}
+
 export interface ImportSourceRecord extends BaseMarketingRecord {
   page_type: 'import_source';
   source_name: string;
+  intro?: string;
+  highlights_heading?: string;
+  highlights?: ImportSourceHighlight[];
   supported_workflows: string[];
   limitations: string[];
   faq: ImportSourceFaq[];
@@ -176,4 +200,5 @@ export interface ArticleRecord {
   description: string;
   date: string;
   author: string;
+  faq?: { question: string; answer: string }[];
 }

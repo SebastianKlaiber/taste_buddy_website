@@ -2,9 +2,9 @@
   {
     "slug": "apps-to-save-recipes",
     "locale": "en",
-    "title": "The Best Apps to Save Recipes in 2026",
-    "seo_title": "Best App to Save Recipes (2026): 8 Recipe Saver Apps Compared",
-    "description": "Which app should you use to save recipes from TikTok, Instagram, blogs, and screenshots? Eight recipe saver apps compared by import, devices, and price.",
+    "title": "The Best Apps to Save & Collect Recipes in 2026",
+    "seo_title": "Best App to Save & Collect Recipes (2026 Comparison)",
+    "description": "Compare the 8 best apps to save & collect recipes from TikTok, Instagram, blogs & screenshots in 2026—by import sources, devices, meal plans & pricing.",
     "primary_keyword": "best app to save recipes",
     "search_intent": "comparison",
     "page_type": "roundup",
@@ -14,7 +14,7 @@
       "TasteBuddy turns saved recipes into meal plans and shopping lists on iOS, Android, and web."
     ],
     "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-08",
     "intro": "Most recipes are no longer found in cookbooks. They show up in TikTok videos, Instagram posts, Pinterest pins, food blogs, and screenshots. A good recipe saver app pulls all of those into one place, turns them into readable recipe cards, and helps you actually cook them.",
     "quick_answer": "TasteBuddy is the best app to save recipes if you collect them from many places, such as TikTok, Instagram, Pinterest, food blogs, screenshots, and handwritten cards, and want them in one searchable cookbook with meal planning and shopping lists on iPhone, Android, and the web. Paprika suits cooks who want a classic recipe manager with desktop apps, Mela and Pestle suit Apple-only households, and ReciMe suits people who save mostly from Instagram and TikTok.",
     "selection_criteria": [
@@ -49,19 +49,22 @@
     ],
     "internal_links": [
       { "href": "/import/tiktok/", "label": "Save recipes from TikTok" },
+      { "href": "/import/instagram/", "label": "Save recipes from Instagram Reels" },
       { "href": "/import/pinterest/", "label": "Save recipes from Pinterest" },
+      { "href": "/alternatives/yummly/", "label": "Best Yummly alternatives (2026)" },
+      { "href": "/alternatives/recime/", "label": "Best ReciMe alternatives (2026)" },
       { "href": "/solutions/organize-saved-recipes/", "label": "Organize saved recipes" },
-      { "href": "/alternatives/", "label": "Recipe app alternatives" },
+      { "href": "/alternatives/", "label": "All recipe app alternatives" },
       { "href": "/features/recipe-organizer/", "label": "TasteBuddy recipe organizer features" }
     ]
   },
   {
     "slug": "apps-to-save-recipes",
     "locale": "de",
-    "title": "Die besten Apps zum Rezepte speichern 2026",
-    "seo_title": "Beste App zum Rezepte speichern 2026: 7 Rezept-Apps im Vergleich",
-    "description": "Welche App speichert Rezepte aus TikTok, Instagram, Foodblogs und Screenshots? Sieben Rezept-Apps im Vergleich: Import, Geräte, Planung und Preis.",
-    "primary_keyword": "app rezepte speichern",
+    "title": "Beste Rezept-App 2026: 7 Apps zum Rezepte speichern im Test",
+    "seo_title": "Beste Rezept-App 2026: Instagram, TikTok & Kochbuch im Test",
+    "description": "7 Rezept-Apps 2026 im Vergleich: Speichere Rezepte aus TikTok, Instagram, Blogs & Screenshots mit Wochenplan, Einkaufsliste & Preisen. Jetzt vergleichen.",
+    "primary_keyword": "beste rezept app",
     "search_intent": "comparison",
     "page_type": "roundup",
     "source_of_truth": ["public/app-info.md", "content/alternative_apps.json"],
@@ -70,7 +73,7 @@
       "TasteBuddy macht aus gespeicherten Rezepten Wochenpläne und Einkaufslisten auf iOS, Android und im Web."
     ],
     "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-12-03",
+    "last_reviewed_at": "2026-12-08",
     "intro": "Rezepte stehen heute selten im Kochbuch. Sie tauchen in TikTok-Videos, Instagram-Posts, Pinterest-Pins, Foodblogs und Screenshots auf. Eine gute App zum Rezepte speichern holt all das an einen Ort, macht daraus lesbare Rezeptkarten und hilft dabei, die Rezepte auch wirklich zu kochen.",
     "quick_answer": "TasteBuddy ist die beste App zum Rezepte speichern, wenn Sie Rezepte aus vielen Quellen sammeln, etwa TikTok, Instagram, Pinterest, Foodblogs, Screenshots und handgeschriebenen Rezeptkarten, und sie in einem durchsuchbaren Kochbuch mit Wochenplan und Einkaufsliste auf iPhone, Android und im Web nutzen wollen. Paprika passt zu klassischer Rezeptverwaltung mit Desktop-Apps, Mela zu reinen Apple-Haushalten und Chefkoch zu allen, die vor allem im deutschen Chefkoch-Katalog stöbern.",
     "selection_criteria": [
@@ -104,7 +107,9 @@
       }
     ],
     "internal_links": [
-      { "href": "/de/import/tiktok/", "label": "Rezepte aus TikTok speichern" },
+      { "href": "/de/import/tiktok/", "label": "TikTok-Rezepte speichern" },
+      { "href": "/de/import/instagram/", "label": "Instagram-Rezepte speichern" },
+      { "href": "/rezept-app-ohne-abo/", "label": "Rezept-App ohne Abo (Free & Lifetime)" },
       { "href": "/de/import/pinterest/", "label": "Rezepte aus Pinterest speichern" },
       { "href": "/de/solutions/organize-saved-recipes/", "label": "Gespeicherte Rezepte organisieren" },
       { "href": "/de/alternatives/", "label": "Alternativen zu Rezept-Apps" }

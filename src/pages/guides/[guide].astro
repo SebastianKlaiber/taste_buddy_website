@@ -11,11 +11,13 @@ export async function getStaticPaths() {
   try {
     const staticGuides = {
     "how-to-organize-recipes": {
-      title: "How to Organize Recipes (and Categorize Them): 2026 Guide",
+      title: "How to Organize Recipes: 6-Step System That Works (2026)",
+      seoTitle: "How to Organize Recipes: 6-Step System That Works (2026)",
       keyword: "how to organize recipes",
       action: "organize your recipes",
-      dateModified: "2026-10-19",
-      description: "How to organize and categorize recipes: one home for every recipe, categories that match how you cook, simple tags, and a weekly plan. Practical steps with examples.",
+      dateModified: "2026-12-08",
+      description: "Learn how to organize & categorize recipes in 6 simple steps: one digital home, <10 categories, smart tags, a 25-dish rotation & weekly meal plan.",
+      overviewIntro: "The fastest system to go from scattered screenshots, bookmarks, and social saves to a cookbook you actually cook from:",
       sections: [
         {
           title: "Collect every recipe in one place",
@@ -181,19 +183,44 @@ const structuredData = {
 };
 ---
 
-<Layout title={guideData.title} description={guideData.description}>
+<Layout title={guideData.seoTitle ?? guideData.title} description={guideData.description}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <Main>
     <article class="max-w-4xl mx-auto py-12">
-      <header class="text-center mb-12">
+      <header class="text-center mb-10">
         <h1 class="text-4xl sm:text-5xl font-bold text-white mb-6 leading-tight">
           {guideData.title}
         </h1>
-        <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+        <p class="text-xl text-gray-300 mb-6 max-w-3xl mx-auto">
           {guideData.description}
         </p>
       </header>
+
+      <!-- Step-by-Step Overview (Quick Jump) -->
+      <section class="mb-12 rounded-2xl border border-[#00CE31]/40 bg-[#1C2513]/80 p-6 sm:p-8" aria-labelledby="guide-overview-heading">
+        <h2 id="guide-overview-heading" class="text-xl sm:text-2xl font-bold text-white mb-3">
+          At a glance: {guideData.sections.length}-step overview
+        </h2>
+        {guideData.overviewIntro && (
+          <p class="text-gray-300 mb-4">{guideData.overviewIntro}</p>
+        )}
+        <ol class="grid gap-3 sm:grid-cols-2">
+          {guideData.sections.map((section: any, index: number) => (
+            <li>
+              <a
+                href={`#step-${index + 1}`}
+                class="flex items-start gap-3 rounded-xl border border-[#2A2D24]/40 bg-[#14180F] p-3 text-left transition hover:border-[#00CE31]/50"
+              >
+                <span class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[#00CE31] text-sm font-bold text-black">
+                  {index + 1}
+                </span>
+                <span class="text-sm font-medium text-white leading-snug">{section.title}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
 
       <!-- Quick Start Section -->
       <section class="mb-16">
@@ -222,7 +249,7 @@ const structuredData = {
         
         <div class="space-y-8">
           {guideData.sections.map((section: any, index: number) => (
-            <div class="bg-[#1C2513]/80 rounded-2xl p-8 border border-[#2A2D24]/30">
+            <div id={`step-${index + 1}`} class="scroll-mt-24 bg-[#1C2513]/80 rounded-2xl p-8 border border-[#2A2D24]/30">
               <div class="flex items-start gap-6">
                 <div class="flex-shrink-0 w-12 h-12 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-bold text-lg">
                   {index + 1}
@@ -340,6 +367,33 @@ const structuredData = {
             <p class="text-gray-300">Digital organization offers significant advantages including search functionality, automatic backup, meal planning integration, and accessibility across devices.</p>
           </div>
         </div>
+      </section>
+
+      <!-- Related Resources Section -->
+      <section class="mb-16 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6 sm:p-8">
+        <h2 class="text-2xl font-bold text-white mb-4">Compare recipe organizer apps &amp; import guides</h2>
+        <ul class="grid gap-3 sm:grid-cols-2 text-sm">
+          <li>
+            <a class="text-[#8FECA8] hover:underline" href="/best/apps-to-save-recipes/">
+              Best apps to save &amp; collect recipes (2026 comparison) →
+            </a>
+          </li>
+          <li>
+            <a class="text-[#8FECA8] hover:underline" href="/alternatives/yummly/">
+              Best Yummly alternatives after the shutdown →
+            </a>
+          </li>
+          <li>
+            <a class="text-[#8FECA8] hover:underline" href="/alternatives/recime/">
+              Best ReciMe alternative (fair pricing + Lifetime) →
+            </a>
+          </li>
+          <li>
+            <a class="text-[#8FECA8] hover:underline" href="/import/tiktok/">
+              How to import &amp; save recipes from TikTok →
+            </a>
+          </li>
+        </ul>
       </section>
 
       <!-- Final CTA Section -->

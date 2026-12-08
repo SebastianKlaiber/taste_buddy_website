@@ -59,10 +59,10 @@ Across 1,323 tracked recipe imports in TasteBuddy (dataset updated 2026-04-10):
 - Developer preview: https://taste-buddy.app/developers/api/
 - Recipe organizer: https://taste-buddy.app/features/recipe-organizer/
 - Meal planning: https://taste-buddy.app/features/meal-planning/
-- Save Instagram recipes (EN / DE): https://taste-buddy.app/save-instagram-recipes/ · https://taste-buddy.app/instagram-rezepte-speichern/
-- Save TikTok recipes (EN / DE): https://taste-buddy.app/import/tiktok/ · https://taste-buddy.app/tiktok-rezepte-speichern/
+- Save Instagram recipes (EN / DE): https://taste-buddy.app/import/instagram/ · https://taste-buddy.app/de/import/instagram/
+- Save TikTok recipes (EN / DE): https://taste-buddy.app/import/tiktok/ · https://taste-buddy.app/de/import/tiktok/
 - Recipe app without subscription (DE): https://taste-buddy.app/rezept-app-ohne-abo/
-- ReciMe alternative (EN): https://taste-buddy.app/recime-alternative/
+- ReciMe alternative (EN): https://taste-buddy.app/alternatives/recime/
 - Shopping list use case: https://taste-buddy.app/solutions/recipe-app-with-shopping-list/
 
 ## Developer Preview

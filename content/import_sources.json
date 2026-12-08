@@ -56,8 +56,10 @@
   {
     "slug": "tiktok",
     "locale": "de",
-    "title": "TikTok-Rezepte speichern und importieren",
-    "description": "TikTok-Rezepte dauerhaft speichern: Link an TasteBuddy teilen oder einfügen und Video-Saves in Rezepte, Wochenpläne und Einkaufslisten verwandeln.",
+    "title": "TikTok Rezepte speichern – Zutaten & Schritte in Sekunden",
+    "seo_title": "TikTok Rezepte speichern in 2 Sek.: Zutaten & Schritte (App)",
+    "description": "TikTok Rezepte per Teilen-Menü in 2 Sek. speichern: Zutaten, Schritte, Wochenplan, Einkaufsliste & Knuspr-Integration. Kostenlos auf iOS, Android & Web.",
+    "intro": "Schluss mit vergessenen TikTok-Favoriten und hektischem Zurückspulen am Herd. Teile ein TikTok-Video direkt an TasteBuddy und erhalte in Sekunden ein klares Rezept mit Zutaten, Schritten, Wochenplan und Einkaufsliste inkl. Knuspr-Integration.",
     "primary_keyword": "tiktok rezepte speichern",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -69,14 +71,29 @@
       "TasteBuddy unterstützt TikTok-Rezeptimporte und überführt sie in einen strukturierten Rezept-Workflow.",
       "TasteBuddy verwandelt gespeicherte TikTok-Rezepte in Rezeptkarten, Wochenpläne, Einkaufslisten und Kochschritte."
     ],
-    "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-12-06",
+    "cta_variant": "seo-tiktok-de",
+    "last_reviewed_at": "2026-12-08",
     "source_name": "TikTok",
+    "highlights_heading": "Vom 30-Sekunden-Clip zum entspannten Feierabendessen",
+    "highlights": [
+      {
+        "title": "Weiterscrollen während dem Import",
+        "body": "Tippe in TikTok auf Teilen → TasteBuddy. Das Rezept entsteht im Hintergrund – auf dem iPhone siehst du den Fortschritt sogar direkt als Live-Aktivität."
+      },
+      {
+        "title": "Zutaten suchen & Portionen anpassen",
+        "body": "Finde jedes gespeicherte TikTok-Rezept in Sekunden nach Zutat oder Titel, skaliere Portionen mit einem Tipp und rechne US-Cups automatisch in Gramm um."
+      },
+      {
+        "title": "Direkt in Wochenplan, Einkaufsliste & Knuspr",
+        "body": "Mache aus deinen TikTok-Ideen einen konkreten Wochenplan und übernimm alle Zutaten automatisch auf deine Einkaufsliste – in Deutschland inkl. Knuspr-Integration."
+      }
+    ],
     "supported_workflows": [
       "Öffne das Rezeptvideo in TikTok und tippe auf Teilen.",
       "Wähle TasteBuddy im Teilen-Menü aus oder füge den kopierten Link direkt in der App ein.",
       "Prüfe Zutaten und Schritte auf der fertigen Rezeptkarte und ergänze bei Bedarf Details aus Link-in-Bio-Seiten.",
-      "Speichere das Rezept dauerhaft in deinem Kochbuch für Wochenplan und Einkaufsliste."
+      "Speichere das Rezept dauerhaft in deinem Kochbuch für Wochenplan, Einkaufsliste inkl. Knuspr-Integration und Kochmodus."
     ],
     "limitations": [
       "Einige TikTok-Posts nennen Mengenangaben nur im Link-in-Bio oder im gesprochenen Video und brauchen kurze Nachbearbeitung.",
@@ -84,34 +101,39 @@
     ],
     "faq": [
       {
-        "question": "Wie speichere ich Rezepte aus TikTok?",
-        "answer": "Teile den TikTok-Link direkt mit TasteBuddy oder füge die URL in der App ein. Daraus entsteht ein übersichtliches Rezept in deiner Sammlung, das du durchsuchen, im Wochenplan eintragen und für die Einkaufsliste nutzen kannst."
+        "question": "Wie speichere ich TikTok-Rezepte als geschriebenes Rezept?",
+        "answer": "Tippe in der TikTok-App auf Teilen und wähle TasteBuddy aus dem Teilen-Menü – oder füge die kopierte URL ein. TasteBuddy liest die verfügbaren Rezeptdetails aus und speichert Zutaten, Zubereitungsschritte und die Originalquelle übersichtlich in deinem Kochbuch."
       },
       {
         "question": "Kann ich TikTok-Rezepte kostenlos speichern?",
-        "answer": "Ja. Du kannst TasteBuddy kostenlos auf iOS, Android und im Web starten; TasteBuddy Premium schaltet unbegrenzte Importe sowie Wochenplan, Einkaufsliste und Kochmodus frei."
+        "answer": "Ja. Du startest kostenlos im Free Tier mit begrenzten Importen. Für unbegrenzte Importe, Wochenplan, Einkaufsliste inkl. Knuspr-Integration und Kochmodus gibt es das Jahresabo für 29,99 € (inkl. 7-Tage Free Trial) oder optionales Lifetime ohne Abo-Zwang."
       },
       {
         "question": "Was tun, wenn das Rezept im Link-in-Bio steht?",
-        "answer": "Kopiere einfach die Ziel-URL des verlinkten Foodblogs und füge sie direkt in TasteBuddy ein – die App übernimmt Zutaten und Schritte automatisch."
+        "answer": "Kopiere einfach die Ziel-URL des verlinkten Foodblogs und teile oder füge sie direkt in TasteBuddy ein – die App übernimmt Zutaten und Schritte automatisch."
       },
       {
-        "question": "Was passiert nach dem Import?",
-        "answer": "Das Rezept bleibt dauerhaft in deiner durchsuchbaren Sammlung, lässt sich auf beliebige Portionen umrechnen und direkt in Wochenplan und Einkaufsliste übernehmen."
+        "question": "Bleiben meine Rezepte erhalten, wenn das TikTok gelöscht wird?",
+        "answer": "Ja. Sobald das Rezept in TasteBuddy gespeichert ist, gehört der Eintrag zu deiner persönlichen Sammlung, bleibt offline abrufbar und lässt sich auf beliebige Portionen umrechnen."
+      },
+      {
+        "question": "Funktioniert der TikTok-Import auf iPhone, Android und im Web?",
+        "answer": "Ja. TasteBuddy ist für iOS, Android und als Web-App verfügbar und synchronisiert dein gesamtes Kochbuch automatisch zwischen allen Geräten."
       }
     ],
     "proof_points": [
       "Bei 1.323 ausgewerteten Rezept-Importen in TasteBuddy stammten 30 % direkt von TikTok.",
-      "TasteBuddy unterstützt das native Teilen-Menü auf iPhone und Android sowie direktes Einfügen im Web.",
-      "Importierte Rezepte bleiben dauerhaft durchsuchbar und fließen direkt in Wochenplan und Einkaufsliste."
-    ],
-    "seo_title": "TikTok-Rezepte speichern & importieren | TasteBuddy"
+      "TasteBuddy unterstützt das native Teilen-Menü auf iPhone (inkl. Live-Aktivität) und Android sowie direktes Einfügen im Web.",
+      "Free Tier, Jahresabo für 29,99 € (inkl. 7-Tage Free Trial) oder optionales Lifetime ohne Abo-Zwang – inkl. Wochenplan, Einkaufsliste & Knuspr-Integration."
+    ]
   },
   {
     "slug": "instagram",
     "locale": "en",
-    "title": "Import Recipes From Instagram",
-    "description": "Save Instagram Reels and recipe posts into TasteBuddy: turn captions, links, and screenshots into structured recipes, meal plans, and grocery lists.",
+    "title": "Save Instagram Recipes in One Tap—and Actually Cook Them",
+    "seo_title": "Save Instagram Recipes: Turn Reels Into Cookbooks (App)",
+    "description": "Save Instagram Reels and recipe posts in one tap. Turn captions, links & Story screenshots into clean ingredients, meal plans & grocery lists. Try free.",
+    "intro": "Stop losing great Reels inside endless Instagram Saved folders. Share any Instagram Reel or post straight to TasteBuddy to get clean ingredients, step-by-step instructions, meal plans, and shopping lists across iOS, Android, and Web.",
     "primary_keyword": "save recipes from instagram",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -123,9 +145,24 @@
       "TasteBuddy imports recipes from Instagram Reels, posts, linked blogs, and screenshots into one searchable cookbook.",
       "Saved Instagram recipes connect directly to weekly meal planning, serving scaling, and shared shopping lists."
     ],
-    "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-12-06",
+    "cta_variant": "seo-instagram-en",
+    "last_reviewed_at": "2026-12-08",
     "source_name": "Instagram",
+    "highlights_heading": "Built for the recipes you actually find on Instagram",
+    "highlights": [
+      {
+        "title": "Share sheet import without breaking your scroll",
+        "body": "Tap Share in Instagram, pick TasteBuddy, and keep scrolling. Your recipe builds in the background—with iOS Live Activity progress on your Lock Screen."
+      },
+      {
+        "title": "Works for Reels, captions, linked blogs & Stories",
+        "body": "Extract ingredients from Reel captions or linked food blogs—and screenshot expiring Stories or carousel slides to import them just as cleanly."
+      },
+      {
+        "title": "From saved Reel to weekly plan and grocery list",
+        "body": "Search your personal cookbook by ingredient, scale servings, convert cups to grams, drop meals into your weekly plan, and cook hands-free with timers."
+      }
+    ],
     "supported_workflows": [
       "Tap the Share button on an Instagram Reel or post and send the link straight to TasteBuddy.",
       "Copy any public Instagram post or Reel URL and paste it into TasteBuddy on iOS, Android, or web.",
@@ -138,34 +175,39 @@
     ],
     "faq": [
       {
-        "question": "How do I save a recipe from an Instagram Reel or post?",
-        "answer": "Tap Share on the Instagram post or Reel, choose TasteBuddy from the share sheet (or copy and paste the link), and TasteBuddy turns the recipe details into a clean, editable recipe card in your collection."
+        "question": "How do I save a recipe from an Instagram Reel without copy-pasting?",
+        "answer": "Tap Share on any public Instagram post or Reel, choose TasteBuddy from your iPhone or Android share sheet (or paste the link in the web app), and TasteBuddy turns the recipe details into a clean, editable recipe card in your collection."
       },
       {
         "question": "Can I save recipes from Instagram Stories or carousel screenshots?",
-        "answer": "Yes. Because Stories expire and often contain text overlays instead of URLs, you can screenshot the Story or slide and import the image directly into TasteBuddy."
+        "answer": "Yes. Because Stories expire after 24 hours and carousels often put ingredients on images, you can screenshot the Story or slide and import the image directly into TasteBuddy."
       },
       {
-        "question": "Why not just use Instagram Saved collections?",
-        "answer": "Instagram Saved folders cannot search by ingredient, scale servings, build a weekly meal plan, or generate a grocery list—and if a creator deletes or archives a post, your saved recipe disappears."
+        "question": "What happens if the creator deletes the Instagram post later?",
+        "answer": "Your imported recipe stays safely stored in your personal TasteBuddy cookbook—editable, searchable by ingredient, and available offline even if the original post disappears."
       },
       {
-        "question": "Does Instagram recipe import work on both iPhone and Android?",
-        "answer": "Yes. TasteBuddy runs on iOS, Android, and the web, keeping every saved Instagram recipe synced across your household devices."
+        "question": "How much does TasteBuddy cost?",
+        "answer": "TasteBuddy has a Free tier to get started. TasteBuddy Premium is $29.99/year with a 7-day free trial—or choose the optional one-time Lifetime unlock with no subscription lock-in."
+      },
+      {
+        "question": "Does Instagram recipe import work on iPhone, Android, and desktop web?",
+        "answer": "Yes. TasteBuddy runs on iOS, Android, and the web, keeping every saved Instagram, TikTok, Pinterest, and website recipe synced across your household devices."
       }
     ],
     "proof_points": [
       "Across 1,323 tracked recipe imports in TasteBuddy, 18% came from Instagram—the second-largest social recipe source.",
-      "Supports public Reels, post captions, linked blog URLs, and screenshot imports for Stories and carousels.",
-      "Turns saved Instagram inspiration into searchable cookbooks, weekly meal plans, and shared grocery lists."
-    ],
-    "seo_title": "Save & Import Recipes From Instagram | TasteBuddy"
+      "Supports public Reels, post captions, linked blog URLs, and screenshot imports for expiring Stories and carousels.",
+      "Transparent pricing: Free tier, $29.99/year (with 7-day free trial), or optional one-time Lifetime unlock across iOS, Android, and Web."
+    ]
   },
   {
     "slug": "instagram",
     "locale": "de",
-    "title": "Instagram-Rezepte speichern und importieren",
-    "description": "Instagram-Reels und Rezept-Posts in TasteBuddy speichern: Zutaten und Schritte aus Captions, Links und Screenshots für Wochenplan und Einkaufsliste.",
+    "title": "Instagram Rezepte speichern – statt sie im Gespeichert-Ordner zu verlieren",
+    "seo_title": "Instagram Rezepte speichern: Reels als Rezept | TasteBuddy",
+    "description": "Instagram Reels & Posts per Teilen-Menü in Sekunden speichern: Zutaten, Schritte, Wochenplan, Einkaufsliste & Knuspr-Integration. Kostenlos testen.",
+    "intro": "Teile ein Instagram Reel oder einen Rezept-Post direkt an TasteBuddy. Aus Captions, verlinkten Blogs oder Story-Screenshots wird in Sekunden ein sauberes Rezept mit Zutaten, Portionen, Wochenplan und Einkaufsliste inkl. Knuspr-Integration.",
     "primary_keyword": "instagram rezepte speichern",
     "search_intent": "feature",
     "page_type": "import_source",
@@ -177,9 +219,24 @@
       "TasteBuddy speichert Rezepte aus Instagram-Reels, Beiträgen, verlinkten Blogs und Screenshots in einem durchsuchbaren Kochbuch.",
       "Gespeicherte Instagram-Rezepte lassen sich direkt für Wochenplan, Portionsumrechnung und Einkaufsliste nutzen."
     ],
-    "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-12-06",
+    "cta_variant": "seo-instagram-de",
+    "last_reviewed_at": "2026-12-08",
     "source_name": "Instagram",
+    "highlights_heading": "Warum TasteBuddy besser ist als Instagrams Gespeichert-Ordner",
+    "highlights": [
+      {
+        "title": "Zutaten & Schritte ohne Video-Spulen",
+        "body": "Statt mit nassen Händen ständig das Reel neu zu starten, liest du Zutaten und Schritte sauber geordnet – inklusive Portionsumrechnung und Kochmodus."
+      },
+      {
+        "title": "Dauerhaft sicher & offline verfügbar",
+        "body": "Wird ein Reel gelöscht oder privat gestellt, bleibt dein gespeichertes Rezept trotzdem in deinem Kochbuch – durchsuchbar nach Zutat und jederzeit offline lesbar."
+      },
+      {
+        "title": "Wochenplan, Einkaufsliste & Knuspr",
+        "body": "Übertrage gespeicherte Instagram-Rezepte direkt in deinen Wochenplan und deine Einkaufsliste – in Deutschland sogar mit direkter Knuspr-Integration."
+      }
+    ],
     "supported_workflows": [
       "Tippe bei einem Instagram-Reel oder Beitrag auf Teilen und wähle TasteBuddy aus.",
       "Kopiere den Link eines öffentlichen Posts oder Reels und füge ihn auf iPhone, Android oder im Web ein.",
@@ -193,27 +250,30 @@
     "faq": [
       {
         "question": "Wie speichere ich ein Rezept aus einem Instagram-Reel?",
-        "answer": "Tippe beim Reel auf Teilen und wähle TasteBuddy aus – oder kopiere den Link in die App. TasteBuddy erstellt daraus ein übersichtliches Rezept mit Zutaten und Schritten."
+        "answer": "Tippe in Instagram beim Reel oder Beitrag auf Teilen und wähle TasteBuddy aus dem Teilen-Menü – oder kopiere den Link in die App. TasteBuddy erstellt daraus ein bearbeitbares Rezept mit Zutaten und Schritten."
       },
       {
-        "question": "Kann ich auch Rezepte aus Instagram-Stories speichern?",
-        "answer": "Ja. Mach einfach einen Screenshot der Story oder Karussell-Folie und importiere das Bild in TasteBuddy, bevor die Story nach 24 Stunden verschwindet."
+        "question": "Funktionieren auch Instagram Stories und Karussell-Posts?",
+        "answer": "Ja. Mach einfach einen Screenshot der Story oder Karussell-Folie und importiere das Bild direkt in TasteBuddy, bevor die Story nach 24 Stunden verschwindet."
       },
       {
-        "question": "Warum reicht der Gespeichert-Ordner in Instagram nicht aus?",
-        "answer": "In Instagram kannst du nicht nach Zutaten filtern, keine Portionen umrechnen und keine Einkaufsliste erzeugen. Zudem gehen Rezepte verloren, sobald ein Post gelöscht wird."
+        "question": "Was kostet TasteBuddy?",
+        "answer": "Du kannst TasteBuddy kostenlos im Free Tier starten. TasteBuddy Premium kostet 29,99 €/Jahr inklusive 7-Tage Free Trial. Wenn du kein Abo möchtest, gibt es optional ein einmaliges Lifetime-Paket ohne Abo-Zwang."
       },
       {
-        "question": "Funktioniert der Instagram-Import auf iPhone und Android?",
+        "question": "Kann ich Zutaten aus Instagram-Rezepten direkt über Knuspr bestellen?",
+        "answer": "Ja. In Deutschland verbindet TasteBuddy deinen Wochenplan und deine Einkaufsliste direkt mit der Knuspr-Integration, sodass fehlende Zutaten deutlich schneller im Warenkorb landen."
+      },
+      {
+        "question": "Läuft TasteBuddy auf iPhone, Android und im Browser?",
         "answer": "Ja. TasteBuddy synchronisiert alle gespeicherten Instagram-Rezepte nahtlos zwischen iOS, Android und der Web-App."
       }
     ],
     "proof_points": [
       "18 % aller ausgewerteten Rezept-Importe in TasteBuddy (n = 1.323) stammen von Instagram.",
-      "Unterstützt öffentliche Reels, Captions, verlinkte Foodblogs sowie Screenshots aus Stories.",
-      "Verbindet Instagram-Inspiration direkt mit Kochbuch, Wochenplan und geteilter Einkaufsliste."
-    ],
-    "seo_title": "Instagram-Rezepte speichern & importieren | TasteBuddy"
+      "Unterstützt öffentliche Reels, Captions, verlinkte Foodblogs sowie Screenshots aus Stories und Karussells.",
+      "Free Tier, 29,99 €/Jahr (inkl. 7-Tage Free Trial) oder optionales Lifetime ohne Abo-Zwang – mit Wochenplan, Einkaufsliste & Knuspr-Integration."
+    ]
   },
   {
     "slug": "pinterest",
