@@ -52,6 +52,14 @@
 /import/youtube/               /how-it-works/                 301
 /de/import/youtube             /de/so-funktioniert-es/        301
 /de/import/youtube/            /de/so-funktioniert-es/        301
+/tiktok-rezepte-speichern      /de/import/tiktok/             301
+/tiktok-rezepte-speichern/     /de/import/tiktok/             301
+/recime-alternative            /alternatives/recime/          301
+/recime-alternative/           /alternatives/recime/          301
+/instagram-rezepte-speichern   /de/import/instagram/          301
+/instagram-rezepte-speichern/  /de/import/instagram/          301
+/save-instagram-recipes        /import/instagram/             301
+/save-instagram-recipes/       /import/instagram/             301
 
 # Handle common redirect patterns
 /recipes/*  /en/recipes/:splat  301

@@ -203,55 +203,62 @@
     "slug": "yummly",
     "locale": "en",
     "title": "Best Yummly Alternatives After the Shutdown (2026)",
-    "description": "Yummly shut down in December 2024. Compare the best Yummly alternatives for saving recipes, meal planning, and shopping lists.",
+    "seo_title": "Best Yummly Alternative (2026): Save Recipes Without Ads",
+    "description": "Yummly shut down—here are the 5 best Yummly alternatives for 2026. Save recipes without ads, rebuild your collection fast, plan meals & shop. Try free.",
     "primary_keyword": "yummly alternatives",
     "search_intent": "comparison",
     "page_type": "alternatives",
     "source_of_truth": ["content/comparisons.json", "content/alternative_apps.json"],
     "claims": [
-      "TasteBuddy is built around capturing recipes you already find elsewhere.",
+      "TasteBuddy is built around capturing recipes you already find elsewhere without ads.",
       "TasteBuddy turns saved recipes into planning and shopping workflows."
     ],
     "cta_variant": "shopping-from-plan",
-    "last_reviewed_at": "2026-10-19",
+    "last_reviewed_at": "2026-12-08",
     "competitor": "Yummly",
     "comparison_slug": "tastebuddy-vs-yummly",
-    "intro": "Yummly shut down in December 2024, and its users lost the app they used for saved recipes, meal plans, and shopping lists. These apps cover what Yummly did, from discovering recipes to planning the week and shopping for it.",
+    "intro": "Yummly shut down in December 2024, leaving home cooks without their saved recipes, meal plans, and shopping lists. Below are the 5 best ad-free and active Yummly alternatives for 2026—plus the fastest way to rebuild your collection from original links, emails, or screenshots.",
+    "migration_callout": {
+      "heading": "How to rebuild & import your Yummly recipes fast",
+      "summary": "Even though Yummly closed its servers, most Yummly saves originally came from food blogs, emails, or screenshots you can re-import cleanly in minutes—with zero ads:"
+    },
     "switch_reasons": [
-      "Yummly is no longer available",
-      "Your recipe collection has to be rebuilt somewhere new",
-      "You still need meal planning and shopping lists",
-      "You want recipes in a personal library that does not depend on one catalog"
+      "Yummly is permanently shut down and no longer loads saved recipes",
+      "You want an ad-free personal cookbook that you control across iOS, Android, and Web",
+      "You still need weekly meal planning connected directly to a grouped grocery list",
+      "You want to save recipes from food blogs, TikTok, Instagram, PDFs, and screenshots in one app"
     ],
     "switch_steps": [
-      "Find the recipes you still cook. Search by dish and creator, then open the original recipe page or social post.",
-      "Share each link to TasteBuddy or paste it into the app. If you still have a screenshot of the recipe, import the screenshot instead.",
-      "Review the ingredients, amounts, and directions against the source. Fill in any missing details before you cook.",
-      "Add a few recipes to your meal plan and turn their ingredients into a shopping list. Rebuild the rest of your collection as you cook."
+      "Start with the 10–15 dishes you actually cook regularly. Check your browser bookmarks, email receipts, or search the dish name + creator to open the original food blog or social post.",
+      "Share each link straight to TasteBuddy from iOS/Android or paste URLs in the TasteBuddy Web App—if you saved screenshots or printed PDFs from Yummly, import those images or PDFs directly.",
+      "Verify the extracted ingredients, servings, and directions on the clean, ad-free recipe card (and add any personal tweaks you used to keep in Yummly notes).",
+      "Drop this week's meals into your Weekly Meal Plan to generate a merged shopping list—and rebuild the rest of your archive naturally as you cook."
     ],
     "selection_criteria": [
-      "Actively maintained app",
-      "Saves recipes from any website or social platform",
-      "Meal planning connected to a shopping list",
-      "Works on all your devices"
+      "Actively maintained, ad-free recipe experience",
+      "Saves recipes from any website, social platform, screenshot, or PDF",
+      "Meal planning connected directly to a shopping list",
+      "Works across iOS, Android, and Web with transparent pricing"
     ],
     "app_slugs": ["tastebuddy", "samsung-food", "recime", "plan-to-eat", "paprika"],
     "faq": [
       {
-        "question": "What replaced Yummly?",
-        "answer": "Yummly has no official successor. For a personal recipe collection with meal planning and shopping lists, TasteBuddy is a close replacement. For a Yummly-style public recipe catalog, Samsung Food is the closest match."
+        "question": "What is the best Yummly replacement in 2026?",
+        "answer": "Yummly has no official successor. For an ad-free personal recipe collection with fast URL/social/screenshot imports, weekly meal planning, and shopping lists on iOS, Android, and Web, TasteBuddy is the closest replacement ($29.99/yr with 7-day free trial or optional one-time Lifetime). For a public browsing catalog, Samsung Food is the closest match."
       },
       {
-        "question": "How do I rebuild my recipe collection after Yummly?",
-        "answer": "Start with the recipes you still cook and the creators you trust. Re-import them from their original websites or social posts into your new app, then build your next weekly plan from those recipes."
+        "question": "How do I recover or rebuild my recipes after the Yummly shutdown?",
+        "answer": "Because Yummly servers are offline, the fastest method is re-importing your go-to dishes from their original food blog URLs, Pinterest pins, or saved screenshots directly into TasteBuddy. TasteBuddy strips blog ads and turns both URLs and screenshots into clean, editable recipes."
       },
       {
-        "question": "Is there a free Yummly alternative?",
-        "answer": "TasteBuddy and Samsung Food are free to start, with optional paid upgrades. ReciMe is free with in-app purchases."
+        "question": "Is there a free Yummly alternative without ads?",
+        "answer": "Yes. TasteBuddy offers an ad-free Free tier to start on iOS, Android, and Web, with optional Premium ($29.99/year with a 7-day free trial) or a one-time Lifetime unlock. Samsung Food also offers a free tier with optional Food+ upgrades."
       }
     ],
     "internal_links": [
       { "href": "/best/apps-to-save-recipes/", "label": "Best apps to save recipes (2026)" },
+      { "href": "/alternatives/recime/", "label": "Best ReciMe alternatives (2026)" },
+      { "href": "/import/tiktok/", "label": "Save recipes from TikTok" },
       { "href": "/solutions/recipe-app-with-shopping-list/", "label": "Recipe app with shopping list" }
     ]
   },
@@ -314,51 +321,99 @@
   {
     "slug": "recime",
     "locale": "en",
-    "title": "Best ReciMe Alternatives in 2026",
-    "description": "Looking for a ReciMe alternative? Compare five recipe apps for saving recipes from social media and websites, meal planning, and shopping lists.",
-    "primary_keyword": "recime alternatives",
+    "title": "Best ReciMe Alternative (2026): Fair Pricing & Lifetime Option",
+    "seo_title": "Best ReciMe Alternative (2026): Half the Price + Lifetime",
+    "description": "Looking for a ReciMe alternative? Save Instagram Reels, TikToks, blogs & screenshots for $29.99/yr (7-day trial) or optional Lifetime. Compare 5 apps.",
+    "primary_keyword": "recime alternative",
     "search_intent": "comparison",
     "page_type": "alternatives",
     "source_of_truth": ["content/comparisons.json", "content/alternative_apps.json"],
     "claims": [
-      "TasteBuddy saves recipes from social media, websites, screenshots, and notes into one collection.",
-      "TasteBuddy connects saved recipes with weekly planning and shopping lists."
+      "TasteBuddy saves recipes from social media, websites, screenshots, PDFs, and notes into one collection.",
+      "TasteBuddy connects saved recipes with weekly planning and shopping lists—with $29.99/year Premium or an optional one-time Lifetime unlock."
     ],
-    "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-11-07",
+    "cta_variant": "seo-recime-en",
+    "last_reviewed_at": "2026-12-08",
     "competitor": "ReciMe",
     "comparison_slug": "tastebuddy-vs-recime",
-    "intro": "ReciMe is a popular way to save recipes, but it is not the right fit for every kitchen. These alternatives cover different ways of saving, planning, and cooking, from social-first collections to classic recipe managers.",
+    "intro": "Love saving recipes from Instagram Reels and TikTok, but want fair pricing ($29.99/year with a 7-day free trial), an optional one-time Lifetime unlock with no forced subscription, and full support for Pinterest, food blogs, screenshots, PDFs, and handwritten cards across iOS, Android, and Web? Compare TasteBuddy and four more top ReciMe alternatives below.",
+    "head_to_head": {
+      "heading": "TasteBuddy vs. ReciMe at a glance",
+      "intro": "A straightforward side-by-side comparison based on public store listings and daily kitchen workflows—so you can see why cooks switch to TasteBuddy.",
+      "rows": [
+        {
+          "criterion": "Pricing flexibility",
+          "tastebuddy": "Free tier, Annual $29.99/yr (7-day free trial), or optional one-time Lifetime unlock",
+          "competitor": "Free download with recurring in-app subscription tiers (typically higher annual cost)"
+        },
+        {
+          "criterion": "Social & web imports",
+          "tastebuddy": "Instagram Reels, TikTok, Pinterest, websites & food blogs",
+          "competitor": "Social media posts & web links"
+        },
+        {
+          "criterion": "Offline & paper recipes",
+          "tastebuddy": "Screenshots, PDFs, cookbook photos & handwritten recipe cards",
+          "competitor": "Primarily centered on social video & web imports"
+        },
+        {
+          "criterion": "Platforms & sync",
+          "tastebuddy": "iOS, Android & Web App with full cross-device sync and iOS Live Activities",
+          "competitor": "iOS, Android (Android 12+) & Web"
+        },
+        {
+          "criterion": "Meal planning & cooking",
+          "tastebuddy": "Weekly Meal Plan, grouped Shopping List, Cooking Mode + Lock Screen timers, no ads",
+          "competitor": "Meal planner & grocery list sorted by aisle or recipe"
+        }
+      ],
+      "note": "Store pricing and app features can change over time—check the App Store or Google Play for current details."
+    },
     "switch_reasons": [
-      "Recipes also come from screenshots, handwritten cards, and notes, not only social posts",
-      "The household wants one shared collection across iPhone, Android, and the browser",
-      "Meal planning and shopping should start from every saved recipe",
-      "A second option is useful when a social import fails"
+      "You want fair pricing ($29.99/yr with 7-day free trial) or an optional one-time Lifetime purchase without recurring subscription lock-in",
+      "Your recipes also come from screenshots, PDFs, cookbook photos, and handwritten family cards—not only social posts",
+      "Your household wants equal iPhone, Android, and browser Web App support with zero ads",
+      "You want every saved recipe connected directly to weekly meal planning, unit conversion, and a grouped grocery list"
+    ],
+    "switch_steps": [
+      "Start with the 10–15 recipes you cook most often and share or paste their original Instagram, TikTok, Pinterest, or blog links into TasteBuddy.",
+      "Import any custom dishes or family favorites from screenshots, PDFs, or handwritten recipe cards.",
+      "Send every new recipe straight to TasteBuddy via the iOS or Android share sheet and plan your week directly from your new cookbook."
     ],
     "selection_criteria": [
-      "Imports from the places you actually save recipes",
-      "Works on every device in your household",
-      "Turns saved recipes into a weekly plan and a shopping list",
-      "Has a clear, current pricing model"
+      "Imports reliably from Instagram Reels, TikTok, websites, screenshots & PDFs",
+      "Transparent, fair pricing—including a free tier or one-time Lifetime option",
+      "True cross-platform sync across iOS, Android, and Web",
+      "Turns saved recipes into a weekly plan, shopping list, and hands-free cooking mode"
     ],
     "app_slugs": ["tastebuddy", "samsung-food", "paprika", "recipe-keeper", "mela"],
     "faq": [
       {
-        "question": "What is the best ReciMe alternative?",
-        "answer": "TasteBuddy is the closest alternative to ReciMe: it also imports recipes from TikTok and Instagram, adds screenshots, handwritten cards, and notes, and connects everything to meal planning and shopping lists on iOS, Android, and web. Samsung Food is a good option if you also want a large built-in recipe catalog."
+        "question": "Why choose TasteBuddy as a ReciMe alternative?",
+        "answer": "TasteBuddy gives you one-tap importing for Instagram Reels, TikTok, Pinterest, websites, screenshots, and PDFs across iOS, Android, and Web—paired with transparent pricing ($29.99/year with a 7-day free trial) and an optional one-time Lifetime unlock with no forced subscription."
       },
       {
-        "question": "How do I move my recipes away from ReciMe?",
-        "answer": "Start with the recipes you cook every week and re-import them from their original links. Save new recipes in the new app right away, and move older favorites over gradually."
+        "question": "Does TasteBuddy have a free tier and a free trial?",
+        "answer": "Yes. You can start on TasteBuddy’s Free tier with limited imports, searchable cookbooks, serving scaling, and offline access. TasteBuddy Premium includes a 7-day free trial on the $29.99/year plan."
       },
       {
-        "question": "Is there a free ReciMe alternative?",
-        "answer": "TasteBuddy and Samsung Food are free to start, with optional paid upgrades. Recipe Keeper and Mela are free to download with paid upgrades. Check each app store for current pricing."
+        "question": "Can I buy TasteBuddy once without a recurring subscription?",
+        "answer": "Yes. Alongside the Free tier and $29.99/year plan, TasteBuddy offers an optional one-time Lifetime purchase so you never feel locked into a recurring bill."
+      },
+      {
+        "question": "How do I move my favorite recipes over from ReciMe?",
+        "answer": "Start by saving the 10–15 recipes you actually cook most often via their original Instagram, TikTok, Pinterest, or blog links—or import screenshots of custom dishes. Then send every new recipe straight to TasteBuddy."
+      },
+      {
+        "question": "Does TasteBuddy include meal planning and a grocery list?",
+        "answer": "Yes. TasteBuddy Premium (Annual or Lifetime) includes the Weekly Meal Plan, automatically grouped Shopping List, step-by-step Cooking Mode with timers, translation, and automatic unit conversion."
       }
     ],
     "internal_links": [
-      { "href": "/best/apps-to-save-recipes/", "label": "Best apps to save recipes" },
-      { "href": "/import/tiktok/", "label": "Save recipes from TikTok" }
+      { "href": "/best/apps-to-save-recipes/", "label": "Best apps to save recipes (2026)" },
+      { "href": "/import/instagram/", "label": "Save recipes from Instagram Reels" },
+      { "href": "/import/tiktok/", "label": "Save recipes from TikTok" },
+      { "href": "/alternatives/yummly/", "label": "Best Yummly alternatives (2026)" }
     ]
   },
   {
@@ -614,51 +669,80 @@
   {
     "slug": "recipe-keeper",
     "locale": "en",
-    "title": "Best Recipe Keeper Alternatives in 2026",
-    "description": "Looking for a Recipe Keeper alternative? Compare five recipe apps for saving recipes from social media and websites, meal planning, and shopping lists.",
+    "title": "Best Recipe Keeper Alternatives (2026): Video & Social Imports",
+    "seo_title": "Best Recipe Keeper Alternative (2026): Video & Social Import",
+    "description": "Need a Recipe Keeper alternative with TikTok, Instagram & screenshot imports plus one cross-platform account for iOS, Android & Web? Compare top 5 apps.",
     "primary_keyword": "recipe keeper alternatives",
     "search_intent": "comparison",
     "page_type": "alternatives",
     "source_of_truth": ["content/comparisons.json", "content/alternative_apps.json"],
     "claims": [
-      "TasteBuddy saves recipes from social media, websites, screenshots, and notes into one collection.",
-      "TasteBuddy connects saved recipes with weekly planning and shopping lists."
+      "TasteBuddy saves recipes from TikTok, Instagram Reels, Pinterest, websites, screenshots, PDFs, and notes into one collection.",
+      "TasteBuddy works with one account across iOS, Android, and Web—no buying Pro separately per platform."
     ],
     "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-11-07",
+    "last_reviewed_at": "2026-12-08",
     "competitor": "Recipe Keeper",
     "comparison_slug": "tastebuddy-vs-recipe-keeper",
-    "intro": "Recipe Keeper is a popular way to save recipes, but it is not the right fit for every kitchen. These alternatives cover different ways of saving, planning, and cooking, from social-first collections to classic recipe managers.",
+    "intro": "Recipe Keeper is a classic recipe manager built around websites and desktop apps, but buying Pro separately on each platform and manually typing recipes from TikTok or Instagram Reels gets old fast. Compare the 5 best Recipe Keeper alternatives for social video imports, cross-device sync, and meal planning.",
+    "head_to_head": {
+      "heading": "TasteBuddy vs. Recipe Keeper at a glance",
+      "intro": "Where a modern social-first recipe organizer differs from a classic per-platform recipe box.",
+      "rows": [
+        {
+          "criterion": "Social & video imports",
+          "tastebuddy": "Native share-sheet imports from TikTok, Instagram Reels, Pinterest & food blogs",
+          "competitor": "Primarily built for website URLs and manual entry"
+        },
+        {
+          "criterion": "Cross-platform access",
+          "tastebuddy": "One account unlocks iOS, Android & Web App together",
+          "competitor": "Pro upgrade purchased separately per platform (iOS, Android, Windows, Mac)"
+        },
+        {
+          "criterion": "Screenshots & paper recipes",
+          "tastebuddy": "Import screenshots, PDFs, cookbook photos & handwritten cards",
+          "competitor": "Photo scan and PDF import supported"
+        },
+        {
+          "criterion": "Pricing options",
+          "tastebuddy": "Free tier, $29.99/yr (7-day trial), or optional one-time Lifetime",
+          "competitor": "Free to start (20 recipes), one-time Pro upgrade per platform"
+        }
+      ]
+    },
     "switch_reasons": [
-      "Most new recipes come from social video, not only websites",
-      "Upgrades should not be bought separately per platform",
-      "Screenshots and handwritten cards should become real recipes",
-      "Planning and shopping should start from saved recipes"
+      "Most new recipes come from TikTok, Instagram Reels, and social video—not just food blogs",
+      "You want one account for iPhone, Android, and Web instead of buying Pro separately per platform",
+      "Screenshots, PDFs, and handwritten cards should become clean, scalable recipes automatically",
+      "Meal planning, unit conversion, and shared shopping lists should work seamlessly across your household"
     ],
     "selection_criteria": [
-      "Imports from the places you actually save recipes",
-      "Works on every device in your household",
-      "Turns saved recipes into a weekly plan and a shopping list",
-      "Has a clear, current pricing model"
+      "Imports reliably from TikTok, Instagram Reels, food blogs, and screenshots",
+      "One account synced across every device in your household",
+      "Turns saved recipes into a weekly plan and a grouped shopping list",
+      "Clear pricing with no surprise per-platform fees"
     ],
     "app_slugs": ["tastebuddy", "paprika", "recime", "mela", "samsung-food"],
     "faq": [
       {
-        "question": "What is the best Recipe Keeper alternative?",
-        "answer": "For recipes saved from social media and screenshots, TasteBuddy is the closest Recipe Keeper alternative, with meal planning and shopping lists on iOS, Android, and web. Paprika is a similar classic recipe manager, and Mela suits Apple-only households."
+        "question": "What is the best Recipe Keeper alternative for TikTok and Instagram recipes?",
+        "answer": "TasteBuddy is the strongest Recipe Keeper alternative if you save recipes from TikTok, Instagram Reels, Pinterest, food blogs, and screenshots—with one account across iOS, Android, and Web ($29.99/year with a 7-day free trial or optional one-time Lifetime). Paprika is a similar classic manager, and Mela suits Apple-only households."
       },
       {
         "question": "How do I move my recipes away from Recipe Keeper?",
-        "answer": "Start with the recipes you cook every week and re-import them from their original links. Add new recipes in the new app right away and move older favorites over gradually."
+        "answer": "Start with the recipes you cook every week and re-import them from their original links or screenshots into TasteBuddy. Capture all new recipes in TasteBuddy right away and bring older staples over as you cook them."
       },
       {
-        "question": "Is there a free Recipe Keeper alternative?",
-        "answer": "TasteBuddy and Samsung Food are free to start, with optional paid upgrades. ReciMe is free with in-app purchases. Check each app store for current pricing."
+        "question": "Is there a Recipe Keeper alternative that doesn't charge separately per platform?",
+        "answer": "Yes. TasteBuddy syncs one account across iPhone, Android, and the browser Web App—whether you use the Free tier, Premium Annual ($29.99/year), or the optional one-time Lifetime unlock."
       }
     ],
     "internal_links": [
-      { "href": "/best/apps-to-save-recipes/", "label": "Best apps to save recipes" },
-      { "href": "/import/tiktok/", "label": "Save recipes from TikTok" }
+      { "href": "/best/apps-to-save-recipes/", "label": "Best apps to save recipes (2026)" },
+      { "href": "/import/tiktok/", "label": "Save recipes from TikTok" },
+      { "href": "/import/instagram/", "label": "Save recipes from Instagram Reels" },
+      { "href": "/alternatives/recime/", "label": "Best ReciMe alternatives (2026)" }
     ]
   },
   {

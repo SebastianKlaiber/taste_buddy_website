@@ -56,11 +56,12 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     closingBody: 'Bring it into TasteBuddy and make something good.',
     guides: 'A little help getting started',
     links: [
-      ['Save Instagram recipes', '/save-instagram-recipes/'],
+      ['Best apps to save recipes', '/best/apps-to-save-recipes/'],
+      ['Save Instagram recipes', '/import/instagram/'],
       ['Save TikTok recipes', '/import/tiktok/'],
-      ['ReciMe alternative', '/recime-alternative/'],
+      ['Yummly alternative', '/alternatives/yummly/'],
+      ['ReciMe alternative', '/alternatives/recime/'],
       ['Organize saved recipes', '/solutions/organize-saved-recipes/'],
-      ['Plan meals from your recipes', '/features/meal-planning/'],
     ],
     nav: {
       mainLabel: 'Main navigation',
@@ -92,8 +93,9 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     closingBody: 'Hol es in TasteBuddy und koch etwas Gutes.',
     guides: 'Ein bisschen Hilfe zum Einstieg',
     links: [
-      ['Instagram-Rezepte speichern', '/instagram-rezepte-speichern/'],
-      ['TikTok-Rezepte speichern', '/tiktok-rezepte-speichern/'],
+      ['TikTok-Rezepte speichern', '/de/import/tiktok/'],
+      ['Instagram-Rezepte speichern', '/de/import/instagram/'],
+      ['Beste Apps zum Rezepte speichern', '/de/best/apps-to-save-recipes/'],
       ['Rezept-App ohne Abo', '/rezept-app-ohne-abo/'],
       ['Gespeicherte Rezepte organisieren', '/de/solutions/organize-saved-recipes/'],
       ['TasteBuddy Blog', '/de/blog/'],

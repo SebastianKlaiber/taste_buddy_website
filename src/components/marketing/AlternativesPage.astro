@@ -1,15 +1,17 @@
 ---
 import type { AlternativesRecord, Locale } from '../../lib/marketing/types';
-import { SITE_URL, buildAlternates, getLocalizedPath } from '../../lib/marketing/app-links';
+import { SITE_URL, buildAlternates, getGoHref, getLocalizedPath, getWebAppHref } from '../../lib/marketing/app-links';
 import { getAlternativeApp, getComparison, listAlternatives } from '../../lib/marketing/content';
 import {
   DEFAULT_ARTICLE_IMAGE,
   TASTE_BUDDY_PUBLISHER,
   buildBreadcrumbSchema,
 } from '../../lib/marketing/schema';
+import stats from '../../../content/stats.json';
 import Layout from '../../layouts/Layout.astro';
 import Main from '../Main.astro';
 import DownloadCtas from './DownloadCtas.astro';
+import PricingSection from './PricingSection.astro';
 
 interface Props {
   record: AlternativesRecord;
@@ -17,6 +19,8 @@ interface Props {
 }
 
 const { record, locale } = Astro.props;
+const isDe = locale === 'de';
+const currency = isDe ? 'EUR' : 'USD';
 const comparison = getComparison(locale, record.comparison_slug);
 
 // TasteBuddy's entry reuses the competitor-specific copy from the comparison record;
@@ -37,7 +41,11 @@ const labels = {
   en: {
     disclosure:
       'We make TasteBuddy, so we list it first. The other apps are described from their public store listings and websites, including where each one fits better.',
-    quickAnswer: 'Quick answer',
+    iosCta: 'Download on App Store',
+    androidCta: 'Get on Google Play',
+    webCta: 'Open Web App',
+    quickAnswer: 'Quick comparison',
+    tableFeature: 'Feature',
     rank: '#',
     app: 'App',
     bestFor: 'Best for',
@@ -62,7 +70,11 @@ const labels = {
   de: {
     disclosure:
       'Wir entwickeln TasteBuddy und nennen es deshalb zuerst. Die anderen Apps beschreiben wir anhand ihrer öffentlichen Store-Einträge und Websites, inklusive der Fälle, in denen sie besser passen.',
-    quickAnswer: 'Kurzantwort',
+    iosCta: 'Im App Store laden',
+    androidCta: 'Bei Google Play laden',
+    webCta: 'Web-App öffnen',
+    quickAnswer: 'Kurzvergleich',
+    tableFeature: 'Kriterium',
     rank: '#',
     app: 'App',
     bestFor: 'Ideal für',
@@ -101,9 +113,45 @@ const structuredData = [
     author: { '@type': 'Organization', name: 'TasteBuddy', url: `${SITE_URL}/` },
     publisher: TASTE_BUDDY_PUBLISHER,
   },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    '@id': `${SITE_URL}/#app`,
+    name: 'TasteBuddy',
+    url: `${SITE_URL}${pagePath}`,
+    description: record.description,
+    inLanguage: locale,
+    operatingSystem: 'iOS, Android, Web',
+    applicationCategory: 'LifestyleApplication',
+    applicationSubCategory: 'Food & Drink',
+    image: `${SITE_URL}/Icon.png`,
+    downloadUrl: [
+      'https://apps.apple.com/app/id6554007741',
+      'https://play.google.com/store/apps/details?id=app.tastebuddy',
+    ],
+    publisher: TASTE_BUDDY_PUBLISHER,
+    offers: [
+      { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: currency },
+      {
+        '@type': 'Offer',
+        name: isDe ? 'Premium Jahresabo (7-Tage Free Trial)' : 'Premium Annual (7-day free trial)',
+        price: '29.99',
+        priceCurrency: currency,
+      },
+    ],
+    ...(stats.app_rating && {
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: stats.app_rating.rating_value,
+        ratingCount: stats.app_rating.rating_count,
+        bestRating: 5,
+        worstRating: 1,
+      },
+    }),
+  },
   buildBreadcrumbSchema([
-    { name: 'TasteBuddy', path: locale === 'de' ? '/de/' : '/' },
-    { name: locale === 'de' ? 'Alternativen' : 'Alternatives', path: locale === 'de' ? '/de/alternatives/' : '/alternatives/' },
+    { name: 'TasteBuddy', path: isDe ? '/de/' : '/' },
+    { name: isDe ? 'Alternativen' : 'Alternatives', path: isDe ? '/de/alternatives/' : '/alternatives/' },
     { name: record.title, path: pagePath },
   ]),
   {
@@ -122,6 +170,7 @@ const structuredData = [
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    inLanguage: locale,
     mainEntity: record.faq.map((item) => ({
       '@type': 'Question',
       name: item.question,
@@ -131,7 +180,7 @@ const structuredData = [
 ];
 ---
 
-<Layout title={record.title} description={record.description} alternates={buildAlternates(pagePath)}>
+<Layout title={record.seo_title ?? record.title} description={record.description} alternates={buildAlternates(pagePath)}>
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
   <Main>
@@ -140,8 +189,76 @@ const structuredData = [
         <p class="mb-4 text-sm uppercase tracking-[0.2em] text-[#8FECA8]">{record.primary_keyword}</p>
         <h1 class="mb-4 text-3xl font-bold text-white sm:text-5xl">{record.title}</h1>
         <p class="max-w-3xl text-lg text-gray-300">{record.intro}</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a
+            class="btn-primary"
+            href={getGoHref(record.cta_variant, 'ios')}
+            data-track-event="marketing_cta_clicked"
+            data-track-payload={JSON.stringify({ cta_slug: record.cta_variant, platform: 'ios', position: 'hero' })}
+          >
+            {labels.iosCta}
+          </a>
+          <a
+            class="btn-secondary"
+            href={getGoHref(record.cta_variant, 'android')}
+            data-track-event="marketing_cta_clicked"
+            data-track-payload={JSON.stringify({ cta_slug: record.cta_variant, platform: 'android', position: 'hero' })}
+          >
+            {labels.androidCta}
+          </a>
+          <a
+            class="btn-secondary"
+            href={getWebAppHref()}
+            data-track-event="marketing_cta_clicked"
+            data-track-payload={JSON.stringify({ cta_slug: record.cta_variant, platform: 'web', position: 'hero' })}
+          >
+            {labels.webCta}
+          </a>
+        </div>
         <p class="mt-6 max-w-3xl text-sm text-gray-400">{labels.disclosure}</p>
       </header>
+
+      {record.migration_callout && (
+        <section class="mb-10 rounded-2xl border border-[#00CE31]/40 bg-[#1C2513]/80 p-6">
+          <h2 class="mb-2 text-2xl font-semibold text-white">{record.migration_callout.heading}</h2>
+          <p class="mb-4 text-gray-200">{record.migration_callout.summary}</p>
+          <ol class="list-decimal space-y-2 pl-5 text-gray-300">
+            {(record.switch_steps ?? comparison.migration_notes).map((item) => (
+              <li>{item}</li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {record.head_to_head && (
+        <section class="mb-10 rounded-2xl border border-[#00CE31]/40 bg-[#14180F] p-6">
+          <h2 class="mb-2 text-2xl font-semibold text-white">{record.head_to_head.heading}</h2>
+          <p class="mb-5 text-gray-300">{record.head_to_head.intro}</p>
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[560px] border-collapse text-left text-sm text-gray-300">
+              <thead>
+                <tr class="border-b border-[#2A2D24]/50 text-white">
+                  <th class="p-3 font-semibold">{labels.tableFeature}</th>
+                  <th class="p-3 font-semibold text-[#8FECA8]">TasteBuddy</th>
+                  <th class="p-3 font-semibold">{record.competitor}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {record.head_to_head.rows.map((row) => (
+                  <tr class="border-b border-[#2A2D24]/30 last:border-b-0">
+                    <td class="p-3 font-medium text-white">{row.criterion}</td>
+                    <td class="p-3 text-gray-200">{row.tastebuddy}</td>
+                    <td class="p-3 text-gray-400">{row.competitor}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {record.head_to_head.note && (
+            <p class="mt-4 text-xs text-gray-400">{record.head_to_head.note}</p>
+          )}
+        </section>
+      )}
 
       <section class="mb-10 rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">
         <h2 class="mb-4 text-2xl font-semibold text-white">{labels.quickAnswer}</h2>
@@ -266,6 +383,8 @@ const structuredData = [
           })}
         </ol>
       </section>
+
+      <PricingSection locale={locale} ctaSlug={record.cta_variant} compact />
 
       <section class="mb-10 grid gap-6 md:grid-cols-2">
         <div class="rounded-2xl border border-[#2A2D24]/30 bg-[#14180F] p-6">

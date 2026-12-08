@@ -85,8 +85,6 @@ export const LOCALE_CONFIG: Record<SiteLocale, LocaleConfig> = {
 };
 
 const GERMAN_ROOT_PATHS = new Set([
-  '/instagram-rezepte-speichern',
-  '/tiktok-rezepte-speichern',
   '/rezept-app-ohne-abo',
 ]);
 

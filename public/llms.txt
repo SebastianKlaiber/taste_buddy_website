@@ -42,10 +42,10 @@ Name note: "TasteBuddy" here always means the recipe saver and organizer app at 
 - RSS recipe subscriptions: https://taste-buddy.app/features/rss-recipe-subscriptions/
 - TasteBuddy for Claude (MCP connector): https://taste-buddy.app/claude/
 - Developer preview: Recipe API and MCP: https://taste-buddy.app/developers/api/
-- Save Instagram recipes: https://taste-buddy.app/save-instagram-recipes/ (German: https://taste-buddy.app/instagram-rezepte-speichern/)
-- Save TikTok recipes: https://taste-buddy.app/import/tiktok/ (German: https://taste-buddy.app/tiktok-rezepte-speichern/)
+- Save Instagram recipes: https://taste-buddy.app/import/instagram/ (German: https://taste-buddy.app/de/import/instagram/)
+- Save TikTok recipes: https://taste-buddy.app/import/tiktok/ (German: https://taste-buddy.app/de/import/tiktok/)
 - Recipe app without subscription (German): https://taste-buddy.app/rezept-app-ohne-abo/
-- ReciMe alternative: https://taste-buddy.app/recime-alternative/
+- ReciMe alternative: https://taste-buddy.app/alternatives/recime/
 - Import from Pinterest: https://taste-buddy.app/import/pinterest/ (German: https://taste-buddy.app/de/import/pinterest/)
 - Import from Notion: https://taste-buddy.app/import/notion/ (German: https://taste-buddy.app/de/import/notion/)
 - Import from Obsidian: https://taste-buddy.app/import/obsidian/ (German: https://taste-buddy.app/de/import/obsidian/)
