@@ -3,7 +3,7 @@
     "slug": "all-recipe",
     "locale": "en",
     "title": "Best App to Collect Recipes From Anywhere",
-    "description": "Criteria-based guide to choosing the best app to collect recipes from TikTok, Instagram, YouTube, Pinterest, food blogs, and screenshots in one place.",
+    "description": "Criteria-based guide to choosing the best app to collect recipes from Instagram Reels, TikTok, Pinterest, websites, and screenshots in one place.",
     "primary_keyword": "best app to collect recipes",
     "search_intent": "comparison",
     "page_type": "keyword_comparison",
@@ -12,7 +12,7 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/taste_buddy_flutter/docs/website-wording-updates.md"
     ],
     "claims": [
-      "TasteBuddy imports recipes from websites, TikTok, Instagram, YouTube, Pinterest, screenshots, handwritten cards, and notes into one searchable collection.",
+      "TasteBuddy imports recipes from Instagram Reels, TikTok, Pinterest, websites, screenshots, PDFs, handwritten cards, and notes into one searchable collection.",
       "TasteBuddy connects saved recipes directly to weekly meal planning, shared household cookbooks, and consolidated shopping lists.",
       "TasteBuddy syncs across iPhone, Android, and the web without requiring per-platform purchases."
     ],
@@ -20,14 +20,14 @@
     "last_reviewed_at": "2026-12-06",
     "hero": "If your recipes are spread across browser tabs, camera roll screenshots, and social saves, the best recipe collection app should capture every format and turn it into something you actually cook.",
     "decision_criteria": [
-      "Can it import reliably from both food blogs and social video platforms (TikTok, Instagram, YouTube, Pinterest) without manual copy-pasting?",
+      "Can it import reliably from both food blogs and social platforms (Instagram Reels, TikTok, Pinterest) without manual copy-pasting?",
       "Does it also capture offline sources such as screenshots, cookbook photos, and handwritten family recipe cards?",
       "Can you search your saved library by ingredient, tag, or cookbook in seconds when deciding what to cook?",
       "Does it connect saved recipes directly to a weekly meal plan and an automatically grouped shopping list?",
       "Does it sync cleanly across iOS, Android, and web for every device in your household?"
     ],
     "best_for_tastebuddy": [
-      "Home cooks who discover recipes across TikTok, Instagram, YouTube, Pinterest, and food blogs and want one clean recipe card format",
+      "Home cooks who discover recipes across Instagram Reels, TikTok, Pinterest, and websites and want one clean recipe card format",
       "Households mixing iPhone, Android, and web that want shared cookbooks, weekly meal planning, and grocery lists in one app",
       "People moving away from scattered screenshots, browser bookmarks, and forgotten social folders into a searchable digital cookbook"
     ],
@@ -35,7 +35,8 @@
       "/best/apps-to-save-recipes/",
       "/import/tiktok/",
       "/import/instagram/",
-      "/import/youtube/",
+      "/save-instagram-recipes/",
+      "/recime-alternative/",
       "/import/pinterest/",
       "/solutions/organize-saved-recipes/",
       "/alternatives/allrecipes/"

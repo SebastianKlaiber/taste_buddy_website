@@ -21,9 +21,12 @@ const DIRECT_IMPORT_SOURCES = new Map([
   ['instagram.com', 'Instagram'],
   ['www.pinterest.com', 'Pinterest'],
   ['pinterest.com', 'Pinterest'],
-  ['www.youtube.com', 'YouTube'],
-  ['youtube.com', 'YouTube'],
-  ['youtu.be', 'YouTube'],
+]);
+
+const FALLBACK_VIDEO_DOMAINS = new Set([
+  'www.youtube.com',
+  'youtube.com',
+  'youtu.be',
 ]);
 
 function normalizeUrl(rawUrl: string) {
@@ -95,6 +98,16 @@ export function detectImportSupport(rawUrl: string) {
       source: directSource,
       checkedUrl: url.toString(),
       nextStep: `Share or paste this ${directSource} link into TasteBuddy.`,
+    };
+  }
+
+  if (FALLBACK_VIDEO_DOMAINS.has(host)) {
+    return {
+      status: 'use_recipe_link_or_screenshot',
+      source: 'Video link',
+      checkedUrl: url.toString(),
+      nextStep:
+        'For best results, paste the recipe website URL from the description into TasteBuddy or import a screenshot of the ingredients.',
     };
   }
 

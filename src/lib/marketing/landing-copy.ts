@@ -39,11 +39,11 @@ export interface LandingLocaleCopy {
 export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
   en: {
     title: 'Recipes you save. Meals you actually cook.',
-    intro: 'Turn videos, links, screenshots, and PDFs into one searchable cookbook—with ingredients and steps ready when it’s time to cook.',
+    intro: 'Turn Instagram Reels, TikToks, Pinterest Pins, websites, screenshots, and PDFs into one searchable cookbook—with ingredients and steps ready when it’s time to cook.',
     web: 'Or open the web app',
     download: 'Download TasteBuddy',
     sources: 'From wherever you find your next favorite',
-    sourceList: ['TikTok', 'Instagram', 'Pinterest', 'Food blogs', 'Screenshots & PDFs', 'Notes'],
+    sourceList: ['Instagram Reels', 'TikTok', 'Pinterest', 'Websites & Blogs', 'Screenshots & PDFs', 'Notes'],
     heading: 'Less searching. More cooking.',
     steps: [
       { title: 'Found something good? Save it.', body: 'Share a recipe link with TasteBuddy, or import a screenshot, PDF, or note. Keep the ingredients, steps, and original source together.', link: 'See how importing works', href: '/how-it-works/', screen: '/images/tastebuddy-save-recipes.webp', alt: 'Sharing a recipe to TasteBuddy from the iPhone share sheet' },
@@ -56,8 +56,9 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     closingBody: 'Bring it into TasteBuddy and make something good.',
     guides: 'A little help getting started',
     links: [
+      ['Save Instagram recipes', '/save-instagram-recipes/'],
       ['Save TikTok recipes', '/import/tiktok/'],
-      ['Save Instagram recipes', '/import/instagram/'],
+      ['ReciMe alternative', '/recime-alternative/'],
       ['Organize saved recipes', '/solutions/organize-saved-recipes/'],
       ['Plan meals from your recipes', '/features/meal-planning/'],
     ],
@@ -74,16 +75,16 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
   },
   de: {
     title: 'Rezepte, die du speicherst. Gerichte, die du auch kochst.',
-    intro: 'Mach aus Videos, Links, Screenshots und PDFs ein durchsuchbares Kochbuch – mit Zutaten und Schritten griffbereit, wenn du kochst.',
+    intro: 'Mach aus Instagram Reels, TikToks, Pinterest-Pins, Websites, Screenshots und PDFs ein durchsuchbares Kochbuch – mit Zutaten und Schritten griffbereit, wenn du kochst.',
     web: 'Oder die Web-App öffnen',
     download: 'TasteBuddy herunterladen',
     sources: 'Wo auch immer du dein nächstes Lieblingsrezept findest',
-    sourceList: ['TikTok', 'Instagram', 'Pinterest', 'Foodblogs', 'Screenshots & PDFs', 'Notizen'],
+    sourceList: ['Instagram Reels', 'TikTok', 'Pinterest', 'Websites & Blogs', 'Screenshots & PDFs', 'Notizen'],
     heading: 'Weniger suchen. Mehr kochen.',
     steps: [
-      { title: 'Etwas Leckeres entdeckt? Speichern.', body: 'Teile einen Rezeptlink mit TasteBuddy oder importiere einen Screenshot, ein PDF oder eine Notiz. Zutaten, Schritte und Quelle bleiben zusammen.', link: 'So funktioniert der Import', href: '/de/so-funktioniert-es/', screen: '/images/tastebuddy-rezepte-speichern.webp', alt: 'Ein Rezept über das iPhone-Teilen-Menü in TasteBuddy speichern' },
+      { title: 'Etwas Leckeres entdeckt? Speichern.', body: 'Teile einen Rezeptlink aus Instagram Reels, TikTok, Pinterest oder einer Website mit TasteBuddy – oder importiere einen Screenshot, ein PDF oder eine Notiz.', link: 'So funktioniert der Import', href: '/de/so-funktioniert-es/', screen: '/images/tastebuddy-rezepte-speichern.webp', alt: 'Ein Rezept über das iPhone-Teilen-Menü in TasteBuddy speichern' },
       { title: 'Deine Rezepte an einem Ort.', body: 'Die schnelle Pasta. Der Kuchen, nach dem alle fragen. Durchsuche dein Kochbuch nach Name oder Zutat, passe Portionen an und rechne Einheiten automatisch um.', link: 'Rezepte organisieren', href: '/de/solutions/organize-saved-recipes/', screen: '/images/tastebuddy-rezepte-finden.webp', alt: 'Gespeicherte Rezepte in TasteBuddy nach Zutat durchsuchen' },
-      { title: 'Planen, einkaufen, Essen auf den Tisch.', body: 'Wähle gespeicherte Rezepte für deinen Wochenplan, übernimm die Zutaten in deine Einkaufsliste und koche Schritt für Schritt im Kochmodus.', link: 'Mehr über die Rezept-App', href: '/de/so-funktioniert-es/', screen: '/images/tastebuddy-wochenplanung.webp', alt: 'Wochenplan aus gespeicherten Rezepten in TasteBuddy' },
+      { title: 'Planen, einkaufen, Essen auf den Tisch.', body: 'Wähle gespeicherte Rezepte für deinen Wochenplan, übernimm die Zutaten in deine Einkaufsliste – inklusive Knuspr-Integration – und koche Schritt für Schritt im Kochmodus.', link: 'Mehr über die Rezept-App', href: '/de/so-funktioniert-es/', screen: '/images/tastebuddy-wochenplanung.webp', alt: 'Wochenplan aus gespeicherten Rezepten in TasteBuddy' },
     ],
     screenAlt: 'TasteBuddy Rezeptsammlung und Rezeptdetails auf Deutsch',
     shareCard: '/images/share-card-de.webp',
@@ -91,10 +92,10 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     closingBody: 'Hol es in TasteBuddy und koch etwas Gutes.',
     guides: 'Ein bisschen Hilfe zum Einstieg',
     links: [
-      ['TikTok-Rezepte speichern', '/de/import/tiktok/'],
-      ['Instagram-Rezepte speichern', '/de/import/instagram/'],
+      ['Instagram-Rezepte speichern', '/instagram-rezepte-speichern/'],
+      ['TikTok-Rezepte speichern', '/tiktok-rezepte-speichern/'],
+      ['Rezept-App ohne Abo', '/rezept-app-ohne-abo/'],
       ['Gespeicherte Rezepte organisieren', '/de/solutions/organize-saved-recipes/'],
-      ['TasteBuddy vs Paprika', '/de/comparisons/tastebuddy-vs-paprika/'],
       ['TasteBuddy Blog', '/de/blog/'],
     ],
     nav: {

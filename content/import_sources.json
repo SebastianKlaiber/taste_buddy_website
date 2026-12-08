@@ -216,114 +216,6 @@
     "seo_title": "Instagram-Rezepte speichern & importieren | TasteBuddy"
   },
   {
-    "slug": "youtube",
-    "locale": "en",
-    "title": "Import Recipes From YouTube",
-    "description": "Save recipes from YouTube cooking videos and Shorts into TasteBuddy: extract ingredients and steps into a searchable cookbook and shopping list.",
-    "primary_keyword": "import recipes from youtube",
-    "search_intent": "feature",
-    "page_type": "import_source",
-    "source_of_truth": [
-      "public/app-info.md",
-      "src/pages/terms.astro"
-    ],
-    "claims": [
-      "TasteBuddy imports recipes from YouTube cooking videos and Shorts using YouTube API Services and structured recipe extraction.",
-      "Saved YouTube recipes become readable ingredient lists and step-by-step instructions linked to your meal plan and grocery list."
-    ],
-    "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-12-06",
-    "source_name": "YouTube",
-    "supported_workflows": [
-      "Share a YouTube cooking video or YouTube Short directly to TasteBuddy from the YouTube app.",
-      "Paste any YouTube video URL into TasteBuddy on iPhone, Android, or the web app.",
-      "Review extracted ingredients and preparation steps without rewinding a 15-minute video while cooking.",
-      "Scale servings, schedule the dish into your weekly meal plan, and generate a shopping list."
-    ],
-    "limitations": [
-      "Videos where ingredients are neither in the description nor spoken clearly may require light manual review after import.",
-      "Unlisted or private videos that restrict access cannot be imported via URL."
-    ],
-    "faq": [
-      {
-        "question": "How do I turn a YouTube cooking video into a written recipe?",
-        "answer": "Share the YouTube link to TasteBuddy or paste the URL into the app. TasteBuddy extracts the recipe details into a clean, readable card with ingredients and numbered steps so you do not have to pause and rewind while cooking."
-      },
-      {
-        "question": "Does TasteBuddy work with YouTube Shorts?",
-        "answer": "Yes. You can share or paste both standard long-form YouTube videos and YouTube Shorts links into TasteBuddy."
-      },
-      {
-        "question": "Can I still find the original YouTube video later?",
-        "answer": "Yes. TasteBuddy keeps the original source link attached to your saved recipe card so you can jump back to the video whenever you want to check a cooking technique."
-      },
-      {
-        "question": "Can I add YouTube recipes to a weekly meal plan and grocery list?",
-        "answer": "Yes. Once imported, YouTube recipes behave like every other recipe in TasteBuddy—searchable by ingredient, scalable by servings, and ready for your weekly meal plan and shared shopping list."
-      }
-    ],
-    "proof_points": [
-      "Supports both long-form YouTube cooking videos and YouTube Shorts on iOS, Android, and web.",
-      "Keeps the original video reference alongside a clean, hands-free step-by-step recipe card.",
-      "Connects YouTube recipe discoveries directly to meal planning and consolidated shopping lists."
-    ],
-    "seo_title": "Save & Import Recipes From YouTube | TasteBuddy"
-  },
-  {
-    "slug": "youtube",
-    "locale": "de",
-    "title": "YouTube-Rezepte speichern und importieren",
-    "description": "Rezepte aus YouTube-Kochvideos und Shorts in TasteBuddy speichern: Zutaten und Schritte automatisch erfassen für Kochbuch, Wochenplan und Einkaufsliste.",
-    "primary_keyword": "youtube rezepte speichern",
-    "search_intent": "feature",
-    "page_type": "import_source",
-    "source_of_truth": [
-      "public/app-info.md",
-      "src/pages/terms.astro"
-    ],
-    "claims": [
-      "TasteBuddy importiert Rezepte aus YouTube-Videos und Shorts über die YouTube API Services in ein strukturiertes Rezeptformat.",
-      "Aus langen Kochvideos entstehen klare Zutatenlisten und Kochschritte für Wochenplan und Einkaufsliste."
-    ],
-    "cta_variant": "save-from-anywhere",
-    "last_reviewed_at": "2026-12-06",
-    "source_name": "YouTube",
-    "supported_workflows": [
-      "Teile ein YouTube-Kochvideo oder YouTube Short direkt aus der YouTube-App an TasteBuddy.",
-      "Füge jede öffentliche YouTube-URL auf iPhone, Android oder in der Web-App ein.",
-      "Koche Schritt für Schritt nach lesbarer Rezeptkarte, statt beim Kochen ständig das Video zurückzuspulen.",
-      "Rechne Portionen um, plane das Gericht in deinem Wochenplan und übernehme die Zutaten in die Einkaufsliste."
-    ],
-    "limitations": [
-      "Bei Videos ohne Mengenangaben in der Videobeschreibung empfiehlt sich vor dem Kochen eine kurze Kontrolle der Zutaten.",
-      "Private oder eingeschränkte Videos können nicht per Link importiert werden."
-    ],
-    "faq": [
-      {
-        "question": "Wie mache ich aus einem YouTube-Kochvideo ein geschriebenes Rezept?",
-        "answer": "Teile den YouTube-Link mit TasteBuddy oder füge die URL in der App ein. TasteBuddy erstellt daraus ein übersichtliches Rezept mit Zutaten und klaren Zubereitungsschritten."
-      },
-      {
-        "question": "Funktioniert der Import auch mit YouTube Shorts?",
-        "answer": "Ja. Sowohl reguläre YouTube-Kochvideos als auch YouTube Shorts lassen sich per Link in TasteBuddy importieren."
-      },
-      {
-        "question": "Bleibt der Link zum Originalvideo erhalten?",
-        "answer": "Ja. Die Originalquelle bleibt am Rezept gespeichert, sodass du bei bestimmten Handgriffen jederzeit direkt ins Video springen kannst."
-      },
-      {
-        "question": "Kann ich YouTube-Rezepte in meinen Wochenplan übernehmen?",
-        "answer": "Ja. Nach dem Import lassen sich YouTube-Rezepte wie alle anderen Rezepte nach Zutaten durchsuchen, skalieren, im Wochenplan eintragen und auf die Einkaufsliste setzen."
-      }
-    ],
-    "proof_points": [
-      "Unterstützt lange YouTube-Kochvideos und YouTube Shorts auf iOS, Android und im Web.",
-      "Verwandelt Videos in übersichtliche Rezeptkarten ohne ständiges Pausieren in der Küche.",
-      "Verbindet gespeicherte Video-Rezepte direkt mit Wochenplan und geteilter Einkaufsliste."
-    ],
-    "seo_title": "YouTube-Rezepte speichern & importieren | TasteBuddy"
-  },
-  {
     "slug": "pinterest",
     "locale": "en",
     "title": "Import Recipes From Pinterest",
@@ -480,7 +372,7 @@
     "proof_points": [
       "Built-in Notion database connector with selective batch import—no CSV wrangling needed.",
       "Replaces brittle Notion templates with native serving scaling, step-by-step cooking mode, and shared shopping lists.",
-      "Works alongside URL, TikTok, Instagram, YouTube, and screenshot imports in one cookbook."
+      "Works alongside URL, Instagram Reels, TikTok, Pinterest, and screenshot imports in one cookbook."
     ],
     "seo_title": "Import Recipes From Notion to TasteBuddy | TasteBuddy"
   },

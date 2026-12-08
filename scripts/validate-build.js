@@ -234,6 +234,13 @@ function collectExpectedRoutes() {
   routes.push('/de/feeds/recipe-websites-with-rss/');
   routes.push('/de/feeds/best-german-food-blogs-with-rss/');
   routes.push('/account-deletion/');
+  routes.push(
+    '/instagram-rezepte-speichern/',
+    '/tiktok-rezepte-speichern/',
+    '/rezept-app-ohne-abo/',
+    '/save-instagram-recipes/',
+    '/recime-alternative/',
+  );
   routes.push('/es/', '/fr/', '/pt/', '/ro/');
   routes.push('/es/como-funciona/', '/fr/comment-ca-marche/', '/pt/como-funciona/', '/ro/cum-functioneaza/');
   articleFiles.forEach((slug) => routes.push(`/en/blog/articles/${slug}/`));
@@ -268,6 +275,35 @@ function validateExpectedRoutes() {
       (!html.includes('mailto:support@taste-buddy.app') || !html.includes('Delete Account'))
     ) {
       errors.push('Account deletion route is missing its support request or in-app deletion instructions');
+    }
+
+    if (
+      [
+        '/instagram-rezepte-speichern/',
+        '/tiktok-rezepte-speichern/',
+        '/rezept-app-ohne-abo/',
+        '/save-instagram-recipes/',
+        '/recime-alternative/',
+      ].includes(route)
+    ) {
+      if (!html.includes('"@type":"FAQPage"') && !html.includes('"@type": "FAQPage"')) {
+        errors.push(`Missing FAQPage schema on SEO landing page: ${route}`);
+      }
+      if (!html.includes('"@type":"SoftwareApplication"') && !html.includes('"@type": "SoftwareApplication"')) {
+        errors.push(`Missing SoftwareApplication schema on SEO landing page: ${route}`);
+      }
+      if (!html.includes('?platform=ios') || !html.includes('?platform=android') || !html.includes('href="/app/"')) {
+        errors.push(`Missing App Store, Google Play, or Web App CTA on SEO landing page: ${route}`);
+      }
+      if (!html.includes('property="og:title"') || !html.includes('property="og:description"')) {
+        errors.push(`Missing OpenGraph tags on SEO landing page: ${route}`);
+      }
+    }
+
+    if (['/instagram-rezepte-speichern/', '/save-instagram-recipes/'].includes(route)) {
+      if (!html.includes('hreflang="en"') || !html.includes('hreflang="de"')) {
+        errors.push(`Missing reciprocal hreflang alternates: ${route}`);
+      }
     }
 
     if (
@@ -342,11 +378,26 @@ function validateSitemaps() {
     errors.push('sitemap-index.xml does not reference any sitemap files');
   }
 
+  let combinedSitemap = '';
   for (const url of referenced) {
     const fileName = new URL(url).pathname.replace(/^\/+/, '');
     const fullPath = path.join(distDir, fileName);
     if (!checkFileExists(fullPath)) {
       errors.push(`Missing referenced sitemap file: ${fileName}`);
+    } else {
+      combinedSitemap += fs.readFileSync(fullPath, 'utf8');
+    }
+  }
+
+  for (const requiredSeoUrl of [
+    'https://taste-buddy.app/instagram-rezepte-speichern/',
+    'https://taste-buddy.app/tiktok-rezepte-speichern/',
+    'https://taste-buddy.app/rezept-app-ohne-abo/',
+    'https://taste-buddy.app/save-instagram-recipes/',
+    'https://taste-buddy.app/recime-alternative/',
+  ]) {
+    if (!combinedSitemap.includes(`<loc>${requiredSeoUrl}</loc>`)) {
+      errors.push(`Missing SEO landing page in sitemap: ${requiredSeoUrl}`);
     }
   }
 
