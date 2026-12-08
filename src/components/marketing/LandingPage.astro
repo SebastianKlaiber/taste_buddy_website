@@ -4,6 +4,7 @@ import { getGoHref, getWebAppHref } from '../../lib/marketing/app-links';
 import { LOCALE_CONFIG, SUPPORTED_LOCALES, type SiteLocale } from '../../lib/i18n';
 import LandingFaq from './LandingFaq.astro';
 import LandingBenefits from './LandingBenefits.astro';
+import PricingSection from './PricingSection.astro';
 import PhoneFrame from './PhoneFrame.astro';
 interface Props { locale: SiteLocale }
 const { locale } = Astro.props;
@@ -82,6 +83,7 @@ const detailScreen = `/images/landing-recipe-detail${screenSuffix}.webp`;
       ))}</ol>
     </div>
   </section>
+  <PricingSection locale={locale} ctaSlug="homepage-download" />
   <LandingFaq locale={locale} />
   <section class="closing">
     <h2>{copy.closing}</h2>

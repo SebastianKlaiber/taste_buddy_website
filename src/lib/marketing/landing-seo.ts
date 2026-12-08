@@ -4,11 +4,11 @@ import { LOCALE_CONFIG, type SiteLocale } from '../i18n';
 export const landingMeta: Record<SiteLocale, { title: string; description: string }> = {
   en: {
     title: 'Recipe Organizer App: Save & Plan Recipes | TasteBuddy',
-    description: 'Save recipes from TikTok, Instagram, websites, screenshots, and PDFs. TasteBuddy turns them into a searchable cookbook, meal plan, and shopping list.',
+    description: 'Save recipes from Instagram Reels, TikTok, Pinterest & websites. Turn saves into a cookbook, meal plan & grocery list—free to start or Lifetime.',
   },
   de: {
     title: 'Rezept-App: Rezepte speichern & planen | TasteBuddy',
-    description: 'Speichere Rezepte aus TikTok, Instagram, Websites, Screenshots und PDFs. TasteBuddy macht daraus ein Kochbuch, einen Wochenplan und eine Einkaufsliste.',
+    description: 'Speichere Rezepte aus Instagram Reels, TikTok, Pinterest & Websites. Mit Wochenplan, Einkaufsliste, Knuspr-Integration & optionalem Lifetime.',
   },
   es: {
     title: 'App de Recetas: Guarda y Planifica Comidas | TasteBuddy',
@@ -33,14 +33,14 @@ export const landingFaqs: Record<SiteLocale, { question: string; answer: string 
     { question: 'What is TasteBuddy?', answer: 'TasteBuddy is a recipe organizer app for iPhone, Android, and the web. Save recipes from social media, websites, screenshots, PDFs, handwritten cards, and notes in one searchable cookbook, read them offline, adjust servings, and organize them into cookbooks.' },
     { question: 'How do I save recipes from TikTok and Instagram?', answer: 'Share the recipe link with TasteBuddy or paste it into the app. TasteBuddy extracts available ingredients and steps into a clean recipe. Results depend on the source: private posts, inaccessible links, or videos without recipe details may need a screenshot or manual additions.' },
     { question: 'Can I collect recipes from websites, screenshots, and PDFs?', answer: 'Yes. Import a recipe link from a food blog or website, or add a screenshot, PDF, photographed recipe card, or note. Keep everything together instead of searching through browser bookmarks and your photo library.' },
-    { question: 'What is free and what is in TasteBuddy Premium?', answer: 'You can start for free with limited recipe imports, cookbooks, search, serving adjustments, offline access, and sync across devices. TasteBuddy Premium unlocks unlimited imports, Meal Plan, Shopping List, Cooking Mode, recipe translation, automatic unit conversion, and estimated nutrition.' },
+    { question: 'What is free and what is in TasteBuddy Premium?', answer: 'You can start on the Free tier with limited recipe imports, cookbooks, search, serving adjustments, offline access, and sync across devices. TasteBuddy Premium ($29.99/year with a 7-day free trial) or the optional one-time Lifetime unlock (no subscription required) gives you unlimited imports, Meal Plan, Shopping List, Cooking Mode, recipe translation, automatic unit conversion, and estimated nutrition.' },
     { question: 'Where can I use TasteBuddy?', answer: 'TasteBuddy is available for iPhone and Android, with a web app for your browser. Use the App Store or Google Play links on this page to download it, or choose Open Web App.' },
   ],
   de: [
     { question: 'Was ist TasteBuddy?', answer: 'TasteBuddy ist eine Rezept-App für iPhone, Android und den Browser. Sammle Rezepte aus Social Media, Websites, Screenshots, PDFs, handgeschriebenen Rezeptkarten und Notizen in einem durchsuchbaren Kochbuch, lies sie auch offline und passe Portionen direkt an.' },
     { question: 'Wie kann ich TikTok-Rezepte und Instagram-Rezepte speichern?', answer: 'Teile den Rezeptlink mit TasteBuddy oder füge ihn in der App ein. TasteBuddy übernimmt verfügbare Zutaten und Zubereitungsschritte. Bei privaten Beiträgen, nicht erreichbaren Links oder Videos ohne Rezeptangaben kann ein Screenshot oder eine manuelle Ergänzung nötig sein.' },
     { question: 'Kann ich Rezepte von Websites, aus Screenshots und PDFs sammeln?', answer: 'Ja. Importiere einen Rezeptlink von einem Foodblog oder einer Website oder füge einen Screenshot, ein PDF, eine fotografierte Rezeptkarte oder eine Notiz hinzu. So findest du deine Rezepte an einem Ort statt in Lesezeichen und deiner Fotogalerie.' },
-    { question: 'Was ist kostenlos und was gehört zu TasteBuddy Premium?', answer: 'Du kannst kostenlos mit begrenzten Rezept-Importen, Kochbüchern, Suche, Portionsanpassung, Offline-Zugriff und Synchronisierung starten. TasteBuddy Premium schaltet unbegrenzte Importe, Wochenplan, Einkaufsliste, Kochmodus, Rezeptübersetzung, automatische Einheitenumrechnung und geschätzte Nährwerte frei.' },
+    { question: 'Was ist kostenlos und was gehört zu TasteBuddy Premium?', answer: 'Du startest kostenlos im Free Tier mit begrenzten Rezept-Importen, Kochbüchern, Suche, Portionsanpassung, Offline-Zugriff und Synchronisierung. Mit TasteBuddy Premium (29,99 €/Jahr inkl. 7-Tage Free Trial) oder dem optionalen Lifetime-Einmalkauf ohne Abo-Zwang erhältst du unbegrenzte Importe, Wochenplan, Einkaufsliste inkl. Knuspr-Integration, Kochmodus, Rezeptübersetzung, Einheitenumrechnung und geschätzte Nährwerte.' },
     { question: 'Auf welchen Geräten kann ich TasteBuddy nutzen?', answer: 'TasteBuddy gibt es für iPhone und Android sowie als Web-App im Browser. Lade die App über den App Store oder Google Play herunter oder wähle auf dieser Seite Web-App öffnen.' },
   ],
   es: [
@@ -74,8 +74,8 @@ export const landingFaqs: Record<SiteLocale, { question: string; answer: string 
 };
 
 const featureLists: Record<SiteLocale, string[]> = {
-  en: ['Recipe import from links, screenshots, and PDFs', 'Searchable cookbooks & offline access', 'Meal Plan', 'Shopping List', 'Cooking Mode', 'Recipe translation & unit conversion'],
-  de: ['Rezepte aus Links, Screenshots und PDFs importieren', 'Durchsuchbare Kochbücher & Offline-Zugriff', 'Wochenplan', 'Einkaufsliste', 'Kochmodus', 'Rezeptübersetzung & Einheitenumrechnung'],
+  en: ['Recipe import from Instagram Reels, TikTok, Pinterest, websites, screenshots, and PDFs', 'Searchable cookbooks & offline access', 'Meal Plan', 'Shopping List', 'Cooking Mode', 'Recipe translation & unit conversion'],
+  de: ['Rezepte aus Instagram Reels, TikTok, Pinterest, Websites, Screenshots und PDFs importieren', 'Durchsuchbare Kochbücher & Offline-Zugriff', 'Wochenplan', 'Einkaufsliste & Knuspr-Integration', 'Kochmodus', 'Rezeptübersetzung & Einheitenumrechnung'],
   es: ['Importación de recetas desde enlaces, capturas y PDF', 'Recetario con búsqueda y acceso sin conexión', 'Plan semanal', 'Lista de compras', 'Modo de cocina', 'Traducción de recetas y conversión de unidades'],
   fr: ['Import de recettes depuis liens, captures et PDF', 'Livres de recettes et accès hors ligne', 'Planning de repas', 'Liste de courses', 'Mode cuisine', 'Traduction et conversion d’unités'],
   pt: ['Importação de receitas por links, prints e PDFs', 'Livros de receitas com busca e acesso offline', 'Plano semanal', 'Lista de compras', 'Modo de cozinha', 'Tradução de receitas e conversão de unidades'],
@@ -102,7 +102,10 @@ export function getLandingPageSchema(locale: SiteLocale, description: string) {
       'https://play.google.com/store/apps/details?id=app.tastebuddy',
     ],
     publisher: { '@type': 'Organization', name: 'TasteBuddy', url: 'https://taste-buddy.app/' },
-    offers: { '@type': 'Offer', price: '0', priceCurrency: cfg.currency },
+    offers: [
+      { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: cfg.currency },
+      { '@type': 'Offer', name: 'Premium Annual (7-day free trial)', price: '29.99', priceCurrency: cfg.currency },
+    ],
     ...(stats.app_rating && {
       aggregateRating: {
         '@type': 'AggregateRating',

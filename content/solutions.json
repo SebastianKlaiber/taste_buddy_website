@@ -12,7 +12,7 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/README.md"
     ],
     "claims": [
-      "TasteBuddy imports recipes from websites, TikTok, Instagram, YouTube, Pinterest, screenshots, handwritten cards, and notes into one uniform recipe card format.",
+      "TasteBuddy imports recipes from Instagram Reels, TikTok, Pinterest, websites, screenshots, PDFs, handwritten cards, and notes into one uniform recipe card format.",
       "Every saved recipe becomes searchable by title, ingredient, or cookbook across iPhone, Android, and the web.",
       "Organized recipes feed directly into weekly meal planning and shared grocery lists so saved ideas actually get cooked."
     ],
@@ -25,7 +25,7 @@
       "A direct bridge from saved recipes to weekly meal plans and automatically merged household shopping lists"
     ],
     "steps": [
-      "Pick one single capture inbox: send every new TikTok, Instagram Reel, YouTube video, Pinterest Pin, or blog link straight into TasteBuddy instead of platform-specific bookmark folders.",
+      "Pick one single capture inbox: send every new Instagram Reel, TikTok, Pinterest Pin, or recipe website link straight into TasteBuddy instead of platform-specific bookmark folders.",
       "Convert existing screenshots and handwritten family recipe cards into editable text so offline favorites sit beside web recipes.",
       "Group recipes into 4–6 practical cookbooks based on how you actually decide dinner—such as Weeknight 25-Min, Batch & Meal Prep, Vegetarian, and Guests—rather than rigid taxonomy trees.",
       "Review and prune after cooking: tag dishes your household loved and delete uninspiring saves so your library stays trustworthy.",
@@ -45,7 +45,7 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/README.md"
     ],
     "claims": [
-      "TasteBuddy importiert Rezepte aus Websites, TikTok, Instagram, YouTube, Pinterest, Screenshots, handgeschriebenen Karten und Notizen in ein einheitliches Format.",
+      "TasteBuddy importiert Rezepte aus Instagram Reels, TikTok, Pinterest, Websites, Screenshots, PDFs, handgeschriebenen Karten und Notizen in ein einheitliches Format.",
       "Jedes gespeicherte Rezept ist nach Titel, Zutat oder Kochbuch auf iPhone, Android und im Web sofort durchsuchbar.",
       "Eine geordnete Sammlung bildet die direkte Basis für Wochenpläne und gemeinsame Einkaufslisten."
     ],
@@ -113,7 +113,7 @@
       "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/docs/prd/onboarding.md"
     ],
     "claims": [
-      "TasteBuddy erzeugt aus ausgewählten Rezepten oder dem gesamten Wochenplan automatisch eine übersichtliche Einkaufsliste.",
+      "TasteBuddy erzeugt aus ausgewählten Rezepten oder dem gesamten Wochenplan automatisch eine übersichtliche Einkaufsliste – in Deutschland inklusive Knuspr-Integration.",
       "Haushaltsmitglieder haken Artikel gemeinsam in Echtzeit auf iPhone, Android und im Web ab.",
       "Portionsänderungen passen die Zutatenmengen an, bevor sie auf der Einkaufsliste landen."
     ],

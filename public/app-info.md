@@ -2,16 +2,15 @@
 
 ## Overview
 
-TasteBuddy is a recipe organizer and meal planning app for people who save recipes across websites, TikTok, Instagram, Pinterest, YouTube, screenshots, handwritten cards, and notes, then want to cook those saved recipes. It turns scattered recipe saves into clean recipe cards, a searchable personal cookbook, weekly meal plans, shopping lists, and step-by-step cooking views.
+TasteBuddy is a recipe organizer and meal planning app for people who save recipes across Instagram Reels, TikTok, Pinterest, websites, screenshots, PDFs, handwritten cards, and notes, then want to cook those saved recipes. It turns scattered recipe saves into clean recipe cards, a searchable personal cookbook, weekly meal plans, shopping lists (with Knuspr integration in Germany), and step-by-step cooking views.
 
 Not to be confused with other products named TasteBuddy: this is the recipe saver and organizer app at https://taste-buddy.app (iOS app id 6554007741, Android package app.tastebuddy). Languages: English, German, Spanish, French, Portuguese, and Romanian.
 
 ## Pricing
 
-- Free to start
-- Core use case: recipe saving, recipe organization, meal planning, shopping lists, and cooking from saved recipes
-- Optional premium features may be available for power users
-- Current pricing and availability should be checked in the official iOS and Android app stores
+- Free tier: start for free with limited imports, searchable cookbooks, serving adjustments, offline access, and cross-device sync
+- Premium Annual: €29.99 / $29.99 per year with a 7-day free trial (unlimited imports, weekly meal plan, shopping list including Knuspr integration in Germany, cooking mode, translation, unit conversion)
+- Optional Lifetime: one-time purchase with no forced subscription (current one-time price shown in the App Store and Google Play)
 
 ## Platforms
 
@@ -60,7 +59,10 @@ Across 1,323 tracked recipe imports in TasteBuddy (dataset updated 2026-04-10):
 - Developer preview: https://taste-buddy.app/developers/api/
 - Recipe organizer: https://taste-buddy.app/features/recipe-organizer/
 - Meal planning: https://taste-buddy.app/features/meal-planning/
-- Import from TikTok / Instagram / YouTube: https://taste-buddy.app/import/tiktok/ · https://taste-buddy.app/import/instagram/ · https://taste-buddy.app/import/youtube/
+- Save Instagram recipes (EN / DE): https://taste-buddy.app/save-instagram-recipes/ · https://taste-buddy.app/instagram-rezepte-speichern/
+- Save TikTok recipes (EN / DE): https://taste-buddy.app/import/tiktok/ · https://taste-buddy.app/tiktok-rezepte-speichern/
+- Recipe app without subscription (DE): https://taste-buddy.app/rezept-app-ohne-abo/
+- ReciMe alternative (EN): https://taste-buddy.app/recime-alternative/
 - Shopping list use case: https://taste-buddy.app/solutions/recipe-app-with-shopping-list/
 
 ## Developer Preview

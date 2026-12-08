@@ -5,12 +5,12 @@
     "name": "TasteBuddy",
     "website_url": "https://taste-buddy.app/",
     "platforms": ["iOS", "Android", "Web"],
-    "pricing_model": "Free to start, optional premium features",
-    "best_for": "Saving recipes from social media, websites, screenshots, and notes into one plan-and-shop workflow",
+    "pricing_model": "Free tier, Annual $29.99 (7-day trial), or optional Lifetime",
+    "best_for": "Saving recipes from Instagram Reels, TikTok, Pinterest, websites, screenshots, and notes into one plan-and-shop workflow",
     "highlights": [
-      "Imports recipes from TikTok, Instagram, Pinterest, YouTube, food blogs, screenshots, and notes",
+      "Imports recipes from Instagram Reels, TikTok, Pinterest, websites, screenshots, PDFs, and notes",
       "Turns saved recipes into a weekly meal plan and shopping list",
-      "One searchable personal collection across iOS, Android, and web"
+      "One searchable personal collection across iOS, Android, and web—with optional Lifetime (no subscription required)"
     ],
     "tradeoff": "Built around organizing recipes you find elsewhere, not around a large built-in recipe catalog",
     "source_of_truth": ["public/app-info.md", "content/comparisons.json"],
@@ -22,12 +22,12 @@
     "name": "TasteBuddy",
     "website_url": "https://taste-buddy.app/de/",
     "platforms": ["iOS", "Android", "Web"],
-    "pricing_model": "Kostenlos starten, optionale Premium-Funktionen",
-    "best_for": "Rezepte aus Social Media, Websites, Screenshots und Notizen in einem Workflow für Planung und Einkauf",
+    "pricing_model": "Free Tier, 29,99 €/Jahr (7 Tage gratis) oder optionales Lifetime",
+    "best_for": "Rezepte aus Instagram Reels, TikTok, Pinterest, Websites, Screenshots und Notizen in einem Workflow für Wochenplan, Einkaufsliste & Knuspr",
     "highlights": [
-      "Importiert Rezepte aus TikTok, Instagram, Pinterest, YouTube, Food-Blogs, Screenshots und Notizen",
-      "Macht aus gespeicherten Rezepten einen Wochenplan und eine Einkaufsliste",
-      "Eine durchsuchbare persönliche Sammlung auf iOS, Android und im Web"
+      "Importiert Rezepte aus Instagram Reels, TikTok, Pinterest, Websites, Screenshots, PDFs und Notizen",
+      "Macht aus gespeicherten Rezepten einen Wochenplan und eine Einkaufsliste inkl. Knuspr-Integration",
+      "Eine durchsuchbare Sammlung auf iOS, Android und im Web – optional einmalig als Lifetime ohne Abo-Zwang"
     ],
     "tradeoff": "Gebaut für die Organisation von Rezepten, die du anderswo findest, nicht für einen großen eigenen Rezeptkatalog",
     "source_of_truth": ["public/app-info.md", "content/comparisons.json"],

@@ -84,7 +84,17 @@ export const LOCALE_CONFIG: Record<SiteLocale, LocaleConfig> = {
   },
 };
 
+const GERMAN_ROOT_PATHS = new Set([
+  '/instagram-rezepte-speichern',
+  '/tiktok-rezepte-speichern',
+  '/rezept-app-ohne-abo',
+]);
+
 export function detectLocaleFromPath(pathname: string): SiteLocale {
+  const normalized = pathname.replace(/\/+$/, '') || '/';
+  if (GERMAN_ROOT_PATHS.has(normalized)) {
+    return 'de';
+  }
   for (const locale of SUPPORTED_LOCALES) {
     if (locale === 'en') continue;
     if (pathname === `/${locale}` || pathname.startsWith(`/${locale}/`)) {

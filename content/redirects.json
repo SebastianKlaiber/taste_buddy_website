@@ -158,5 +158,55 @@
     "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=roast-calculator-tool&mt=8",
     "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dtool_cta%26utm_campaign%3Dturkey-cooking-time-calculator%26utm_content%3Dholiday-roast",
     "fallback_url": "https://taste-buddy.app/features/meal-planning/"
+  },
+  {
+    "slug": "seo-instagram-de",
+    "source": "website",
+    "medium": "seo_landing",
+    "campaign": "instagram-rezepte-speichern",
+    "content": "de-landing",
+    "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-instagram-de&mt=8",
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dinstagram-rezepte-speichern%26utm_content%3Dde-landing",
+    "fallback_url": "https://taste-buddy.app/instagram-rezepte-speichern/"
+  },
+  {
+    "slug": "seo-tiktok-de",
+    "source": "website",
+    "medium": "seo_landing",
+    "campaign": "tiktok-rezepte-speichern",
+    "content": "de-landing",
+    "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-tiktok-de&mt=8",
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dtiktok-rezepte-speichern%26utm_content%3Dde-landing",
+    "fallback_url": "https://taste-buddy.app/tiktok-rezepte-speichern/"
+  },
+  {
+    "slug": "seo-no-sub-de",
+    "source": "website",
+    "medium": "seo_landing",
+    "campaign": "rezept-app-ohne-abo",
+    "content": "de-landing",
+    "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-no-sub-de&mt=8",
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Drezept-app-ohne-abo%26utm_content%3Dde-landing",
+    "fallback_url": "https://taste-buddy.app/rezept-app-ohne-abo/"
+  },
+  {
+    "slug": "seo-instagram-en",
+    "source": "website",
+    "medium": "seo_landing",
+    "campaign": "save-instagram-recipes",
+    "content": "en-landing",
+    "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-instagram-en&mt=8",
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dsave-instagram-recipes%26utm_content%3Den-landing",
+    "fallback_url": "https://taste-buddy.app/save-instagram-recipes/"
+  },
+  {
+    "slug": "seo-recime-en",
+    "source": "website",
+    "medium": "seo_landing",
+    "campaign": "recime-alternative",
+    "content": "en-landing",
+    "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-recime-en&mt=8",
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Drecime-alternative%26utm_content%3Den-landing",
+    "fallback_url": "https://taste-buddy.app/recime-alternative/"
   }
 ]

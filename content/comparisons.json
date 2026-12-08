@@ -274,7 +274,7 @@
       "Add screenshots and handwritten family recipes to the same collection as you go."
     ],
     "proof_points": [
-      "TasteBuddy imports from TikTok, Instagram, Pinterest, YouTube, and food blogs.",
+      "TasteBuddy imports from Instagram Reels, TikTok, Pinterest, and recipe websites.",
       "TasteBuddy turns screenshots and handwritten cards into editable recipes."
     ],
     "review_status": "approved",
@@ -312,7 +312,7 @@
       "Ergänzen Sie Screenshots und handgeschriebene Familienrezepte nach und nach in derselben Sammlung."
     ],
     "proof_points": [
-      "TasteBuddy importiert aus TikTok, Instagram, Pinterest, YouTube und Foodblogs.",
+      "TasteBuddy importiert aus Instagram Reels, TikTok, Pinterest und Foodblogs.",
       "TasteBuddy macht aus Screenshots und handgeschriebenen Rezeptkarten bearbeitbare Rezepte."
     ],
     "review_status": "approved",
@@ -350,7 +350,7 @@
       "Keep browsing for inspiration anywhere, and save the keepers to TasteBuddy."
     ],
     "proof_points": [
-      "TasteBuddy imports from TikTok, Instagram, Pinterest, YouTube, and food blogs.",
+      "TasteBuddy imports from Instagram Reels, TikTok, Pinterest, and recipe websites.",
       "TasteBuddy includes meal planning and shopping lists."
     ],
     "review_status": "approved",
@@ -388,7 +388,7 @@
       "Inspiration finden Sie weiter überall, die Favoriten speichern Sie in TasteBuddy."
     ],
     "proof_points": [
-      "TasteBuddy importiert aus TikTok, Instagram, Pinterest, YouTube und Foodblogs.",
+      "TasteBuddy importiert aus Instagram Reels, TikTok, Pinterest und Foodblogs.",
       "TasteBuddy enthält Wochenplanung und Einkaufslisten."
     ],
     "review_status": "approved",
@@ -501,7 +501,7 @@
     "competitor": "Recipe Keeper",
     "use_case": "moving from a website-first recipe manager to a social-first workflow",
     "strengths": [
-      "Imports from TikTok, Instagram, Pinterest, and YouTube as well as food blogs",
+      "Imports from Instagram Reels, TikTok, and Pinterest as well as food blogs and websites",
       "Turns screenshots and handwritten cards into editable recipes",
       "One account across iOS, Android, and web without buying per platform"
     ],
@@ -543,7 +543,7 @@
     "competitor": "Recipe Keeper",
     "use_case": "Wechsel von einem Website-orientierten Rezeptmanager zu einem Social-first Workflow",
     "strengths": [
-      "Importiert aus TikTok, Instagram, Pinterest und YouTube ebenso wie aus Foodblogs",
+      "Importiert aus Instagram Reels, TikTok und Pinterest ebenso wie aus Foodblogs und Websites",
       "Macht aus Screenshots und Rezeptkarten bearbeitbare Rezepte",
       "Ein Konto auf iOS, Android und im Web ohne Kauf pro Plattform"
     ],
@@ -661,7 +661,7 @@
     "competitor": "AnyList",
     "use_case": "moving from a list-first app to a recipe-first planning workflow",
     "strengths": [
-      "Saves recipes from TikTok, Instagram, Pinterest, YouTube, food blogs, screenshots, and notes",
+      "Saves recipes from Instagram Reels, TikTok, Pinterest, websites, screenshots, PDFs, and notes",
       "Shopping lists come straight from the meal plan you build from saved recipes",
       "One searchable personal recipe collection on iOS, Android, and web"
     ],
@@ -703,7 +703,7 @@
     "competitor": "AnyList",
     "use_case": "Wechsel von einer Listen-App zu einem rezeptbasierten Planungs-Workflow",
     "strengths": [
-      "Speichert Rezepte aus TikTok, Instagram, Pinterest, YouTube, Food-Blogs, Screenshots und Notizen",
+      "Speichert Rezepte aus Instagram Reels, TikTok, Pinterest, Websites, Screenshots, PDFs und Notizen",
       "Die Einkaufsliste entsteht direkt aus dem Wochenplan Ihrer gespeicherten Rezepte",
       "Eine durchsuchbare persönliche Rezeptsammlung auf iOS, Android und im Web"
     ],
