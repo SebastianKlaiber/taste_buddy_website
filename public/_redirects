@@ -65,5 +65,6 @@
 /recipes/*  /en/recipes/:splat  301
 /blog/*     /en/blog/:splat     301
 
-# Catch-all 404 handler for any unmatched routes (but allow static pages to work)
-/*  /404.html  404 
+# Unmatched routes fall through to the Astro Netlify SSR function (preferStatic: true),
+# which handles /export/shopping-list/*, /share_recipe/*, /cookbook-invite, /taste/*, /go/*,
+# and serves 404.html with HTTP 404 for unknown paths.

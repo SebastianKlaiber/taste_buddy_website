@@ -31,12 +31,11 @@
 [build.processing.html]
   pretty_urls = true
 
-# Error page handling - Let _redirects file handle specific routes
-# Add catch-all 404 handler for any unmatched routes
-[[redirects]]
-  from = "/*"
-  to = "/404.html"
-  status = 404
+# Note: Do NOT add a catch-all `/* -> /404.html 404` redirect here.
+# On Netlify, catch-all redirects execute before the Astro SSR function
+# (`preferStatic: true`, `path: "/*"`), which breaks all SSR routes
+# (`/export/shopping-list/*`, `/share_recipe/*`, `/cookbook-invite`, `/taste/*`, `/go/*`).
+# Astro's SSR function bundles `404.html` (`notFoundContent`) and returns HTTP 404 automatically.
 
 # Custom error pages
 [[headers]]
