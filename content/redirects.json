@@ -208,5 +208,15 @@
     "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=seo-recime-en&mt=8",
     "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_landing%26utm_campaign%3Dalternatives-recime%26utm_content%3Den-landing",
     "fallback_url": "https://taste-buddy.app/alternatives/recime/"
+  },
+  {
+    "slug": "bring-integration",
+    "source": "website",
+    "medium": "seo_integration",
+    "campaign": "bring-integration",
+    "content": "bring-howto",
+    "ios_url": "https://apps.apple.com/app/apple-store/id6554007741?pt=127208178&ct=bring-integration&mt=8",
+    "android_url": "https://play.google.com/store/apps/details?id=app.tastebuddy&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo_integration%26utm_campaign%3Dbring-integration%26utm_content%3Dbring-howto",
+    "fallback_url": "https://taste-buddy.app/integrations/bring/"
   }
 ]

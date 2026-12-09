@@ -237,6 +237,14 @@ function collectExpectedRoutes() {
   routes.push('/rezept-app-ohne-abo/');
   routes.push('/es/', '/fr/', '/pt/', '/ro/');
   routes.push('/es/como-funciona/', '/fr/comment-ca-marche/', '/pt/como-funciona/', '/ro/cum-functioneaza/');
+  routes.push(
+    '/integrations/bring/',
+    '/de/integrations/bring/',
+    '/es/integrations/bring/',
+    '/fr/integrations/bring/',
+    '/pt/integrations/bring/',
+    '/ro/integrations/bring/',
+  );
   articleFiles.forEach((slug) => routes.push(`/en/blog/articles/${slug}/`));
   articleFilesDe.forEach((slug) => routes.push(`/de/blog/articles/${slug}/`));
 
@@ -278,6 +286,8 @@ function validateExpectedRoutes() {
         '/de/import/instagram/',
         '/import/instagram/',
         '/alternatives/recime/',
+        '/integrations/bring/',
+        '/de/integrations/bring/',
       ].includes(route)
     ) {
       if (!html.includes('"@type":"FAQPage"') && !html.includes('"@type": "FAQPage"')) {
@@ -295,7 +305,40 @@ function validateExpectedRoutes() {
     }
 
     if (
-      ['/es/', '/fr/', '/pt/', '/ro/', '/es/como-funciona/', '/fr/comment-ca-marche/', '/pt/como-funciona/', '/ro/cum-functioneaza/'].includes(route)
+      [
+        '/integrations/bring/',
+        '/de/integrations/bring/',
+        '/es/integrations/bring/',
+        '/fr/integrations/bring/',
+        '/pt/integrations/bring/',
+        '/ro/integrations/bring/',
+      ].includes(route)
+    ) {
+      if (!html.includes('"@type":"HowTo"') && !html.includes('"@type": "HowTo"')) {
+        errors.push(`Missing HowTo schema on Bring! integration page: ${route}`);
+      }
+      if (!html.includes('"@type":"FAQPage"') && !html.includes('"@type": "FAQPage"')) {
+        errors.push(`Missing FAQPage schema on Bring! integration page: ${route}`);
+      }
+    }
+
+    if (
+      [
+        '/es/',
+        '/fr/',
+        '/pt/',
+        '/ro/',
+        '/es/como-funciona/',
+        '/fr/comment-ca-marche/',
+        '/pt/como-funciona/',
+        '/ro/cum-functioneaza/',
+        '/integrations/bring/',
+        '/de/integrations/bring/',
+        '/es/integrations/bring/',
+        '/fr/integrations/bring/',
+        '/pt/integrations/bring/',
+        '/ro/integrations/bring/',
+      ].includes(route)
     ) {
       for (const code of ['en', 'de', 'es', 'fr', 'pt', 'ro', 'x-default']) {
         if (!html.includes(`hreflang="${code}"`)) {
@@ -383,6 +426,12 @@ function validateSitemaps() {
     'https://taste-buddy.app/de/import/instagram/',
     'https://taste-buddy.app/import/instagram/',
     'https://taste-buddy.app/alternatives/recime/',
+    'https://taste-buddy.app/integrations/bring/',
+    'https://taste-buddy.app/de/integrations/bring/',
+    'https://taste-buddy.app/es/integrations/bring/',
+    'https://taste-buddy.app/fr/integrations/bring/',
+    'https://taste-buddy.app/pt/integrations/bring/',
+    'https://taste-buddy.app/ro/integrations/bring/',
   ]) {
     if (!combinedSitemap.includes(`<loc>${requiredSeoUrl}</loc>`)) {
       errors.push(`Missing canonical SEO landing page in sitemap: ${requiredSeoUrl}`);
