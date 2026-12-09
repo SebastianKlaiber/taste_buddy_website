@@ -1,0 +1,998 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Main from '../Main.astro';
+import PhoneFrame from './PhoneFrame.astro';
+import stats from '../../../content/stats.json';
+import { getGoHref, getWebAppHref, SITE_URL } from '../../lib/marketing/app-links';
+import {
+  getBringIntegrationAlternates,
+  LOCALE_CONFIG,
+  type SiteLocale,
+} from '../../lib/i18n';
+import { bringIntegrationCopy } from '../../lib/marketing/bring-integration-copy';
+import { buildBreadcrumbSchema } from '../../lib/marketing/schema';
+
+interface Props {
+  locale: SiteLocale;
+}
+
+const { locale } = Astro.props;
+const copy = bringIntegrationCopy[locale];
+const cfg = LOCALE_CONFIG[locale];
+const pagePath = cfg.bringIntegrationPath;
+const alternates = getBringIntegrationAlternates();
+const ctaSlug = 'bring-integration';
+const socialImageUrl = `${SITE_URL}${copy.socialImage}`;
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: copy.homeLabel, path: cfg.homePath },
+  { name: copy.guidesLabel, path: cfg.guidesPath },
+  { name: copy.breadcrumbLabel, path: pagePath },
+]);
+
+const howToSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: copy.h1,
+  description: copy.description,
+  inLanguage: locale,
+  totalTime: 'PT1M',
+  image: socialImageUrl,
+  tool: copy.howToTools.map((name) => ({
+    '@type': 'HowToTool',
+    name,
+  })),
+  step: copy.steps.map((step, index) => ({
+    '@type': 'HowToStep',
+    position: index + 1,
+    name: step.title,
+    text: `${step.body} ${step.detail}`,
+    image: `${SITE_URL}${step.image}`,
+    url: `${SITE_URL}${pagePath}#step-${index + 1}`,
+  })),
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: locale,
+  mainEntity: copy.faqs.map(({ question, answer }) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: answer,
+    },
+  })),
+};
+
+const softwareAppSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  '@id': `${SITE_URL}/#app`,
+  name: 'TasteBuddy',
+  url: `${SITE_URL}${pagePath}`,
+  description: copy.description,
+  inLanguage: locale,
+  softwareVersion: '2.6.4',
+  operatingSystem: 'iOS, Android, Web',
+  applicationCategory: 'LifestyleApplication',
+  applicationSubCategory: 'Food & Drink',
+  image: `${SITE_URL}/Icon.png`,
+  featureList: copy.featureList,
+  downloadUrl: [
+    'https://apps.apple.com/app/id6554007741',
+    'https://play.google.com/store/apps/details?id=app.tastebuddy',
+  ],
+  publisher: {
+    '@type': 'Organization',
+    name: 'TasteBuddy',
+    url: `${SITE_URL}/`,
+  },
+  offers: [
+    { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: cfg.currency },
+    {
+      '@type': 'Offer',
+      name: locale === 'de' ? 'Premium Jahresabo (7-Tage Free Trial)' : 'Premium Annual (7-day free trial)',
+      price: '29.99',
+      priceCurrency: cfg.currency,
+    },
+  ],
+  ...(stats.app_rating && {
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: stats.app_rating.rating_value,
+      ratingCount: stats.app_rating.rating_count,
+      bestRating: 5,
+      worstRating: 1,
+    },
+  }),
+};
+---
+
+<Layout
+  lang={locale}
+  title={copy.title}
+  description={copy.description}
+  alternates={alternates}
+  socialImage={socialImageUrl}
+  socialImageAlt={copy.socialImageAlt}
+>
+  <meta slot="head" property="og:image:width" content="1200" />
+  <meta slot="head" property="og:image:height" content="630" />
+  <script type="application/ld+json" set:html={JSON.stringify(howToSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(softwareAppSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+  <Main>
+    <article class="bring-page">
+      <nav class="crumbs" aria-label={copy.breadcrumbAria}>
+        <a href={cfg.homePath}>{copy.homeLabel}</a>
+        <span aria-hidden="true">/</span>
+        <a href={cfg.guidesPath}>{copy.guidesLabel}</a>
+        <span aria-hidden="true">/</span>
+        <span>{copy.breadcrumbLabel}</span>
+      </nav>
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">{copy.eyebrow}</p>
+          <h1>{copy.h1}</h1>
+          <p class="lead">{copy.intro}</p>
+
+          <div class="cta-row">
+            <a
+              class="store-badge"
+              href={getGoHref(ctaSlug, 'ios')}
+              aria-label={copy.iosAria}
+              data-track-event="marketing_cta_clicked"
+              data-track-payload={JSON.stringify({ cta_slug: ctaSlug, platform: 'ios', position: 'hero' })}
+            >
+              <img
+                src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+                alt={copy.iosAria}
+                width="144"
+                height="48"
+              />
+            </a>
+            <a
+              class="store-badge"
+              href={getGoHref(ctaSlug, 'android')}
+              aria-label={copy.androidAria}
+              data-track-event="marketing_cta_clicked"
+              data-track-payload={JSON.stringify({ cta_slug: ctaSlug, platform: 'android', position: 'hero' })}
+            >
+              <img
+                src="/images/Google_Play_Badge.png"
+                alt={copy.androidAria}
+                width="162"
+                height="48"
+              />
+            </a>
+            <a
+              class="btn-secondary web-cta"
+              href={getWebAppHref()}
+              data-track-event="marketing_cta_clicked"
+              data-track-payload={JSON.stringify({ cta_slug: ctaSlug, platform: 'web', position: 'hero' })}
+            >
+              {copy.webCta}
+            </a>
+          </div>
+
+          <ul class="pill-strip" aria-label={copy.eyebrow}>
+            {copy.heroPills.map((pill) => (
+              <li>{pill}</li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="hero-visual" role="img" aria-label={copy.heroVisualAria}>
+          <div class="dual-stage">
+            <div class="dual-phone is-left">
+              <span class="phone-caption" aria-hidden="true">{copy.heroLeftCaption}</span>
+              <PhoneFrame
+                src="/images/tastebuddy-shopping-list-bring.webp"
+                alt=""
+                loading="eager"
+              />
+            </div>
+            <div class="transfer-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14" />
+                <path d="m13 6 6 6-6 6" />
+              </svg>
+            </div>
+            <div class="dual-phone is-right">
+              <span class="phone-caption is-bring" aria-hidden="true">{copy.heroRightCaption}</span>
+              <PhoneFrame
+                src="/images/bring-import-tastebuddy.webp"
+                alt=""
+                loading="eager"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="paths-section" aria-labelledby="paths-heading">
+        <div class="section-head">
+          <p class="eyebrow">{copy.pathsEyebrow}</p>
+          <h2 id="paths-heading">{copy.pathsHeading}</h2>
+          <p class="section-intro">{copy.pathsIntro}</p>
+        </div>
+
+        <div class="paths-grid">
+          {copy.paths.map((path) => (
+            <div class="path-card">
+              <span class="path-badge">{path.badge}</span>
+              <h3>{path.title}</h3>
+              <p class="path-summary">{path.summary}</p>
+              <ol class="path-steps">
+                {path.steps.map((step, index) => (
+                  <li>
+                    <span class="step-num" aria-hidden="true">{index + 1}</span>
+                    <span>{step}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section class="howto-section" aria-labelledby="howto-heading">
+        <div class="section-head is-centered">
+          <p class="eyebrow">{copy.stepsEyebrow}</p>
+          <h2 id="howto-heading">{copy.stepsHeading}</h2>
+          <p class="section-intro">{copy.stepsIntro}</p>
+        </div>
+
+        <div class="step-trail">
+          {copy.steps.map((step, index) => (
+            <section
+              class:list={['trail-step', index % 2 === 1 && 'is-reversed']}
+              id={`step-${index + 1}`}
+            >
+              <div class="trail-copy">
+                <div class="step-marker" aria-hidden="true">{String(index + 1).padStart(2, '0')}</div>
+                <p class="step-label">{step.label}</p>
+                <h3>{step.title}</h3>
+                <p class="step-body">{step.body}</p>
+                <p class="step-detail">{step.detail}</p>
+              </div>
+              <figure class="screenshot-stage">
+                <span class="stage-tab" aria-hidden="true">{step.stageTag}</span>
+                <PhoneFrame src={step.image} alt={step.alt} />
+              </figure>
+            </section>
+          ))}
+        </div>
+      </section>
+
+      <section class="highlights-section" aria-labelledby="highlights-heading">
+        <div class="section-head">
+          <p class="eyebrow">{copy.highlightsEyebrow}</p>
+          <h2 id="highlights-heading">{copy.highlightsHeading}</h2>
+        </div>
+
+        <div class="highlight-grid">
+          {copy.highlights.map((item) => (
+            <div class="highlight-card">
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section class="privacy-panel" aria-labelledby="privacy-heading">
+        <div class="privacy-copy">
+          <p class="eyebrow is-on-banner">{copy.privacyEyebrow}</p>
+          <h2 id="privacy-heading">{copy.privacyHeading}</h2>
+          <p>{copy.privacyBody}</p>
+        </div>
+        <ul class="privacy-list">
+          {copy.privacyPoints.map((point) => (
+            <li>
+              <span aria-hidden="true">✓</span>
+              <span>{point}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="faq-section" id="faq" aria-labelledby="bring-faq-heading">
+        <div class="faq-head">
+          <p class="eyebrow">{copy.faqEyebrow}</p>
+          <h2 id="bring-faq-heading">{copy.faqHeading}</h2>
+        </div>
+        <div class="faq-list">
+          {copy.faqs.map((item, index) => (
+            <details open={index === 0}>
+              <summary>{item.question}</summary>
+              <p>{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section class="closing-cta">
+        <p class="eyebrow is-on-banner">{copy.closingEyebrow}</p>
+        <h2>{copy.closingHeading}</h2>
+        <p class="closing-body">{copy.closingBody}</p>
+        <div class="cta-row is-centered">
+          <a
+            class="store-badge"
+            href={getGoHref(ctaSlug, 'ios')}
+            aria-label={copy.iosAria}
+            data-track-event="marketing_cta_clicked"
+            data-track-payload={JSON.stringify({ cta_slug: ctaSlug, platform: 'ios', position: 'closing' })}
+          >
+            <img
+              src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+              alt={copy.iosAria}
+              width="144"
+              height="48"
+            />
+          </a>
+          <a
+            class="store-badge"
+            href={getGoHref(ctaSlug, 'android')}
+            aria-label={copy.androidAria}
+            data-track-event="marketing_cta_clicked"
+            data-track-payload={JSON.stringify({ cta_slug: ctaSlug, platform: 'android', position: 'closing' })}
+          >
+            <img
+              src="/images/Google_Play_Badge.png"
+              alt={copy.androidAria}
+              width="162"
+              height="48"
+            />
+          </a>
+          <a
+            class="btn-secondary web-cta"
+            href={getWebAppHref()}
+            data-track-event="marketing_cta_clicked"
+            data-track-payload={JSON.stringify({ cta_slug: ctaSlug, platform: 'web', position: 'closing' })}
+          >
+            {copy.webCta}
+          </a>
+        </div>
+      </section>
+
+      <nav class="related-nav" aria-label={copy.relatedHeading}>
+        <h2>{copy.relatedHeading}</h2>
+        <div>
+          {copy.relatedLinks.map((link) => (
+            <a href={link.href}>{link.label}</a>
+          ))}
+        </div>
+      </nav>
+    </article>
+  </Main>
+</Layout>
+
+<style>
+  .bring-page {
+    padding: 28px 0 72px;
+    color: var(--tb-text-strong);
+    overflow-x: clip;
+  }
+
+  .crumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 28px;
+    color: var(--tb-muted);
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .crumbs a:hover {
+    color: var(--tb-accent-text);
+  }
+
+  .eyebrow,
+  .step-label {
+    color: var(--tb-accent-text);
+    font-size: 12.5px;
+    font-weight: 750;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+    gap: 44px;
+    align-items: center;
+    padding: 12px 0 60px;
+    border-bottom: 1px solid var(--tb-border);
+  }
+
+  .hero h1 {
+    margin-top: 12px;
+    color: var(--tb-text-strong);
+    font-size: clamp(32px, 4.2vw, 54px);
+    font-weight: 700;
+    letter-spacing: -0.045em;
+    line-height: 1.07;
+    text-wrap: balance;
+  }
+
+  .lead {
+    max-width: 580px;
+    margin-top: 20px;
+    color: var(--tb-muted);
+    font-size: 17.5px;
+    line-height: 1.65;
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 14px;
+    margin-top: 28px;
+  }
+
+  .cta-row.is-centered {
+    justify-content: center;
+  }
+
+  .store-badge {
+    display: inline-flex;
+    transition: transform 160ms ease;
+  }
+
+  .store-badge:hover {
+    transform: translateY(-1px);
+  }
+
+  .store-badge img {
+    width: auto;
+    height: 46px;
+  }
+
+  .web-cta {
+    min-height: 46px;
+    font-size: 14px;
+  }
+
+  .pill-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 26px;
+  }
+
+  .pill-strip li {
+    padding: 5px 12px;
+    border: 1px solid var(--tb-border);
+    border-radius: var(--tb-radius-pill);
+    background: var(--tb-surface);
+    color: var(--tb-text);
+    font-size: 12.5px;
+    font-weight: 600;
+  }
+
+  .hero-copy,
+  .hero-visual {
+    min-width: 0;
+  }
+
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+  }
+
+  .dual-stage {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: end;
+    gap: 10px;
+    width: 100%;
+    max-width: 540px;
+    padding: 28px 22px 0;
+    overflow: hidden;
+    border: 1px solid var(--tb-border-soft);
+    border-radius: 28px;
+    background:
+      radial-gradient(110% 80% at 50% 100%, color-mix(in srgb, var(--tb-accent) 22%, transparent), transparent 72%),
+      var(--tb-surface-muted);
+  }
+
+  .dual-phone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .dual-phone.is-left :global(.phone) {
+    width: 92%;
+    margin-bottom: -22%;
+  }
+
+  .dual-phone.is-right :global(.phone) {
+    width: 100%;
+    margin-bottom: -14%;
+  }
+
+  .phone-caption {
+    padding: 4px 10px;
+    border-radius: var(--tb-radius-pill);
+    background: var(--tb-surface);
+    border: 1px solid var(--tb-border-soft);
+    color: var(--tb-text);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+
+  .phone-caption.is-bring {
+    background: var(--tb-accent-soft);
+    border-color: color-mix(in srgb, var(--tb-accent) 32%, transparent);
+    color: var(--tb-accent-text);
+  }
+
+  .transfer-arrow {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    align-self: center;
+    margin-bottom: 18%;
+    border-radius: 999px;
+    background: var(--tb-primary);
+    color: var(--tb-text-inverse);
+    box-shadow: var(--tb-shadow-md);
+  }
+
+  h2 {
+    margin-top: 10px;
+    color: var(--tb-text-strong);
+    font-size: clamp(26px, 3.2vw, 40px);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+
+  .section-head {
+    max-width: 700px;
+  }
+
+  .section-head.is-centered {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .section-intro {
+    margin-top: 14px;
+    color: var(--tb-muted);
+    font-size: 16.5px;
+    line-height: 1.65;
+  }
+
+  .paths-section,
+  .howto-section,
+  .highlights-section {
+    padding: 60px 0;
+    border-bottom: 1px solid var(--tb-border);
+  }
+
+  .paths-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .path-card {
+    padding: 28px;
+    border: 1px solid var(--tb-border-soft);
+    border-radius: 20px;
+    background: var(--tb-surface-raised);
+    box-shadow: var(--tb-shadow-sm);
+  }
+
+  .path-badge {
+    display: inline-block;
+    padding: 4px 11px;
+    border-radius: var(--tb-radius-pill);
+    background: var(--tb-accent-soft);
+    color: var(--tb-accent-text);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .path-card h3 {
+    margin-top: 14px;
+    color: var(--tb-text-strong);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+
+  .path-summary {
+    margin-top: 8px;
+    color: var(--tb-muted);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .path-steps {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--tb-border-soft);
+  }
+
+  .path-steps li {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    gap: 12px;
+    align-items: start;
+    color: var(--tb-text);
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+
+  .step-num {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    background: var(--tb-accent-soft);
+    color: var(--tb-accent-text);
+    font-size: 12.5px;
+    font-weight: 800;
+  }
+
+  .step-trail {
+    display: grid;
+    gap: 48px;
+    margin-top: 48px;
+  }
+
+  .trail-step {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 0.78fr);
+    gap: 56px;
+    align-items: center;
+    padding: 16px 0;
+  }
+
+  .trail-step.is-reversed .trail-copy {
+    order: 2;
+  }
+
+  .trail-step.is-reversed .screenshot-stage {
+    order: 1;
+  }
+
+  .trail-copy {
+    position: relative;
+    max-width: 540px;
+  }
+
+  .step-marker {
+    color: color-mix(in srgb, var(--tb-accent) 30%, transparent);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 0.9;
+    margin-bottom: 10px;
+  }
+
+  .trail-copy h3 {
+    margin-top: 8px;
+    color: var(--tb-text-strong);
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.12;
+  }
+
+  .step-body {
+    margin-top: 14px;
+    color: var(--tb-muted);
+    font-size: 16.5px;
+    line-height: 1.7;
+  }
+
+  .step-detail {
+    margin-top: 18px;
+    padding-left: 14px;
+    border-left: 3px solid var(--tb-accent);
+    color: var(--tb-text);
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.55;
+  }
+
+  .screenshot-stage {
+    position: relative;
+    width: min(100%, 340px);
+    margin: 0 auto;
+    padding: 40px 44px 0;
+    overflow: hidden;
+    border: 1px solid var(--tb-border-soft);
+    border-radius: 28px;
+    background:
+      radial-gradient(120% 80% at 50% 100%, color-mix(in srgb, var(--tb-accent) 22%, transparent), transparent 72%),
+      var(--tb-surface-muted);
+  }
+
+  .screenshot-stage :global(.phone) {
+    margin-bottom: -10%;
+  }
+
+  .stage-tab {
+    position: absolute;
+    z-index: 2;
+    top: 12px;
+    right: 12px;
+    padding: 5px 10px;
+    border-radius: var(--tb-radius-pill);
+    background: var(--tb-accent-soft);
+    color: var(--tb-accent-text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 32px;
+  }
+
+  .highlight-card {
+    padding: 24px;
+    border: 1px solid var(--tb-border-soft);
+    border-radius: 18px;
+    background: var(--tb-surface-raised);
+    box-shadow: var(--tb-shadow-sm);
+  }
+
+  .highlight-card h3 {
+    color: var(--tb-text-strong);
+    font-size: 18px;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+  }
+
+  .highlight-card p {
+    margin-top: 10px;
+    color: var(--tb-muted);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .privacy-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 36px;
+    align-items: center;
+    margin: 60px 0 0;
+    padding: 36px;
+    border-radius: 24px;
+    background: var(--tb-banner);
+    color: var(--tb-primary);
+  }
+
+  .eyebrow.is-on-banner {
+    color: var(--tb-primary);
+    opacity: 0.8;
+  }
+
+  .privacy-copy h2 {
+    color: var(--tb-primary);
+    font-size: clamp(24px, 2.8vw, 34px);
+  }
+
+  .privacy-copy p:not(.eyebrow) {
+    margin-top: 14px;
+    color: var(--tb-text);
+    font-size: 15.5px;
+    line-height: 1.65;
+  }
+
+  .privacy-list {
+    display: grid;
+    gap: 14px;
+  }
+
+  .privacy-list li {
+    display: grid;
+    grid-template-columns: 26px 1fr;
+    gap: 12px;
+    align-items: start;
+    color: var(--tb-primary);
+    font-size: 15px;
+    font-weight: 550;
+    line-height: 1.5;
+  }
+
+  .privacy-list li span:first-child {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    background: var(--tb-primary);
+    color: var(--tb-text-inverse);
+    font-size: 13px;
+    font-weight: 800;
+  }
+
+  .faq-section {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 64px 0;
+  }
+
+  .faq-head h2 {
+    margin-bottom: 26px;
+  }
+
+  .faq-list details {
+    border-bottom: 1px solid var(--tb-border);
+  }
+
+  .faq-list details:first-child {
+    border-top: 1px solid var(--tb-border);
+  }
+
+  .faq-list summary {
+    position: relative;
+    padding: 20px 32px 20px 0;
+    color: var(--tb-text-strong);
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .faq-list summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-list summary::after {
+    content: '+';
+    position: absolute;
+    top: 16px;
+    right: 0;
+    font-size: 22px;
+    font-weight: 400;
+  }
+
+  .faq-list details[open] summary::after {
+    content: '−';
+  }
+
+  .faq-list details p {
+    max-width: 740px;
+    padding: 0 24px 20px 0;
+    color: var(--tb-muted);
+    line-height: 1.7;
+  }
+
+  .closing-cta {
+    padding: 48px 28px;
+    border-radius: 24px;
+    background: var(--tb-banner);
+    color: var(--tb-primary);
+    text-align: center;
+  }
+
+  .closing-cta h2 {
+    max-width: 680px;
+    margin: 10px auto 0;
+    color: var(--tb-primary);
+  }
+
+  .closing-body {
+    max-width: 600px;
+    margin: 14px auto 0;
+    color: var(--tb-text);
+    font-size: 16.5px;
+    line-height: 1.6;
+  }
+
+  .related-nav {
+    margin-top: 48px;
+  }
+
+  .related-nav h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  .related-nav > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    font-size: 14.5px;
+  }
+
+  .related-nav a {
+    color: var(--tb-text-strong);
+    text-decoration: underline;
+    text-decoration-color: var(--tb-border);
+    text-underline-offset: 4px;
+  }
+
+  .related-nav a:hover {
+    text-decoration-color: currentColor;
+  }
+
+  @media (max-width: 960px) {
+    .hero,
+    .paths-grid,
+    .highlight-grid,
+    .privacy-panel {
+      grid-template-columns: 1fr;
+    }
+
+    .trail-step,
+    .trail-step.is-reversed {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    .trail-step.is-reversed .trail-copy,
+    .trail-step.is-reversed .screenshot-stage {
+      order: initial;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .bring-page {
+      padding: 16px 0 48px;
+    }
+
+    .dual-stage {
+      padding: 18px 12px 0;
+      gap: 6px;
+    }
+
+    .phone-caption {
+      font-size: 9.5px;
+      padding: 3px 7px;
+      white-space: normal;
+      text-align: center;
+      line-height: 1.25;
+      max-width: 100%;
+    }
+
+    .transfer-arrow {
+      width: 28px;
+      height: 28px;
+    }
+
+    .screenshot-stage {
+      padding: 36px 28px 0;
+    }
+
+    .privacy-panel {
+      padding: 24px 20px;
+    }
+  }
+</style>

@@ -59,6 +59,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
       ['Best apps to save recipes', '/best/apps-to-save-recipes/'],
       ['Save Instagram recipes', '/import/instagram/'],
       ['Save TikTok recipes', '/import/tiktok/'],
+      ['Send recipes to Bring!', '/integrations/bring/'],
       ['Yummly alternative', '/alternatives/yummly/'],
       ['ReciMe alternative', '/alternatives/recime/'],
       ['Organize saved recipes', '/solutions/organize-saved-recipes/'],
@@ -95,6 +96,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     links: [
       ['TikTok-Rezepte speichern', '/de/import/tiktok/'],
       ['Instagram-Rezepte speichern', '/de/import/instagram/'],
+      ['Rezepte an Bring! senden', '/de/integrations/bring/'],
       ['Beste Apps zum Rezepte speichern', '/de/best/apps-to-save-recipes/'],
       ['Rezept-App ohne Abo', '/rezept-app-ohne-abo/'],
       ['Gespeicherte Rezepte organisieren', '/de/solutions/organize-saved-recipes/'],
@@ -131,6 +133,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     guides: 'Un poco de ayuda para empezar',
     links: [
       ['Cómo funciona TasteBuddy', '/es/como-funciona/'],
+      ['Enviar recetas a Bring!', '/es/integrations/bring/'],
       ['Guardar recetas de TikTok', '/import/tiktok/'],
       ['Guardar recetas de Instagram', '/import/instagram/'],
       ['Comparativa de apps de recetas', '/best/apps-to-save-recipes/'],
@@ -166,6 +169,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     guides: 'Un peu d’aide pour démarrer',
     links: [
       ['Comment ça marche', '/fr/comment-ca-marche/'],
+      ['Envoyer vos recettes vers Bring!', '/fr/integrations/bring/'],
       ['Enregistrer depuis TikTok', '/import/tiktok/'],
       ['Enregistrer depuis Instagram', '/import/instagram/'],
       ['Meilleures apps de recettes', '/best/apps-to-save-recipes/'],
@@ -201,6 +205,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     guides: 'Um pouco de ajuda para começar',
     links: [
       ['Como funciona o TasteBuddy', '/pt/como-funciona/'],
+      ['Enviar receitas para o Bring!', '/pt/integrations/bring/'],
       ['Salvar receitas do TikTok', '/import/tiktok/'],
       ['Salvar receitas do Instagram', '/import/instagram/'],
       ['Melhores apps para salvar receitas', '/best/apps-to-save-recipes/'],
@@ -236,6 +241,7 @@ export const landingCopy: Record<SiteLocale, LandingLocaleCopy> = {
     guides: 'Puțin ajutor pentru început',
     links: [
       ['Cum funcționează TasteBuddy', '/ro/cum-functioneaza/'],
+      ['Trimite rețete în Bring!', '/ro/integrations/bring/'],
       ['Salvează rețete din TikTok', '/import/tiktok/'],
       ['Salvează rețete din Instagram', '/import/instagram/'],
       ['Cele mai bune aplicații de rețete', '/best/apps-to-save-recipes/'],

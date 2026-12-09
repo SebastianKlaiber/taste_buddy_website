@@ -58,6 +58,7 @@ const copy = isDe
           label: 'Planung',
           accent: 'coral',
           items: [
+            { title: 'Rezepte an Bring! senden', description: 'Zutaten einzelner Rezepte oder den ganzen Wochenplan mit einem Tipp an die Bring! App uebergeben.', href: '/de/integrations/bring/', time: '3' },
             { title: 'Rezept-App mit Einkaufsliste', description: 'Warum Planung und Einkauf direkt aus gespeicherten Rezepten zusammengehoeren.', href: '/de/solutions/recipe-app-with-shopping-list/', time: '5' },
             { title: 'Die besten Apps zum Rezepte speichern', description: 'Sieben Rezept-Apps im Vergleich nach Import-Quellen, Plattformen und Preismodell.', href: '/de/best/apps-to-save-recipes/', time: '6' },
             { title: 'TasteBuddy oder Paprika', description: 'Vergleiche einen Social-first Rezept-Workflow mit einem klassischen Rezeptmanager.', href: '/de/comparisons/tastebuddy-vs-paprika/', time: '6' },
@@ -87,6 +88,7 @@ const copy = isDe
         { category: 'organize', question: 'Wie finde ich ein gespeichertes Rezept wieder?', answer: 'Nutze deine persoenliche Rezeptsammlung und suche nach Begriffen, Quelle oder Kategorien, statt alte Social Saves, Screenshots und Browser-Tabs zu durchsuchen.' },
         { category: 'plan', question: 'Kann ich direkt aus meinen Rezepten einen Wochenplan erstellen?', answer: 'Ja. Waehle Rezepte aus deiner Sammlung und fuege sie dem Wochenplan hinzu. So planst du mit Gerichten, die du bereits speichern wolltest.' },
         { category: 'plan', question: 'Wie entsteht die Einkaufsliste?', answer: 'Die Zutaten aus den geplanten Rezepten koennen in eine gemeinsame Einkaufsliste uebernommen werden. Pruefe Mengen und Vorrat vor dem Einkauf.' },
+        { category: 'plan', question: 'Kann ich Rezepte und Zutaten an die Bring! App senden?', answer: 'Ja. Ab TasteBuddy v2.6.4 kannst du Zutaten direkt aus jedem Rezept oder deine komplette Einkaufsliste ueber das Menue an die Bring! Einkaufsliste senden – ganz ohne Bring!-Login, auf iOS und Android.' },
         { category: 'plan', question: 'Muss ich jede Woche komplett durchplanen?', answer: 'Nein. Du kannst mit wenigen Abendessen starten und freie Tage bewusst offenlassen. Der Plan soll Entscheidungen erleichtern, nicht neue Pflichten schaffen.' },
         { category: 'account', question: 'Auf welchen Geraeten gibt es TasteBuddy?', answer: 'TasteBuddy ist fuer iOS und Android verfuegbar. Eine Web-App kann ebenfalls im Browser geoeffnet werden.' },
         { category: 'account', question: 'Kann ich Rezepte aus Notion oder Obsidian uebernehmen?', answer: 'TasteBuddy bietet Import-Workflows fuer Notion-Datenbanken und Rezeptdateien aus Obsidian. Die Struktur der Quelldaten beeinflusst die Importqualitaet.' },
@@ -133,6 +135,7 @@ const copy = isDe
           label: 'Build your system',
           accent: 'yellow',
           items: [
+            { title: 'Send recipes to Bring!', description: 'Export ingredients from a single recipe or your whole weekly shopping list straight into the Bring! app.', href: '/integrations/bring/', time: '3' },
             { title: 'Meal planning for beginners', description: 'Start small, choose recipes for the week, and shop from one practical list.', href: '/guides/meal-planning-for-beginners/', time: '7' },
             { title: 'What to look for in a recipe app', description: 'Evaluate import, search, planning, and cooking features around your real workflow.', href: '/guides/recipe-app-features/', time: '6' },
           ],
@@ -171,6 +174,7 @@ const copy = isDe
         { category: 'organize', question: 'How do I find a saved recipe again?', answer: 'Use your personal recipe collection and search by terms, source, or category instead of checking old social saves, screenshots, and browser tabs.' },
         { category: 'plan', question: 'Can I build a meal plan from my saved recipes?', answer: 'Yes. Choose recipes from your collection and add them to the weekly plan, so planning starts with meals you already wanted to cook.' },
         { category: 'plan', question: 'How does the shopping list work?', answer: 'Ingredients from planned recipes can be moved into one shopping list. Review quantities and what you already have before shopping.' },
+        { category: 'plan', question: 'Can I send recipe ingredients to the Bring! shopping list app?', answer: 'Yes. Starting with TasteBuddy v2.6.4 on iOS and Android, you can send ingredients from any recipe or export all open items from your shopping list straight to Bring! without linking accounts.' },
         { category: 'plan', question: 'Do I need to plan the entire week?', answer: 'No. Start with a few dinners and intentionally leave flexible days. The plan should reduce decisions, not become another obligation.' },
         { category: 'account', question: 'Which devices support TasteBuddy?', answer: 'TasteBuddy is available for iOS and Android. A web app can also be opened in a browser.' },
         { category: 'account', question: 'Can I move recipes from Notion or Obsidian?', answer: 'TasteBuddy includes import workflows for Notion databases and recipe files from Obsidian. The structure of the source data affects import quality.' },

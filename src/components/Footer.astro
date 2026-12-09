@@ -20,6 +20,7 @@ const footerCopy: Record<SiteLocale, {
   contact: string;
   discord: string;
   resources: string;
+  bringIntegration: string;
   legal: string;
   privacy: string;
   accountDeletion: string;
@@ -39,6 +40,7 @@ const footerCopy: Record<SiteLocale, {
     contact: 'Contact',
     discord: 'Join our Discord community',
     resources: 'Resources',
+    bringIntegration: 'Send Recipes to Bring!',
     legal: 'Legal',
     privacy: 'Privacy Policy',
     accountDeletion: 'Account & Data Deletion',
@@ -58,6 +60,7 @@ const footerCopy: Record<SiteLocale, {
     contact: 'Kontakt',
     discord: 'Discord-Community beitreten',
     resources: 'Ressourcen',
+    bringIntegration: 'Rezepte an Bring! senden',
     legal: 'Rechtliches',
     privacy: 'Datenschutz',
     accountDeletion: 'Konto & Daten löschen',
@@ -77,6 +80,7 @@ const footerCopy: Record<SiteLocale, {
     contact: 'Contacto',
     discord: 'Únete a nuestra comunidad Discord',
     resources: 'Recursos',
+    bringIntegration: 'Enviar recetas a Bring!',
     legal: 'Legal',
     privacy: 'Política de privacidad',
     accountDeletion: 'Eliminar cuenta y datos',
@@ -96,6 +100,7 @@ const footerCopy: Record<SiteLocale, {
     contact: 'Contact',
     discord: 'Rejoindre notre communauté Discord',
     resources: 'Ressources',
+    bringIntegration: 'Envoyer vers Bring!',
     legal: 'Mentions légales',
     privacy: 'Confidentialité',
     accountDeletion: 'Suppression du compte',
@@ -115,6 +120,7 @@ const footerCopy: Record<SiteLocale, {
     contact: 'Contato',
     discord: 'Entrar na comunidade Discord',
     resources: 'Guias',
+    bringIntegration: 'Enviar receitas para o Bring!',
     legal: 'Legal',
     privacy: 'Política de privacidade',
     accountDeletion: 'Exclusão de conta e dados',
@@ -134,6 +140,7 @@ const footerCopy: Record<SiteLocale, {
     contact: 'Contact',
     discord: 'Alătură-te comunității Discord',
     resources: 'Resurse',
+    bringIntegration: 'Trimite rețete în Bring!',
     legal: 'Legal',
     privacy: 'Politica de confidențialitate',
     accountDeletion: 'Ștergere cont și date',
@@ -224,6 +231,7 @@ const t = footerCopy[locale];
           <li><a href={isGerman ? '/rezept-app-ohne-abo/' : '/alternatives/yummly/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Rezept-App ohne Abo' : 'Yummly Alternative'}</a></li>
           <li><a href={isGerman ? '/de/comparisons/tastebuddy-vs-paprika/' : '/alternatives/recime/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'TasteBuddy vs. Paprika' : 'ReciMe Alternative'}</a></li>
           <li><a href={isGerman ? '/de/alternatives/' : '/alternatives/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'App-Alternativen' : 'All App Alternatives'}</a></li>
+          <li><a href={cfg.bringIntegrationPath} class="text-gray-400 hover:text-[#00CE31] transition-colors">{t.bringIntegration}</a></li>
           <li><a href={isGerman ? '/de/solutions/organize-saved-recipes/' : '/guides/how-to-organize-recipes/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Gespeicherte Rezepte ordnen' : 'How to Organize Recipes'}</a></li>
           <li><a href={isGerman ? '/de/tools/' : '/tools/'} class="text-gray-400 hover:text-[#00CE31] transition-colors">{isGerman ? 'Kostenlose Küchen-Tools' : 'Free Kitchen Tools'}</a></li>
         </ul>

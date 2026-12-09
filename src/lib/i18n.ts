@@ -10,6 +10,7 @@ export interface LocaleConfig {
   ogLocale: string;
   homePath: string;
   howItWorksPath: string;
+  bringIntegrationPath: string;
   guidesPath: string;
   blogPath: string;
   currency: 'USD' | 'EUR';
@@ -23,6 +24,7 @@ export const LOCALE_CONFIG: Record<SiteLocale, LocaleConfig> = {
     ogLocale: 'en_US',
     homePath: '/',
     howItWorksPath: '/how-it-works/',
+    bringIntegrationPath: '/integrations/bring/',
     guidesPath: '/guides/',
     blogPath: '/en/blog/',
     currency: 'USD',
@@ -34,6 +36,7 @@ export const LOCALE_CONFIG: Record<SiteLocale, LocaleConfig> = {
     ogLocale: 'de_DE',
     homePath: '/de/',
     howItWorksPath: '/de/so-funktioniert-es/',
+    bringIntegrationPath: '/de/integrations/bring/',
     guidesPath: '/de/ratgeber/',
     blogPath: '/de/blog/',
     currency: 'EUR',
@@ -45,6 +48,7 @@ export const LOCALE_CONFIG: Record<SiteLocale, LocaleConfig> = {
     ogLocale: 'es_ES',
     homePath: '/es/',
     howItWorksPath: '/es/como-funciona/',
+    bringIntegrationPath: '/es/integrations/bring/',
     guidesPath: '/guides/',
     blogPath: '/en/blog/',
     currency: 'EUR',
@@ -56,6 +60,7 @@ export const LOCALE_CONFIG: Record<SiteLocale, LocaleConfig> = {
     ogLocale: 'fr_FR',
     homePath: '/fr/',
     howItWorksPath: '/fr/comment-ca-marche/',
+    bringIntegrationPath: '/fr/integrations/bring/',
     guidesPath: '/guides/',
     blogPath: '/en/blog/',
     currency: 'EUR',
@@ -67,6 +72,7 @@ export const LOCALE_CONFIG: Record<SiteLocale, LocaleConfig> = {
     ogLocale: 'pt_PT',
     homePath: '/pt/',
     howItWorksPath: '/pt/como-funciona/',
+    bringIntegrationPath: '/pt/integrations/bring/',
     guidesPath: '/guides/',
     blogPath: '/en/blog/',
     currency: 'EUR',
@@ -78,6 +84,7 @@ export const LOCALE_CONFIG: Record<SiteLocale, LocaleConfig> = {
     ogLocale: 'ro_RO',
     homePath: '/ro/',
     howItWorksPath: '/ro/cum-functioneaza/',
+    bringIntegrationPath: '/ro/integrations/bring/',
     guidesPath: '/guides/',
     blogPath: '/en/blog/',
     currency: 'EUR',
@@ -128,5 +135,17 @@ export function getHowItWorksAlternates(): Record<SiteLocale | 'x-default', stri
     pt: `${SITE_URL}/pt/como-funciona/`,
     ro: `${SITE_URL}/ro/cum-functioneaza/`,
     'x-default': `${SITE_URL}/how-it-works/`,
+  };
+}
+
+export function getBringIntegrationAlternates(): Record<SiteLocale | 'x-default', string> {
+  return {
+    en: `${SITE_URL}/integrations/bring/`,
+    de: `${SITE_URL}/de/integrations/bring/`,
+    es: `${SITE_URL}/es/integrations/bring/`,
+    fr: `${SITE_URL}/fr/integrations/bring/`,
+    pt: `${SITE_URL}/pt/integrations/bring/`,
+    ro: `${SITE_URL}/ro/integrations/bring/`,
+    'x-default': `${SITE_URL}/integrations/bring/`,
   };
 }
