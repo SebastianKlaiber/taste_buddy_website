@@ -9,21 +9,27 @@ template_type: "technical_authority"
 translation_key: "recipe-scraping"
 target_query: "why recipe scraping is hard"
 source_refs:
-  - "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/README.md"
-  - "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/recipe-scraping-post.md"
+  - "TasteBuddy internal product notes"
 publish_status: "approved"
 canonical_url: "https://taste-buddy.app/en/blog/articles/why-recipe-scraping-is-hard-and-why-that-matters-for-import/"
 ---
 
-From a user's perspective, recipe import sounds trivial:
+For a user, recipe import sounds trivial:
 
 > paste link -> get recipe
 
-That is the right product expectation. It is not the real engineering shape of the problem.
+That is the right thing to expect from a product. The engineering behind it is much messier.
+
+## The short version
+
+- Recipe pages are less standardized than they look.
+- Many recipes now start on social platforms, not on recipe blogs.
+- Reliable import uses several fallbacks, not one parser.
+- A bad import costs the user's trust.
 
 ## Recipe pages are not as standardized as they look
 
-JSON-LD recipe schema helps, but it does not guarantee a clean result.
+JSON-LD recipe schema is recipe data in a page's code. It helps, but it does not guarantee a clean result.
 
 In the real world you still see:
 
@@ -32,9 +38,9 @@ In the real world you still see:
 - pages where key fields are missing or malformed
 - recipes hidden behind social or "link in bio" flows
 
-This matters because import quality is a growth issue, not just a technical issue.
+This matters because import quality is a growth issue too, not only a technical one.
 
-If a saved recipe imports badly, the user does not trust the system the next time either.
+If a saved recipe imports badly, the user will not trust the system the next time.
 
 ## Social discovery changed the import problem
 
@@ -47,11 +53,13 @@ It starts on:
 - Pinterest
 - YouTube
 
-Often the recipe is not in the post itself. It is on a linked website, a bio hub, or a creator page that still needs one more step. Import systems that only assume "clean recipe page in, clean recipe out" miss the way people actually discover food now.
+Often the recipe is not in the post itself. It is on a linked website, a bio hub or a creator page, one more step away.
+
+Some import systems assume "clean recipe page in, clean recipe out". They miss how people find food now.
 
 ## Import quality is really a fallback-quality problem
 
-The most reliable import systems are not built around a single parser. They are built around layered fallbacks.
+The most reliable import systems are not built around a single parser. They are built around layers of fallbacks.
 
 TasteBuddy's internal content notes describe a four-tier extraction approach:
 
@@ -60,11 +68,11 @@ TasteBuddy's internal content notes describe a four-tier extraction approach:
 3. AI-based extraction from page content
 4. last-resort URL-context fallback
 
-That layered approach exists because real recipe sources are inconsistent.
+The layers exist because real recipe sources are inconsistent.
 
 ## Why this matters for product marketing
 
-Import quality changes the entire activation funnel.
+Import quality changes how a new user gets started.
 
 If import works:
 
@@ -78,7 +86,7 @@ If import fails:
 - trust drops
 - the user goes back to screenshots and tabs
 
-That is why import reliability is not a backend detail. It is one of the product's strongest acquisition and retention stories.
+So import reliability is not a backend detail. It is one of the product's strongest acquisition and retention stories.
 
 ## The marketing takeaway
 
@@ -90,4 +98,10 @@ The stronger message is:
 - we keep going when the clean path fails
 - we turn imported recipes into something useful after capture
 
-That is much closer to the real user value. Want to see how modern recipe savers handle social videos and blogs in practice? Check our [2026 comparison of the best apps to save recipes](/best/apps-to-save-recipes/), our [ReciMe alternatives guide](/alternatives/recime/), or try importing straight from [TikTok](/import/tiktok/) and [Instagram Reels](/import/instagram/).
+That is much closer to what users get out of it.
+
+Want to see how current recipe savers handle social videos and blogs in practice?
+
+- Read our [2026 comparison of the best apps to save recipes](/best/apps-to-save-recipes/).
+- Read our [ReciMe alternatives guide](/alternatives/recime/).
+- Try importing straight from [TikTok](/import/tiktok/) or [Instagram Reels](/import/instagram/).
