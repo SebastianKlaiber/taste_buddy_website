@@ -9,34 +9,40 @@ template_type: "technical_authority"
 translation_key: "recipe-scraping"
 target_query: "warum recipe scraping schwierig ist"
 source_refs:
-  - "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/README.md"
-  - "/Users/sebastianklaiber/conductor/workspaces/taste_buddy/istanbul-v1/content/recipe-scraping-post.md"
+  - "Interne TasteBuddy-Produktnotizen"
 publish_status: "approved"
 canonical_url: "https://taste-buddy.app/de/blog/articles/warum-recipe-scraping-so-schwer-ist-und-warum-das-fuer-import-wichtig-ist/"
 ---
 
-Aus Nutzersicht klingt Rezeptimport simpel:
+Für Nutzer klingt Rezeptimport simpel:
 
-> Link einfuegen -> Rezept erhalten
+> Link einfügen -> Rezept erhalten
 
-Das ist eine richtige Produkterwartung. Es ist aber nicht die echte technische Form des Problems.
+Diese Erwartung ist richtig. Technisch sieht das Problem aber anders aus.
 
-## Rezeptseiten sind weniger standardisiert als sie aussehen
+## Kurz gesagt
 
-JSON-LD hilft, garantiert aber kein sauberes Ergebnis.
+- Rezeptseiten sind uneinheitlich. Auch strukturierte Daten garantieren kein sauberes Ergebnis.
+- Viele Rezepte kommen heute aus sozialen Netzwerken. Das Rezept selbst liegt oft eine Stufe tiefer.
+- Guter Import braucht deshalb mehrere Rückfallebenen.
+- Schlechter Import kostet Vertrauen.
+
+## Rezeptseiten sind weniger standardisiert, als sie aussehen
+
+JSON-LD hilft, garantiert aber kein sauberes Ergebnis. Gemeint sind strukturierte Rezeptdaten im Code der Seite.
 
 In der Praxis sieht man immer noch:
 
-- mehrere Schema-Bloecke vor dem eigentlichen Rezept
+- mehrere Schema-Blöcke vor dem eigentlichen Rezept
 - gemischte `Recipe`- und `HowTo`-Typen
 - fehlende oder fehlerhafte Felder
-- Social-Posts oder "Link in Bio"-Flows statt direkter Rezeptseiten
+- Social-Posts oder „Link in Bio“-Flows statt direkter Rezeptseiten
 
-Importqualitaet ist deshalb nicht nur eine Parser-Frage. Sie ist ein Wachstumsfaktor.
+Importqualität ist deshalb nicht nur eine Parser-Frage. Sie ist ein Wachstumsfaktor.
 
-Wenn ein Rezept schlecht importiert wird, sinkt das Vertrauen in den gesamten Workflow.
+Wird ein Rezept schlecht importiert, sinkt das Vertrauen in den gesamten Workflow.
 
-## Social Discovery hat das Problem veraendert
+## Social Discovery hat das Problem verändert
 
 Viele Rezepte werden heute nicht zuerst auf einem klassischen Foodblog entdeckt, sondern auf:
 
@@ -45,35 +51,42 @@ Viele Rezepte werden heute nicht zuerst auf einem klassischen Foodblog entdeckt,
 - Pinterest
 - YouTube
 
-Oft liegt das eigentliche Rezept noch eine Stufe tiefer: auf der Website, in einem Bio-Hub oder auf einer Creator-Seite. Importsysteme, die nur mit "saubere Rezeptseite rein, sauberes Rezept raus" rechnen, verfehlen das echte Nutzerverhalten.
+Oft liegt das eigentliche Rezept noch eine Stufe tiefer: auf der Website, in einem Bio-Hub oder auf einer Creator-Seite.
+
+Manche Importsysteme rechnen nur mit „saubere Rezeptseite rein, sauberes Rezept raus“. Sie verfehlen das echte Nutzerverhalten.
 
 ## Gute Importsysteme sind eigentlich gute Fallback-Systeme
 
-Die robustesten Systeme verlassen sich nicht auf einen einzigen Parser. Sie bauen mehrere Ebenen aufeinander.
+Robuste Systeme verlassen sich nicht auf einen einzigen Parser. Sie bauen mehrere Ebenen aufeinander.
 
 Die internen TasteBuddy-Notizen beschreiben einen vierstufigen Ansatz:
 
-1. strukturierte Rezeptdaten zuerst
-2. weitere Extraktion, wenn Struktur fehlt
-3. KI-basierte Extraktion aus Seiteninhalt
-4. URL-Kontext als letzte Rueckfallebene
+1. zuerst strukturierte Rezeptdaten
+2. weitere Extraktion, wenn die Struktur fehlt
+3. KI-basierte Extraktion aus dem Seiteninhalt
+4. URL-Kontext als letzte Rückfallebene
 
-Diese Kette ist notwendig, weil reale Rezeptquellen inkonsistent sind.
+Diese Kette ist nötig, weil echte Rezeptquellen uneinheitlich sind.
 
-## Warum das fuer Produktmarketing relevant ist
+## Warum das für Produktmarketing relevant ist
 
-Importqualitaet veraendert die Aktivierung.
+Importqualität verändert die Aktivierung.
 
-Wenn Import funktioniert:
+Wenn der Import funktioniert:
 
-- ein Save wird sofort nutzbar
-- die Sammlung wird wertvoller
-- Planung und Einkauf werden leichter
+- Ein gespeichertes Rezept ist sofort nutzbar.
+- Die Sammlung wird wertvoller.
+- Planung und Einkauf werden leichter.
 
-Wenn Import scheitert:
+Wenn der Import scheitert:
 
-- das Rezept wird zur Nacharbeit
-- Vertrauen sinkt
-- Nutzer landen wieder bei Screenshots und Tabs
+- Das Rezept wird zur Nacharbeit.
+- Das Vertrauen sinkt.
+- Nutzer landen wieder bei Screenshots und Tabs.
 
-Deshalb ist Importzuverlaessigkeit keine Backend-Randnotiz, sondern eine der staerksten Produktgeschichten des Produkts. Wie das im Alltag funktioniert, zeigen unsere Anleitung zum [TikTok-Rezepte speichern](/de/import/tiktok/) und unser [Vergleich der besten Rezept-Apps 2026](/de/best/apps-to-save-recipes/).
+Zuverlässiger Import ist deshalb keine Randnotiz im Backend. Er ist eine der stärksten Geschichten, die das Produkt erzählen kann.
+
+Wie das im Alltag funktioniert, zeigen:
+
+- unsere Anleitung zum [TikTok-Rezepte speichern](/de/import/tiktok/)
+- unser [Vergleich der besten Rezept-Apps 2026](/de/best/apps-to-save-recipes/)

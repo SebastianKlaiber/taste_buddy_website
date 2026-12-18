@@ -7,13 +7,20 @@ author: "TasteBuddy Team"
 description: "Saisonale Ernährung für Familien: besserer Geschmack, günstigere Einkäufe und einfache Rezepte für Frühling, Sommer, Herbst und Winter."
 ---
 
-Saisonal einkaufen heißt: knackiges Gemüse mit vollem Aroma, geringe Transportwege und ein spürbar kleinerer Einkaufs­bon. Gerade für Familien ist das eine Win‑win‑Situation: Kinder lernen, wie sich das Jahr "schmeckt", Eltern sparen Geld und die Umwelt freut sich.  
+Saisonal einkaufen heißt: Gemüse mit vollem Aroma, kurze Transportwege und ein kleinerer Einkaufsbon. Familien haben davon doppelt etwas. Die Kinder lernen, wie das Jahr schmeckt, und die Eltern sparen Geld. Auch die Umwelt profitiert.
+
+## Kurz gesagt
+
+- **Geschmack:** Saisongemüse wird reif geerntet.
+- **Preis:** In der Saison sinken die Preise um bis zu 30 %.
+- **Nährstoffe:** Kurze Lagerzeiten bedeuten mehr Vitamine.
+- **Was du unten findest:** einen Saisonkalender, ein Rezept pro Jahreszeit für je 4 Portionen und 5 Hacks für den Alltag.
 
 ## Warum saisonal kochen?
 
 | Vorteil | Erklärung |
 |---|---|
-| Geschmack | Gemüse wird reif geerntet und braucht keine langen Kühlketten – das schmeckt man! |
+| Geschmack | Gemüse wird reif geerntet und braucht keine langen Kühlketten. Das schmeckt man. |
 | Preis | Überangebot in der Saison senkt die Preise um bis zu 30 %. |
 | Nährstoffe | Kurze Lagerzeiten bedeuten mehr Vitamine. |
 | Nachhaltigkeit | Regionale Ware spart durchschnittlich 1,4 kg CO₂ pro kg Flug­ware ein. |
@@ -46,9 +53,9 @@ Saisonal einkaufen heißt: knackiges Gemüse mit vollem Aroma, geringe Transport
 
 1. Penne in 4 l Salzwasser 9 min al dente kochen.  
 2. Bärlauch grob hacken, mit Sahne und Zitronensaft pürieren.  
-3. Pasta abgießen, Bärlauchcreme unterrühren, Parmesan dazu, abschmecken – fertig.
+3. Pasta abgießen. Bärlauchcreme unterrühren, Parmesan dazugeben und abschmecken.
 
-👨‍👩‍👧‍👦 Familien‑Tipp: Auf dem Wochenmarkt die Nase einsetzen – wer den intensivsten Bärlauchduft findet, hat gewonnen!
+👨‍👩‍👧‍👦 Familien‑Tipp: Schnuppert euch gemeinsam über den Wochenmarkt. Wer den intensivsten Bärlauchduft findet, hat gewonnen.
 
 ---
 
@@ -69,7 +76,7 @@ Saisonal einkaufen heißt: knackiges Gemüse mit vollem Aroma, geringe Transport
 2. Mit Joghurt, gepresstem Knoblauch und gehacktem Dill verrühren.  
 3. Mit Salz, Pfeffer, Olivenöl abschmecken, 30 min kühlen.
 
-👨‍👩‍👦‍👦 Aktivität: "Gemüse‑Memory" – Kinder ordnen Gurken, Tomaten & Co. ihren Pflanzenfotos zu.
+👨‍👩‍👦‍👦 Aktivität: „Gemüse‑Memory“. Kinder ordnen Gurken, Tomaten & Co. ihren Pflanzenfotos zu.
 
 ---
 
@@ -90,7 +97,7 @@ Saisonal einkaufen heißt: knackiges Gemüse mit vollem Aroma, geringe Transport
 2. Kürbis samt Schale in Spalten, Kartoffeln in Würfel schneiden, Zwiebeln achteln.  
 3. Alles mit Öl, Gewürzen und Rosmarin mischen, 30 min backen, zwischendurch wenden.
 
-👧 Bastelidee: Aus Kürbiskernen lustige Tierbilder kleben, während das Essen im Ofen ist.
+👧 Bastelidee: Klebt aus Kürbiskernen Tierbilder, während das Essen im Ofen ist.
 
 ---
 
@@ -112,7 +119,7 @@ Saisonal einkaufen heißt: knackiges Gemüse mit vollem Aroma, geringe Transport
 2. Zwiebel und Karotten würfeln, in Öl anbraten.  
 3. Kartoffeln und Grünkohl zugeben, Brühe angießen, 10 min schmoren, Senf unterrühren.
 
-👨‍👧‍👦 Spiel: "Gemüse‑Detektive" – wer errät, welches Wintergemüse sich im Stoffbeutel versteckt?
+👨‍👧‍👦 Spiel: „Gemüse‑Detektive“. Wer errät, welches Wintergemüse sich im Stoffbeutel versteckt?
 
 ---
 
@@ -130,4 +137,8 @@ Saisonal einkaufen heißt: knackiges Gemüse mit vollem Aroma, geringe Transport
 
 ### Fazit
 
-Saisonale Küche ist bunt, günstig und pädagogisch wertvoll. Probieren Sie jede Woche ein neues Markt­gemüse, lassen Sie Ihre Kinder mitnaschen und entdecken Sie gemeinsam, wie abwechslungsreich das Jahr schmecken kann. Viel Spaß beim Schnippeln, Kochen und Genießen! 
+Saisonale Küche ist bunt, günstig und lehrreich für Kinder.
+
+- Probier jede Woche ein neues Marktgemüse aus.
+- Lass deine Kinder mitnaschen.
+- Entdeckt gemeinsam, wie abwechslungsreich das Jahr schmecken kann.
