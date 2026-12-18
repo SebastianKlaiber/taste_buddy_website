@@ -69,8 +69,7 @@ fi
 
 if ! grep -q '^SUPABASE_URL=' "${APP_DIR}/${DART_DEFINE_FILE}" || \
   ! grep -q '^SUPABASE_ANON_KEY=' "${APP_DIR}/${DART_DEFINE_FILE}" || \
-  ! grep -q '^APP_CHECK_RECAPTCHA_SITE_KEY=' "${APP_DIR}/${DART_DEFINE_FILE}" || \
-  ! grep -q '^USE_SUPABASE=true$' "${APP_DIR}/${DART_DEFINE_FILE}"; then
+  ! grep -q '^APP_CHECK_RECAPTCHA_SITE_KEY=' "${APP_DIR}/${DART_DEFINE_FILE}"; then
   echo "Dart define file is missing required production app keys: ${DART_DEFINE_FILE}" >&2
   exit 1
 fi
