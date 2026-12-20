@@ -13,13 +13,13 @@
       "TasteBuddy connects saved recipes with weekly planning and shopping lists."
     ],
     "cta_variant": "plan-from-saves",
-    "last_reviewed_at": "2026-10-19",
+    "last_reviewed_at": "2026-12-20",
     "competitor": "Paprika",
     "comparison_slug": "tastebuddy-vs-paprika",
-    "intro": "Paprika is a dependable recipe manager, but many cooks now find recipes on TikTok, Instagram, and Pinterest, not only on food blogs. These alternatives fit different ways of saving, planning, and cooking.",
+    "intro": "Paprika is a dependable recipe manager. Since Paprika 4 (November 2026) it is a free download, but the free version keeps up to 50 recipes on one device, and syncing, saving from social media apps, and scanning need a Premium subscription. Paprika 3 owners keep the features they paid for. These alternatives fit different ways of saving, planning, and cooking.",
     "switch_reasons": [
       "Most new recipes come from social video, not only from websites",
-      "Each Paprika platform is a separate purchase",
+      "Paprika 4 puts device sync and social media imports behind a Premium subscription",
       "The household uses both iPhone and Android",
       "Meal planning and shopping should start from the recipes you already saved"
     ],
@@ -41,7 +41,7 @@
       },
       {
         "question": "Is there a free Paprika alternative?",
-        "answer": "TasteBuddy and Samsung Food are free to start, with optional paid upgrades. ReciMe is free with in-app purchases. Check each app store for current pricing."
+        "answer": "TasteBuddy and Samsung Food are free to start, with optional paid upgrades. ReciMe is free with in-app purchases. Paprika 4 is also a free download, limited to 50 recipes on one device without Premium. Check each app store for current pricing."
       }
     ],
     "internal_links": [
@@ -63,13 +63,13 @@
       "TasteBuddy verbindet gespeicherte Rezepte mit Wochenplanung und Einkaufslisten."
     ],
     "cta_variant": "plan-from-saves",
-    "last_reviewed_at": "2026-10-19",
+    "last_reviewed_at": "2026-12-20",
     "competitor": "Paprika",
     "comparison_slug": "tastebuddy-vs-paprika",
-    "intro": "Paprika ist ein solider Rezeptmanager, aber viele finden ihre Rezepte heute auf TikTok, Instagram und Pinterest statt nur auf Food-Blogs. Diese Alternativen passen zu unterschiedlichen Arten, Rezepte zu speichern, zu planen und zu kochen.",
+    "intro": "Paprika ist ein solider Rezeptmanager. Seit Paprika 4 (November 2026) ist die App kostenlos ladbar, die kostenlose Version speichert aber nur bis zu 50 Rezepte auf einem Gerät; Sync, Speichern aus Social-Media-Apps und Scannen brauchen ein Premium-Abo. Wer Paprika 3 gekauft hat, behält die bezahlten Funktionen. Diese Alternativen passen zu unterschiedlichen Arten, Rezepte zu speichern, zu planen und zu kochen.",
     "switch_reasons": [
       "Neue Rezepte kommen vor allem aus Social-Videos, nicht nur von Websites",
-      "Jede Paprika-Plattform wird separat gekauft",
+      "Paprika 4 macht Geräte-Sync und Social-Media-Importe zum Premium-Abo",
       "Im Haushalt werden iPhone und Android genutzt",
       "Planung und Einkauf sollen direkt bei den gespeicherten Rezepten starten"
     ],
@@ -91,7 +91,7 @@
       },
       {
         "question": "Gibt es eine kostenlose Paprika-Alternative?",
-        "answer": "TasteBuddy und Samsung Food können Sie kostenlos starten, Upgrades sind optional. ReciMe ist kostenlos mit In-App-Käufen. Aktuelle Preise finden Sie im jeweiligen App Store."
+        "answer": "TasteBuddy und Samsung Food können Sie kostenlos starten, Upgrades sind optional. ReciMe ist kostenlos mit In-App-Käufen. Auch Paprika 4 ist kostenlos ladbar, ohne Premium aber auf 50 Rezepte auf einem Gerät begrenzt. Aktuelle Preise finden Sie im jeweiligen App Store."
       }
     ],
     "internal_links": [
@@ -322,7 +322,7 @@
     "slug": "recime",
     "locale": "en",
     "title": "Best ReciMe Alternative (2026): Fair Pricing & Lifetime Option",
-    "seo_title": "Best ReciMe Alternative (2026): Half the Price + Lifetime",
+    "seo_title": "Best ReciMe Alternative (2026): Fair Pricing + Lifetime",
     "description": "Looking for a ReciMe alternative? Save Instagram Reels, TikToks, blogs & screenshots for $29.99/yr (7-day trial) or optional Lifetime. Compare 5 apps.",
     "primary_keyword": "recime alternative",
     "search_intent": "comparison",
@@ -333,7 +333,7 @@
       "TasteBuddy connects saved recipes with weekly planning and shopping lists—with $29.99/year Premium or an optional one-time Lifetime unlock."
     ],
     "cta_variant": "seo-recime-en",
-    "last_reviewed_at": "2026-12-08",
+    "last_reviewed_at": "2026-12-20",
     "competitor": "ReciMe",
     "comparison_slug": "tastebuddy-vs-recime",
     "intro": "Love saving recipes from Instagram Reels and TikTok, but want fair pricing ($29.99/year with a 7-day free trial), an optional one-time Lifetime unlock with no forced subscription, and full support for Pinterest, food blogs, screenshots, PDFs, and handwritten cards across iOS, Android, and Web? Compare TasteBuddy and four more top ReciMe alternatives below.",
@@ -344,7 +344,7 @@
         {
           "criterion": "Pricing flexibility",
           "tastebuddy": "Free tier, Annual $29.99/yr (7-day free trial), or optional one-time Lifetime unlock",
-          "competitor": "Free download with recurring in-app subscription tiers (typically higher annual cost)"
+          "competitor": "Free version with limited social media imports; ReciMe Plus subscription with a 7-day trial (the US App Store lists ReciMe Plus prices from $6.99 to $59.99)"
         },
         {
           "criterion": "Social & web imports",
@@ -406,7 +406,7 @@
       },
       {
         "question": "Does TasteBuddy include meal planning and a grocery list?",
-        "answer": "Yes. TasteBuddy Premium (Annual or Lifetime) includes the Weekly Meal Plan, automatically grouped Shopping List, step-by-step Cooking Mode with timers, translation, and automatic unit conversion."
+        "answer": "Yes. The Weekly Meal Plan, the automatically grouped Shopping List, and step-by-step Cooking Mode with timers are included for everyone. TasteBuddy Premium (Annual or Lifetime) adds unlimited imports, translation, and automatic unit conversion."
       }
     ],
     "internal_links": [

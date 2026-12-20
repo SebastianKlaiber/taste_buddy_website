@@ -46,6 +46,7 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
           'Save recipes from Instagram Reels, TikTok, Pinterest & websites (limited imports)',
           'Searchable cookbooks & serving adjustments',
           'Offline recipe access & cross-device sync',
+          'Weekly Meal Plan, Shopping List & step-by-step Cooking Mode',
         ],
       },
       {
@@ -54,12 +55,12 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
         badge: '7-day free trial',
         price: '$29.99',
         period: 'per year',
-        summary: 'Full workflow from saved recipe to weekly meal plan and dinner.',
+        summary: 'For everyone who saves a lot of recipes: no import limits.',
         highlighted: true,
         features: [
           'Unlimited imports from Instagram Reels, TikTok, Pinterest, websites, screenshots & PDFs',
-          'Weekly Meal Plan & automatic Shopping List',
-          'Step-by-step Cooking Mode with timers, translation & unit conversion',
+          'Recipe translation & automatic unit conversion',
+          'Everything in Free, including Meal Plan, Shopping List & Cooking Mode',
         ],
       },
       {
@@ -96,6 +97,7 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
           'Rezepte aus Instagram Reels, TikTok, Pinterest & Websites speichern (begrenzte Importe)',
           'Durchsuchbare Kochbücher & Portionsanpassung',
           'Offline-Zugriff & Synchronisierung über alle Geräte',
+          'Wochenplan, Einkaufsliste mit Knuspr-Integration & Kochmodus',
         ],
       },
       {
@@ -104,12 +106,12 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
         badge: '7-Tage Free Trial',
         price: '29,99 €',
         period: 'pro Jahr',
-        summary: 'Der komplette Ablauf vom gespeicherten Rezept bis zum Einkauf.',
+        summary: 'Für alle, die viele Rezepte speichern: ohne Import-Limit.',
         highlighted: true,
         features: [
           'Unbegrenzte Importe aus Instagram Reels, TikTok, Pinterest, Websites, Screenshots & PDFs',
-          'Wochenplan, automatische Einkaufsliste & Knuspr-Integration',
-          'Kochmodus mit Timern, Rezeptübersetzung & Einheitenumrechnung',
+          'Rezeptübersetzung & automatische Einheitenumrechnung',
+          'Alles aus Free, inklusive Wochenplan, Einkaufsliste & Kochmodus',
         ],
       },
       {
@@ -121,7 +123,7 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
         summary: 'Für alle, die eine Rezept-App ohne laufendes Abo möchten.',
         features: [
           'Alle Premium-Funktionen dauerhaft freigeschaltet',
-          'Inklusive Wochenplan, Einkaufsliste & Knuspr-Integration auf iOS, Android & Web',
+          'Funktioniert auf iOS, Android & Web',
           'Aktueller Einmalpreis transparent im App Store & bei Google Play',
         ],
       },
@@ -154,6 +156,7 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
           'Importaciones limitadas desde Instagram Reels, TikTok, Pinterest y sitios web',
           'Recetarios con búsqueda y ajuste de porciones',
           'Acceso sin conexión y sincronización entre dispositivos',
+          'Plan semanal, lista de compras y modo cocina paso a paso',
         ],
       },
       {
@@ -162,12 +165,12 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
         badge: '7 días gratis',
         price: '29,99 €',
         period: 'al año',
-        summary: 'Todo el flujo de receta guardada a cena y compra.',
+        summary: 'Para quien guarda muchas recetas: sin límite de importaciones.',
         highlighted: true,
         features: [
           'Importaciones ilimitadas desde Instagram Reels, TikTok, Pinterest, webs, capturas y PDF',
-          'Plan semanal y lista de compras automática',
-          'Modo cocina con temporizadores, traducción y conversión de unidades',
+          'Traducción de recetas y conversión automática de unidades',
+          'Todo lo de Free, incluido plan semanal, lista de compras y modo cocina',
         ],
       },
       {
@@ -204,6 +207,7 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
           'Imports limités depuis Instagram Reels, TikTok, Pinterest et sites web',
           'Livres de recettes avec recherche et ajustement des portions',
           'Accès hors ligne et synchronisation multi-appareils',
+          'Planning de repas, liste de courses et mode cuisine pas à pas',
         ],
       },
       {
@@ -212,12 +216,12 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
         badge: 'Essai gratuit 7 jours',
         price: '29,99 €',
         period: 'par an',
-        summary: 'Tout le parcours, de la recette enregistrée aux courses.',
+        summary: 'Pour celles et ceux qui enregistrent beaucoup de recettes : sans limite d’imports.',
         highlighted: true,
         features: [
           'Imports illimités depuis Instagram Reels, TikTok, Pinterest, sites, captures et PDF',
-          'Planning de repas et liste de courses automatique',
-          'Mode cuisine avec minuteurs, traduction et conversion d’unités',
+          'Traduction des recettes et conversion automatique des unités',
+          'Tout ce qui est inclus en version gratuite, dont le planning, la liste de courses et le mode cuisine',
         ],
       },
       {
@@ -254,6 +258,7 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
           'Importações limitadas do Instagram Reels, TikTok, Pinterest e sites',
           'Livros de receitas com busca e ajuste de porções',
           'Acesso offline e sincronização entre dispositivos',
+          'Plano semanal, lista de compras e modo cozinha passo a passo',
         ],
       },
       {
@@ -262,12 +267,12 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
         badge: '7 dias grátis',
         price: '29,99 €',
         period: 'por ano',
-        summary: 'Fluxo completo da receita salva até o mercado e a cozinha.',
+        summary: 'Para quem salva muitas receitas: sem limite de importações.',
         highlighted: true,
         features: [
           'Importações ilimitadas do Instagram Reels, TikTok, Pinterest, sites, prints e PDFs',
-          'Plano semanal e lista de compras automática',
-          'Modo cozinha com timers, tradução e conversão de unidades',
+          'Tradução de receitas e conversão automática de unidades',
+          'Tudo do plano Grátis, incluindo plano semanal, lista de compras e modo cozinha',
         ],
       },
       {
@@ -304,6 +309,7 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
           'Importuri limitate din Instagram Reels, TikTok, Pinterest și site-uri',
           'Cărți de bucate cu căutare și ajustarea porțiilor',
           'Acces offline și sincronizare între dispozitive',
+          'Plan săptămânal, listă de cumpărături și mod de gătit pas cu pas',
         ],
       },
       {
@@ -312,12 +318,12 @@ export const pricingCopy: Record<SiteLocale, PricingLocaleCopy> = {
         badge: '7 zile gratuit',
         price: '29,99 €',
         period: 'pe an',
-        summary: 'Flux complet de la rețeta salvată la plan săptămânal și cumpărături.',
+        summary: 'Pentru cine salvează multe rețete: fără limită de importuri.',
         highlighted: true,
         features: [
           'Importuri nelimitate din Instagram Reels, TikTok, Pinterest, site-uri, capturi și PDF-uri',
-          'Plan săptămânal și listă de cumpărături automată',
-          'Mod de gătit cu temporizatoare, traducere și conversie de unități',
+          'Traducerea rețetelor și conversia automată a unităților',
+          'Tot ce include varianta gratuită, inclusiv plan săptămânal, listă de cumpărături și mod de gătit',
         ],
       },
       {

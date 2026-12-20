@@ -39,16 +39,16 @@
     "name": "Paprika Recipe Manager",
     "website_url": "https://www.paprikaapp.com/",
     "platforms": ["iOS", "Android", "macOS", "Windows"],
-    "pricing_model": "One-time purchase, sold separately per platform",
+    "pricing_model": "Free download for up to 50 recipes on one device; Paprika 4 Premium subscription for unlimited recipes, sync, and social media imports",
     "best_for": "Cooks who want a classic, long-established recipe manager with desktop apps",
     "highlights": [
       "Built-in browser for saving recipes from websites",
       "Meal planner, grocery list, and pantry features",
-      "Native apps for mobile and desktop with cloud sync"
+      "Native apps for mobile and desktop; cloud sync with Premium (Paprika 3 owners keep theirs)"
     ],
-    "tradeoff": "Each platform is a separate purchase, and the workflow is built around websites rather than social video",
+    "tradeoff": "Since Paprika 4 (November 2026), the free version keeps up to 50 recipes on one device; syncing devices, saving from TikTok, Instagram, Facebook, and YouTube, and scanning recipes need the Premium subscription",
     "source_of_truth": ["https://apps.apple.com/app/id1303222868"],
-    "last_reviewed_at": "2026-10-19"
+    "last_reviewed_at": "2026-12-20"
   },
   {
     "slug": "paprika",
@@ -56,16 +56,16 @@
     "name": "Paprika Recipe Manager",
     "website_url": "https://www.paprikaapp.com/",
     "platforms": ["iOS", "Android", "macOS", "Windows"],
-    "pricing_model": "Einmalkauf, pro Plattform separat",
+    "pricing_model": "Kostenloser Download für bis zu 50 Rezepte auf einem Gerät; Paprika-4-Premium-Abo für unbegrenzte Rezepte, Sync und Social-Media-Importe",
     "best_for": "Alle, die einen klassischen, lange etablierten Rezeptmanager mit Desktop-Apps suchen",
     "highlights": [
       "Integrierter Browser zum Speichern von Rezepten aus Websites",
       "Essensplaner, Einkaufsliste und Vorratsfunktionen",
-      "Native Apps für Mobilgeräte und Desktop mit Cloud-Sync"
+      "Native Apps für Mobilgeräte und Desktop; Cloud-Sync mit Premium (Paprika-3-Käufer behalten ihn)"
     ],
-    "tradeoff": "Jede Plattform wird separat gekauft, und der Workflow ist eher auf Websites als auf Social-Videos ausgelegt",
+    "tradeoff": "Seit Paprika 4 (November 2026) speichert die kostenlose Version bis zu 50 Rezepte auf einem Gerät; Sync zwischen Geräten, Speichern aus TikTok, Instagram, Facebook und YouTube sowie das Scannen von Rezepten brauchen das Premium-Abo",
     "source_of_truth": ["https://apps.apple.com/app/id1303222868"],
-    "last_reviewed_at": "2026-10-19"
+    "last_reviewed_at": "2026-12-20"
   },
   {
     "slug": "mela",
@@ -175,7 +175,7 @@
     "name": "ReciMe",
     "website_url": "https://www.recime.app/",
     "platforms": ["iOS", "Android", "Web"],
-    "pricing_model": "Free with in-app purchases",
+    "pricing_model": "Free version with limited social media imports; ReciMe Plus subscription with a 7-day trial",
     "best_for": "People who mostly save recipes from Instagram and TikTok",
     "highlights": [
       "Saves recipes from Instagram, TikTok, YouTube, Pinterest, and Facebook",
@@ -185,9 +185,10 @@
     "tradeoff": "Built mainly around social video imports; the Android app is newer than the iOS version and needs Android 12 or later",
     "source_of_truth": [
       "https://help.recime.app/en/articles/11594896-what-is-recime",
-      "https://play.google.com/store/apps/details?id=com.recime.app"
+      "https://play.google.com/store/apps/details?id=com.recime.app",
+      "https://apps.apple.com/app/id1593779280"
     ],
-    "last_reviewed_at": "2026-11-07"
+    "last_reviewed_at": "2026-12-20"
   },
   {
     "slug": "recime",
@@ -195,7 +196,7 @@
     "name": "ReciMe",
     "website_url": "https://www.recime.app/",
     "platforms": ["iOS", "Android", "Web"],
-    "pricing_model": "Kostenlos mit In-App-Käufen",
+    "pricing_model": "Kostenlose Version mit begrenzten Social-Media-Importen; ReciMe-Plus-Abo mit 7-tägiger Testphase",
     "best_for": "Alle, die Rezepte vor allem aus Instagram und TikTok speichern",
     "highlights": [
       "Speichert Rezepte aus Instagram, TikTok, YouTube, Pinterest und Facebook",
@@ -205,9 +206,10 @@
     "tradeoff": "Vor allem auf Social-Video-Importe ausgelegt; die Android-App ist neuer als die iOS-Version und braucht Android 12 oder neuer",
     "source_of_truth": [
       "https://help.recime.app/en/articles/11594896-what-is-recime",
-      "https://play.google.com/store/apps/details?id=com.recime.app"
+      "https://play.google.com/store/apps/details?id=com.recime.app",
+      "https://apps.apple.com/app/id1593779280"
     ],
-    "last_reviewed_at": "2026-11-07"
+    "last_reviewed_at": "2026-12-20"
   },
   {
     "slug": "chefkoch",
