@@ -87,7 +87,7 @@ export const seoLandingPages: Record<SeoLandingSlug, SeoLandingConfig> = {
     highlights: [
       {
         title: 'Free Tier oder einmalig Lifetime',
-        body: 'Starte ohne Kreditkarte im Free Tier. Wenn du unbegrenzte Importe, Wochenplan & Einkaufsliste dauerhaft ohne wiederkehrende Kosten willst, wähle einfach die optionale Lifetime-Einmalzahlung.',
+        body: 'Starte ohne Kreditkarte im Free Tier. Wochenplan & Einkaufsliste sind für alle enthalten. Wenn du unbegrenzte Importe dauerhaft ohne wiederkehrende Kosten willst, wähle einfach die optionale Lifetime-Einmalzahlung.',
       },
       {
         title: 'Ein Konto für iOS, Android & Web',

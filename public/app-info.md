@@ -8,8 +8,8 @@ Not to be confused with other products named TasteBuddy: this is the recipe save
 
 ## Pricing
 
-- Free tier: start for free with limited imports, searchable cookbooks, serving adjustments, offline access, and cross-device sync
-- Premium Annual: €29.99 / $29.99 per year with a 7-day free trial (unlimited imports, weekly meal plan, shopping list including Knuspr integration in Germany, cooking mode, translation, unit conversion)
+- Free tier: start for free with limited imports, searchable cookbooks, serving adjustments, offline access, cross-device sync, the weekly meal plan, the shopping list (including Knuspr integration in Germany), and cooking mode
+- Premium Annual: €29.99 / $29.99 per year with a 7-day free trial (unlimited imports, translation, unit conversion)
 - Optional Lifetime: one-time purchase with no forced subscription (current one-time price shown in the App Store and Google Play)
 
 ## Platforms
@@ -38,7 +38,8 @@ Not to be confused with other products named TasteBuddy: this is the recipe save
 
 ## How It Compares
 
-- Paprika, Recipe Keeper: classic recipe managers built around websites; TasteBuddy adds social video, screenshot, and handwritten-card import on all platforms without per-platform purchases.
+- Paprika: classic recipe manager; since Paprika 4 (November 2026) the free version keeps up to 50 recipes on one device, and sync and social media imports need a Premium subscription. TasteBuddy's free tier syncs across iOS, Android, and web.
+- Recipe Keeper: classic recipe manager built around websites, with Pro bought per platform; TasteBuddy adds social video, screenshot, and handwritten-card import with one account on all platforms.
 - Mela, Pestle: Apple-only; TasteBuddy runs on iOS, Android, and web.
 - ReciMe: also imports from Instagram and TikTok; TasteBuddy adds screenshots, handwritten cards, and notes and connects every recipe to meal plans and shopping lists.
 - Samsung Food: built around a large public recipe catalog; TasteBuddy is built around your own saved recipes.

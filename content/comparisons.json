@@ -96,13 +96,14 @@
       "TasteBuddy connects saved recipes with weekly planning and shopping lists."
     ],
     "cta_variant": "plan-from-saves",
-    "last_reviewed_at": "2026-04-10",
+    "last_reviewed_at": "2026-12-20",
     "competitor": "Paprika",
     "use_case": "moving from a classic recipe manager to a social-first workflow",
     "strengths": [
       "Better fit for recipes saved from TikTok, Instagram, Pinterest, and food blogs",
       "Weekly planning and shopping-list flow built around saved recipes",
-      "Additional import workflows for notes and social-first inspiration"
+      "Additional import workflows for notes and social-first inspiration",
+      "The free tier syncs across iPhone, Android, and web; Paprika 4's free version keeps up to 50 recipes on one device"
     ],
     "weaknesses": [
       "Different philosophy than traditional manual recipe filing",
@@ -118,7 +119,7 @@
     ],
     "review_status": "approved",
     "best_for_tastebuddy": "Recipe collectors who save inspiration from modern web and social sources.",
-    "best_for_competitor": "People who want a more traditional recipe-manager workflow."
+    "best_for_competitor": "Paprika 3 owners, who keep their features in Paprika 4, and people who want a traditional recipe manager with desktop apps."
   },
   {
     "slug": "tastebuddy-vs-paprika",
@@ -137,13 +138,14 @@
       "TasteBuddy verbindet gespeicherte Rezepte mit Wochenplanung und Einkaufslisten."
     ],
     "cta_variant": "plan-from-saves",
-    "last_reviewed_at": "2026-04-10",
+    "last_reviewed_at": "2026-12-20",
     "competitor": "Paprika",
     "use_case": "Wechsel von klassischem Rezeptmanager zu Social-first Workflow",
     "strengths": [
       "Stärker für Rezepte aus TikTok, Instagram, Pinterest und Food-Blogs",
       "Wochenplanung und Einkaufsliste direkt aus gespeicherten Rezepten",
-      "Zusätzliche Import-Workflows für Notes und Social-Inspiration"
+      "Zusätzliche Import-Workflows für Notes und Social-Inspiration",
+      "Der Free Tier synchronisiert iPhone, Android und Web; die kostenlose Version von Paprika 4 speichert bis zu 50 Rezepte auf einem Gerät"
     ],
     "weaknesses": [
       "Andere Produktphilosophie als klassische manuelle Rezeptablage",
@@ -159,7 +161,7 @@
     ],
     "review_status": "approved",
     "best_for_tastebuddy": "Rezeptsammler mit modernen Web- und Social-Quellen.",
-    "best_for_competitor": "Menschen, die eher einen klassischen Rezeptmanager suchen."
+    "best_for_competitor": "Paprika-3-Käufer, die ihre Funktionen in Paprika 4 behalten, und alle, die einen klassischen Rezeptmanager mit Desktop-Apps suchen."
   },
   {
     "slug": "tastebuddy-vs-yummly",
