@@ -54,7 +54,7 @@ Based on the SEO analysis showing only 15.6 monthly visits and 3 ranking keyword
 - How-to-choose guides
 
 **Generated Pages**:
-- `/best-all-recipe-app`
+- `/best-all-recipe-app` (retired 2026-12-20, 301 to `/best/apps-to-save-recipes/`)
 - `/best-recipe-planner-app`
 - `/best-recipe-app`
 
