@@ -4,16 +4,17 @@ import Main from "../components/Main.astro";
 import H1 from "../components/H1.astro";
 
 const description =
-  "TasteBuddy terms of service for app and website users, including acceptable use, subscriptions, and support contact details.";
+  "TasteBuddy terms of service for app and website users, including acceptable use, fair use, AI features, subscriptions, and support contact details.";
 ---
 
 <Layout title="Terms of Service | TasteBuddy" description={description}>
   <Main>
     <section class="mx-auto max-w-4xl py-12 sm:py-16 lg:py-20">
       <H1 text="Terms of Service" />
+      <p class="mt-2 text-xs text-gray-400">Last updated: December 31, 2026</p>
       <div class="mt-8 space-y-6 text-sm leading-7 text-gray-200">
         <p>
-          These terms govern use of the TasteBuddy website and app. By using TasteBuddy, you agree to use the service lawfully and only for personal recipe organization, meal planning, and related cooking workflows.
+          These terms govern use of the TasteBuddy website, mobile apps, web app, browser extension, and connected integrations, operated by Sebastian Klaiber (Starnberg, Germany). By using TasteBuddy, you agree to use the service lawfully and only for personal, non-commercial recipe organization, meal planning, and related cooking workflows.
         </p>
         <section>
           <h2 class="mb-2 text-xl font-semibold text-white">Accounts and access</h2>
@@ -22,9 +23,41 @@ const description =
           </p>
         </section>
         <section>
-          <h2 class="mb-2 text-xl font-semibold text-white">Content</h2>
+          <h2 class="mb-2 text-xl font-semibold text-white">Acceptable use and prohibited automation</h2>
           <p>
-            You remain responsible for recipes, notes, images, links, and other content you add. Do not upload unlawful content or content you do not have rights to use.
+            TasteBuddy is provided strictly for personal, non-commercial use. You agree not to:
+          </p>
+          <ul class="mt-2 list-disc space-y-2 pl-5">
+            <li>
+              Use automated scripts, bots, macros, scrapers, or unattended bulk imports against the TasteBuddy app, share extensions, website, or backend endpoints.
+            </li>
+            <li>
+              Use TasteBuddy's extraction, ingredient matching, or translation pipelines to build external databases, datasets, APIs, competing apps, or commercial services.
+            </li>
+            <li>
+              Bypass or attempt to circumvent rate limits, quotas, authentication controls, or other technical safeguards.
+            </li>
+            <li>
+              Extract or redistribute data from the service or local storage at scale for commercial reuse, without limiting mandatory rights under applicable law.
+            </li>
+          </ul>
+        </section>
+        <section>
+          <h2 class="mb-2 text-xl font-semibold text-white">Fair use and rate limits</h2>
+          <p>
+            Recipe imports, translations, and AI features consume server and AI resources. Paid plans, including unlimited subscriptions and Lifetime plans, are intended for normal, personal, non-automated use and are subject to fair use. TasteBuddy may apply rate limits, per-account daily limits, or temporary throttling to protect service stability and prevent abuse.
+          </p>
+        </section>
+        <section>
+          <h2 class="mb-2 text-xl font-semibold text-white">Content and third-party sources</h2>
+          <p>
+            You remain responsible for recipes, notes, images, links, and other content you add. Do not upload unlawful content or content you do not have rights to use. Imported recipes from third-party websites or social platforms remain the property of their respective creators and are saved for personal use only.
+          </p>
+        </section>
+        <section>
+          <h2 class="mb-2 text-xl font-semibold text-white">AI features, nutrition, and dietary disclaimer</h2>
+          <p>
+            Recipe extraction, ingredient parsing, translations, and nutritional estimates are generated using AI and may contain errors or omissions. Always verify ingredients, allergens, cooking temperatures, and nutritional information yourself, especially if you have allergies, intolerances, or medical dietary needs.
           </p>
         </section>
         <section>
@@ -34,21 +67,27 @@ const description =
           </p>
         </section>
         <section>
-          <h2 class="mb-2 text-xl font-semibold text-white">Subscriptions and purchases</h2>
+          <h2 class="mb-2 text-xl font-semibold text-white">Subscriptions, trials, and Lifetime purchases</h2>
           <p>
-            Paid plans, trials, renewals, and cancellations are handled through the App Store, Google Play, or the payment provider shown during purchase. Store terms apply to those transactions.
+            Paid plans, trials, renewals, and cancellations are handled through the App Store, Google Play, or the payment provider shown during purchase. Store terms apply to those transactions. A Lifetime purchase grants personal, non-transferable, non-commercial access for the lifetime of the TasteBuddy service, subject to these terms, including acceptable use and fair use.
           </p>
         </section>
         <section>
-          <h2 class="mb-2 text-xl font-semibold text-white">Availability</h2>
+          <h2 class="mb-2 text-xl font-semibold text-white">Enforcement and availability</h2>
           <p>
-            TasteBuddy may change, pause, or discontinue features. We work to keep the service available, but uninterrupted access is not guaranteed.
+            TasteBuddy may throttle, temporarily restrict, suspend, or terminate accounts that violate these terms, including automated bulk importing or abuse, where reasonable with prior notice. TasteBuddy may change, pause, or discontinue features. We work to keep the service available, but uninterrupted access is not guaranteed.
+          </p>
+        </section>
+        <section>
+          <h2 class="mb-2 text-xl font-semibold text-white">Governing law and changes</h2>
+          <p>
+            These terms are governed by the laws of the Federal Republic of Germany, without affecting mandatory consumer protection rights under the laws of your country of habitual residence. We may update these terms from time to time by updating the &ldquo;Last updated&rdquo; date on this page.
           </p>
         </section>
         <section>
           <h2 class="mb-2 text-xl font-semibold text-white">Contact</h2>
           <p>
-            Questions about these terms can be sent to <a class="text-[#8FECA8]" href="mailto:support@taste-buddy.app">support@taste-buddy.app</a>.
+            TasteBuddy is operated by Sebastian Klaiber, Rosenstr. 8, 82319 Starnberg, Germany. Questions about these terms can be sent to <a class="underline underline-offset-4 text-[#8FECA8]" href="mailto:support@taste-buddy.app">support@taste-buddy.app</a>. For information on how we process personal data, please see our <a class="underline underline-offset-4 text-[#8FECA8]" href="/privacy/">Privacy Policy</a>.
           </p>
         </section>
       </div>
