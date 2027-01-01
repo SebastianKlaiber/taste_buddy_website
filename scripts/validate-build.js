@@ -689,6 +689,152 @@ function validateSeoMetadata() {
   };
 }
 
+function extractJsonLdBlocks(html, label, errors) {
+  const blocks = [];
+  const pattern = /<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
+
+  for (const match of html.matchAll(pattern)) {
+    try {
+      blocks.push(JSON.parse(match[1]));
+    } catch (error) {
+      errors.push(`Invalid JSON-LD in ${label}: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+
+  return blocks;
+}
+
+function validateRecipeStructuredData() {
+  log('blue', '🍳 Validating Recipe structured data...');
+
+  const errors = [];
+  const hubConfigs = [
+    { locale: 'en', filePath: path.join(distDir, 'en', 'recipes', 'index.html'), minDetailPages: 8 },
+    { locale: 'de', filePath: path.join(distDir, 'de', 'recipes', 'index.html'), minDetailPages: 6 },
+  ];
+
+  for (const { locale, filePath, minDetailPages } of hubConfigs) {
+    const hubRelative = path.relative(distDir, filePath);
+    if (!checkFileExists(filePath)) {
+      errors.push(`Missing recipe hub page: ${hubRelative}`);
+    } else {
+      const html = fs.readFileSync(filePath, 'utf8');
+      const blocks = extractJsonLdBlocks(html, hubRelative, errors);
+
+      if (blocks.some((block) => block?.['@type'] === 'Recipe')) {
+        errors.push(`Recipe hub page should not embed full Recipe schema: ${hubRelative}`);
+      }
+
+      const collectionBlock = blocks.find((block) => block?.['@type'] === 'CollectionPage');
+      const itemList = collectionBlock?.mainEntity;
+      const items = itemList?.itemListElement;
+
+      if (
+        !collectionBlock ||
+        itemList?.['@type'] !== 'ItemList' ||
+        !Array.isArray(items) ||
+        items.length === 0
+      ) {
+        errors.push(`Recipe hub page must expose CollectionPage with non-empty ItemList: ${hubRelative}`);
+      } else {
+        items.forEach((item, index) => {
+          const hasValidName = typeof item?.name === 'string' && item.name.trim().length > 0;
+          const hasValidUrl = typeof item?.url === 'string' && item.url.startsWith('https://taste-buddy.app/');
+          if (item?.['@type'] !== 'ListItem' || item?.position !== index + 1 || !hasValidName || !hasValidUrl) {
+            errors.push(`Invalid ListItem[${index}] in ${hubRelative}`);
+          }
+        });
+      }
+    }
+
+    const localeRecipesDir = path.join(distDir, locale, 'recipes');
+    if (!fs.existsSync(localeRecipesDir)) {
+      errors.push(`Missing recipes directory: ${path.relative(distDir, localeRecipesDir)}`);
+      continue;
+    }
+
+    const detailFiles = fs
+      .readdirSync(localeRecipesDir, { withFileTypes: true })
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => path.join(localeRecipesDir, entry.name, 'index.html'))
+      .filter((candidate) => checkFileExists(candidate));
+
+    if (detailFiles.length < minDetailPages) {
+      errors.push(`Expected at least ${minDetailPages} ${locale.toUpperCase()} recipe detail pages, found ${detailFiles.length}`);
+    }
+
+    for (const detailPath of detailFiles) {
+      const relativeFile = path.relative(distDir, detailPath);
+      const expectedCanonical = htmlFileToUrl(relativeFile);
+      const html = fs.readFileSync(detailPath, 'utf8');
+      const blocks = extractJsonLdBlocks(html, relativeFile, errors);
+      const recipeBlocks = blocks.filter((block) => block?.['@type'] === 'Recipe');
+
+      if (recipeBlocks.length !== 1) {
+        errors.push(`Expected exactly 1 Recipe JSON-LD block in ${relativeFile}, found ${recipeBlocks.length}`);
+        continue;
+      }
+
+      const recipe = recipeBlocks[0];
+      if (recipe.url !== expectedCanonical) {
+        errors.push(`Recipe url mismatch in ${relativeFile}: expected ${expectedCanonical}, found ${recipe.url}`);
+      }
+      if (recipe.inLanguage !== locale) {
+        errors.push(`Recipe inLanguage mismatch in ${relativeFile}: expected ${locale}, found ${recipe.inLanguage}`);
+      }
+
+      const image = recipe.image;
+      const imageUrl = image?.url;
+      const validImageUrl =
+        typeof imageUrl === 'string' && imageUrl.startsWith('https://taste-buddy.app/images/recipes/');
+      const validDimensions =
+        typeof image?.width === 'number' &&
+        image.width > 0 &&
+        typeof image?.height === 'number' &&
+        image.height > 0;
+
+      if (!validImageUrl || !validDimensions) {
+        errors.push(`Invalid Recipe image metadata in ${relativeFile}`);
+      } else {
+        const imagePath = new URL(imageUrl).pathname;
+        const imgSrcs = [...html.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)].map((match) => match[1]);
+        if (!imgSrcs.includes(imagePath)) {
+          errors.push(`Recipe image ${imagePath} is not rendered in an <img> tag in ${relativeFile}`);
+        }
+      }
+
+      const steps = recipe.recipeInstructions;
+      if (!Array.isArray(steps) || steps.length === 0) {
+        errors.push(`Missing recipeInstructions in ${relativeFile}`);
+      } else {
+        steps.forEach((step, index) => {
+          const stepNumber = index + 1;
+          const expectedStepUrl = `${expectedCanonical}#step-${stepNumber}`;
+          const validName = typeof step?.name === 'string' && step.name.trim().length > 0;
+          const validText = typeof step?.text === 'string' && step.text.trim().length > 0;
+          if (
+            step?.['@type'] !== 'HowToStep' ||
+            step?.position !== stepNumber ||
+            !validName ||
+            !validText ||
+            step?.url !== expectedStepUrl
+          ) {
+            errors.push(`Invalid HowToStep[${index}] in ${relativeFile}`);
+          }
+          if (!html.includes(`id="step-${stepNumber}"`)) {
+            errors.push(`Missing anchor id="step-${stepNumber}" in ${relativeFile}`);
+          }
+        });
+      }
+    }
+  }
+
+  return {
+    passed: errors.length === 0,
+    errors,
+  };
+}
+
 function printSection(title, result) {
   if (result.passed) {
     log('green', `✅ ${title}`);
@@ -713,6 +859,7 @@ function main() {
     ['Generated routes', validateExpectedRoutes()],
     ['Generated sitemaps', validateSitemaps()],
     ['SEO metadata and structure', validateSeoMetadata()],
+    ['Recipe structured data', validateRecipeStructuredData()],
     ['Internal links and assets', validateInternalLinks()],
     ['Critical build files', validateCriticalFiles()],
   ];

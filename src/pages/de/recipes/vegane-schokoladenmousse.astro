@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipe = {
   name: "Vegane Schokoladenmousse",
@@ -17,64 +18,47 @@ const recipe = {
     "Prise Salz"
   ],
   instructions: [
-    "Schokolade über einem Wasserbad schmelzen und etwas abkühlen lassen.",
-    "Den festen Teil der gekühlten Kokosmilch in eine Schüssel geben (Flüssigkeit verwerfen).",
-    "Kokoscreme aufschlagen, bis sie fluffig ist.",
-    "Geschmolzene Schokolade, Ahornsirup, Vanille und Salz unterheben.",
-    "In Dessertgläser füllen und mindestens 2 Stunden kaltstellen.",
-    "Vor dem Servieren mit Beeren oder Minze garnieren."
+    { name: "Schokolade schmelzen", text: "Schokolade über einem Wasserbad schmelzen und etwas abkühlen lassen." },
+    { name: "Kokoscreme abnehmen", text: "Den festen Teil der gekühlten Kokosmilch in eine Schüssel geben (Flüssigkeit verwerfen)." },
+    { name: "Kokoscreme aufschlagen", text: "Kokoscreme aufschlagen, bis sie fluffig ist." },
+    { name: "Schokolade unterheben", text: "Geschmolzene Schokolade, Ahornsirup, Vanille und Salz unterheben." },
+    { name: "Mousse kaltstellen", text: "In Dessertgläser füllen und mindestens 2 Stunden kaltstellen." },
+    { name: "Garnieren und servieren", text: "Vor dem Servieren mit Beeren oder Minze garnieren." }
   ]
 };
 
-const structuredData = {
-  "@context": "https://schema.org/",
-  "@type": "Recipe",
-  "name": recipe.name,
-  "description": recipe.description,
-  "prepTime": recipe.prepTime,
-  "cookTime": recipe.cookTime,
-  "totalTime": recipe.totalTime,
-  "recipeYield": recipe.servings,
-  "recipeCategory": "Dessert",
-  "recipeCuisine": "International",
-  "keywords": "vegane schokoladenmousse, milchfreier nachtisch, kokoscreme mousse, veganer nachtisch, schokoladendessert",
-  "suitableForDiet": ["VeganDiet"],
-  "inLanguage": "de",
-  "author": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
+const structuredData = buildRecipeSchema({
+  name: recipe.name,
+  description: recipe.description,
+  url: "/de/recipes/vegane-schokoladenmousse/",
+  inLanguage: "de",
+  prepTime: recipe.prepTime,
+  cookTime: recipe.cookTime,
+  totalTime: recipe.totalTime,
+  recipeYield: `${recipe.servings} Portionen`,
+  recipeCategory: "Dessert",
+  recipeCuisine: "International",
+  keywords: "vegane schokoladenmousse, milchfreier nachtisch, kokoscreme mousse, veganer nachtisch, schokoladendessert",
+  suitableForDiet: ["https://schema.org/VeganDiet"],
+  datePublished: "2025-01-09",
+  ingredients: recipe.ingredients,
+  instructions: recipe.instructions,
+  nutrition: {
+    calories: "280 Kalorien",
+    servingSize: "1 Portion"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
-  },
-  "datePublished": "2025-01-09",
-  "recipeIngredient": recipe.ingredients,
-  "recipeInstructions": recipe.instructions.map((instruction, index) => ({
-    "@type": "HowToStep",
-    "position": index + 1,
-    "text": instruction
-  })),
-  "nutrition": {
-    "@type": "NutritionInformation",
-    "calories": "280 Kalorien",
-    "servingSize": "1 Portion"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/vegan-chocolate-mousse.webp",
-    "width": 1200,
-    "height": 800
+  image: {
+    path: "/images/recipes/vegan-chocolate-mousse.webp",
+    width: 512,
+    height: 341
   }
-};
+});
 const title = `${recipe.name} Rezept | TasteBuddy`;
 const description = `${recipe.name} Rezept: luftige, rein pflanzliche Schokoladenmousse mit klarer Schritt-für-Schritt-Anleitung und Zutatenliste.`;
 ---
 
 <Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/vegan-chocolate-mousse/", de: "https://taste-buddy.app/de/recipes/vegane-schokoladenmousse/", "x-default": "https://taste-buddy.app/en/recipes/vegan-chocolate-mousse/" }}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
@@ -123,11 +107,14 @@ const description = `${recipe.name} Rezept: luftige, rein pflanzliche Schokolade
         <h2 class="text-2xl font-semibold text-white mb-4">Zubereitung</h2>
         <ol class="space-y-4">
           {recipe.instructions.map((instruction, index) => (
-            <li class="flex gap-4">
+            <li id={`step-${index + 1}`} class="flex gap-4 scroll-mt-24">
               <span class="flex-shrink-0 w-8 h-8 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-semibold text-sm">
                 {index + 1}
               </span>
-              <span class="text-gray-300 leading-relaxed">{instruction}</span>
+              <div class="leading-relaxed">
+                <h3 class="font-semibold text-white mb-1">{instruction.name}</h3>
+                <p class="text-gray-300">{instruction.text}</p>
+              </div>
             </li>
           ))}
         </ol>

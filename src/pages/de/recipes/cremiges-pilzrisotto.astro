@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipe = {
   name: "Cremiges Pilzrisotto",
@@ -23,63 +24,46 @@ const recipe = {
     "Frische Petersilie, gehackt"
   ],
   instructions: [
-    "Olivenöl und 1 EL Butter in einer Pfanne erhitzen. Zwiebel und Knoblauch glasig dünsten.",
-    "Pilze hinzufügen und goldbraun braten.",
-    "Reis einrühren und 1-2 Minuten mitdünsten. Mit Weißwein ablöschen und einkochen lassen.",
-    "Nach und nach Brühe zugeben, immer wieder umrühren, bis der Reis cremig und al dente ist (ca. 18-20 Minuten).",
-    "Restliche Butter und Parmesan unterrühren. Mit Salz und Pfeffer abschmecken.",
-    "Mit Petersilie bestreuen und servieren."
+    { name: "Zwiebel und Knoblauch dünsten", text: "Olivenöl und 1 EL Butter in einer Pfanne erhitzen. Zwiebel und Knoblauch glasig dünsten." },
+    { name: "Pilze goldbraun braten", text: "Pilze hinzufügen und goldbraun braten." },
+    { name: "Reis andünsten und ablöschen", text: "Reis einrühren und 1-2 Minuten mitdünsten. Mit Weißwein ablöschen und einkochen lassen." },
+    { name: "Brühe nach und nach zugeben", text: "Nach und nach Brühe zugeben, immer wieder umrühren, bis der Reis cremig und al dente ist (ca. 18-20 Minuten)." },
+    { name: "Mit Butter und Parmesan abschließen", text: "Restliche Butter und Parmesan unterrühren. Mit Salz und Pfeffer abschmecken." },
+    { name: "Garnieren und servieren", text: "Mit Petersilie bestreuen und servieren." }
   ]
 };
 
-const structuredData = {
-  "@context": "https://schema.org/",
-  "@type": "Recipe",
-  "name": recipe.name,
-  "description": recipe.description,
-  "prepTime": recipe.prepTime,
-  "cookTime": recipe.cookTime,
-  "totalTime": recipe.totalTime,
-  "recipeYield": recipe.servings,
-  "recipeCategory": "Hauptgericht",
-  "recipeCuisine": "Italienisch",
-  "keywords": "risotto, pilzrisotto, arborio reis, italienischer reis, cremiger reis, vegetarisch",
-  "inLanguage": "de",
-  "author": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
+const structuredData = buildRecipeSchema({
+  name: recipe.name,
+  description: recipe.description,
+  url: "/de/recipes/cremiges-pilzrisotto/",
+  inLanguage: "de",
+  prepTime: recipe.prepTime,
+  cookTime: recipe.cookTime,
+  totalTime: recipe.totalTime,
+  recipeYield: `${recipe.servings} Portionen`,
+  recipeCategory: "Hauptgericht",
+  recipeCuisine: "Italienisch",
+  keywords: "risotto, pilzrisotto, arborio reis, italienischer reis, cremiger reis, vegetarisch",
+  datePublished: "2025-01-09",
+  ingredients: recipe.ingredients,
+  instructions: recipe.instructions,
+  nutrition: {
+    calories: "380 Kalorien",
+    servingSize: "1 Portion"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
-  },
-  "datePublished": "2025-01-09",
-  "recipeIngredient": recipe.ingredients,
-  "recipeInstructions": recipe.instructions.map((instruction, index) => ({
-    "@type": "HowToStep",
-    "position": index + 1,
-    "text": instruction
-  })),
-  "nutrition": {
-    "@type": "NutritionInformation",
-    "calories": "380 Kalorien",
-    "servingSize": "1 Portion"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/mushroom-risotto.webp",
-    "width": 1200,
-    "height": 800
+  image: {
+    path: "/images/recipes/mushroom-risotto.webp",
+    width: 512,
+    height: 341
   }
-};
+});
 const title = `${recipe.name} Rezept | TasteBuddy`;
 const description = `Cremiges Pilzrisotto Rezept mit Arborio-Reis, gebratenen Pilzen, Weißwein und Parmesan – klare Schritt-für-Schritt-Anleitung in 40 Minuten.`;
 ---
 
 <Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/creamy-mushroom-risotto/", de: "https://taste-buddy.app/de/recipes/cremiges-pilzrisotto/", "x-default": "https://taste-buddy.app/en/recipes/creamy-mushroom-risotto/" }}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
@@ -125,11 +109,14 @@ const description = `Cremiges Pilzrisotto Rezept mit Arborio-Reis, gebratenen Pi
         <h2 class="text-2xl font-semibold text-white mb-4">Zubereitung</h2>
         <ol class="space-y-4">
           {recipe.instructions.map((instruction, index) => (
-            <li class="flex gap-4">
+            <li id={`step-${index + 1}`} class="flex gap-4 scroll-mt-24">
               <span class="flex-shrink-0 w-8 h-8 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-semibold text-sm">
                 {index + 1}
               </span>
-              <span class="text-gray-300 leading-relaxed">{instruction}</span>
+              <div class="leading-relaxed">
+                <h3 class="font-semibold text-white mb-1">{instruction.name}</h3>
+                <p class="text-gray-300">{instruction.text}</p>
+              </div>
             </li>
           ))}
         </ol>

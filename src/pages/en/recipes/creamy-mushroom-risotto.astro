@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipe = {
   name: "Creamy Mushroom Risotto",
@@ -23,63 +24,47 @@ const recipe = {
     "Fresh parsley, chopped"
   ],
   instructions: [
-    "Heat olive oil and 1 tbsp butter in a pan. Sauté onion and garlic until soft.",
-    "Add mushrooms, cook until golden.",
-    "Stir in rice, cook for 1-2 minutes. Add wine, stir until absorbed.",
-    "Add broth, one ladle at a time, stirring until absorbed before adding more.",
-    "Continue until rice is creamy and al dente (about 18-20 minutes).",
-    "Stir in remaining butter and Parmesan. Season with salt and pepper.",
-    "Garnish with parsley and serve."
+    { name: "Sauté onion and garlic", text: "Heat olive oil and 1 tbsp butter in a pan. Sauté onion and garlic until soft." },
+    { name: "Brown the mushrooms", text: "Add mushrooms, cook until golden." },
+    { name: "Toast rice and add wine", text: "Stir in rice, cook for 1-2 minutes. Add wine, stir until absorbed." },
+    { name: "Add warm broth gradually", text: "Add broth, one ladle at a time, stirring until absorbed before adding more." },
+    { name: "Cook until creamy", text: "Continue until rice is creamy and al dente (about 18-20 minutes)." },
+    { name: "Finish with butter and Parmesan", text: "Stir in remaining butter and Parmesan. Season with salt and pepper." },
+    { name: "Garnish and serve", text: "Garnish with parsley and serve." }
   ]
 };
 
-const structuredData = {
-  "@context": "https://schema.org/",
-  "@type": "Recipe",
-  "name": recipe.name,
-  "description": recipe.description,
-  "prepTime": recipe.prepTime,
-  "cookTime": recipe.cookTime,
-  "totalTime": recipe.totalTime,
-  "recipeYield": recipe.servings,
-  "recipeCategory": "Main Course",
-  "recipeCuisine": "Italian",
-  "keywords": "risotto, mushroom risotto, arborio rice, italian rice, creamy rice, vegetarian",
-  "author": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
+const structuredData = buildRecipeSchema({
+  name: recipe.name,
+  description: recipe.description,
+  url: "/en/recipes/creamy-mushroom-risotto/",
+  inLanguage: "en",
+  prepTime: recipe.prepTime,
+  cookTime: recipe.cookTime,
+  totalTime: recipe.totalTime,
+  recipeYield: `${recipe.servings} servings`,
+  recipeCategory: "Main Course",
+  recipeCuisine: "Italian",
+  keywords: "risotto, mushroom risotto, arborio rice, italian rice, creamy rice, vegetarian",
+  datePublished: "2025-01-09",
+  ingredients: recipe.ingredients,
+  instructions: recipe.instructions,
+  nutrition: {
+    calories: "380 calories",
+    servingSize: "1 serving"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
-  },
-  "datePublished": "2025-01-09",
-  "recipeIngredient": recipe.ingredients,
-  "recipeInstructions": recipe.instructions.map((instruction, index) => ({
-    "@type": "HowToStep",
-    "position": index + 1,
-    "text": instruction
-  })),
-  "nutrition": {
-    "@type": "NutritionInformation",
-    "calories": "380 calories",
-    "servingSize": "1 serving"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/mushroom-risotto.webp",
-    "width": 1200,
-    "height": 800
+  image: {
+    path: "/images/recipes/mushroom-risotto.webp",
+    width: 512,
+    height: 341
   }
-};
+});
 const title = `${recipe.name} Recipe | TasteBuddy`;
 const description = `Creamy Mushroom Risotto recipe with Arborio rice, sautéed mushrooms, white wine, and Parmesan—step-by-step guide ready in 40 minutes.`;
 ---
 
 <Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/creamy-mushroom-risotto/", de: "https://taste-buddy.app/de/recipes/cremiges-pilzrisotto/", "x-default": "https://taste-buddy.app/en/recipes/creamy-mushroom-risotto/" }}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
@@ -125,11 +110,14 @@ const description = `Creamy Mushroom Risotto recipe with Arborio rice, sautéed 
         <h2 class="text-2xl font-semibold text-white mb-4">Instructions</h2>
         <ol class="space-y-4">
           {recipe.instructions.map((instruction, index) => (
-            <li class="flex gap-4">
+            <li id={`step-${index + 1}`} class="flex gap-4 scroll-mt-24">
               <span class="flex-shrink-0 w-8 h-8 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-semibold text-sm">
                 {index + 1}
               </span>
-              <span class="text-gray-300 leading-relaxed">{instruction}</span>
+              <div class="leading-relaxed">
+                <h3 class="font-semibold text-white mb-1">{instruction.name}</h3>
+                <p class="text-gray-300">{instruction.text}</p>
+              </div>
             </li>
           ))}
         </ol>

@@ -9,6 +9,9 @@ export const prerender = false;
 const { id } = Astro.params;
 const shareId = String(id ?? '').trim();
 const shareUrl = `https://taste-buddy.app/share_recipe/${shareId}`;
+const canonicalShareUrl = shareId
+  ? `https://taste-buddy.app/share_recipe/${encodeURIComponent(shareId)}/`
+  : shareUrl;
 // Passed to the iOS app via the Smart App Banner so "Open" lands on this recipe.
 const appArgument = shareId
   ? `https://taste-buddy.app/share_recipe/${encodeURIComponent(shareId)}`
@@ -163,10 +166,21 @@ const ingredientPreview = ingredients.slice(0, 8);
 const extraIngredientCount = Math.max(ingredients.length - ingredientPreview.length, 0);
 
 const instructions = sortInstructions(asArray(recipe?.instructions))
-  .map((instruction) => typeof instruction === 'string'
-    ? instruction.trim()
-    : compactText(instruction?.text) || compactText(instruction?.instruction))
-  .filter(Boolean);
+  .map((instruction): { name?: string; text: string } | null => {
+    if (typeof instruction === 'string') {
+      const text = instruction.trim();
+      return text ? { text } : null;
+    }
+
+    const text = compactText(instruction?.text) || compactText(instruction?.instruction);
+    if (!text) {
+      return null;
+    }
+
+    const name = compactText(instruction?.name) || compactText(instruction?.title);
+    return name ? { name, text } : { text };
+  })
+  .filter((step): step is { name?: string; text: string } => step !== null);
 const instructionPreview = instructions.slice(0, 4);
 const extraInstructionCount = Math.max(instructions.length - instructionPreview.length, 0);
 
@@ -201,21 +215,31 @@ const recipeStructuredData = recipe
       "@context": "https://schema.org",
       "@type": "Recipe",
       name: title,
+      url: canonicalShareUrl,
+      inLanguage: isGermanRecipe ? "de" : "en",
       ...(description ? { description } : {}),
       ...(imageUrl ? { image: [imageUrl] } : {}),
-      ...(recipe?.servings ? { recipeYield: String(recipe.servings) } : {}),
+      ...(recipe?.servings ? { recipeYield: `${recipe.servings} ${labels.servings}` } : {}),
       ...(toIsoDuration(recipe?.prep_time ?? recipe?.prepTime ?? recipe?.preparation_time)
         ? { prepTime: toIsoDuration(recipe?.prep_time ?? recipe?.prepTime ?? recipe?.preparation_time) }
         : {}),
       ...(toIsoDuration(recipe?.cook_time ?? recipe?.cookTime ?? recipe?.cooking_time)
         ? { cookTime: toIsoDuration(recipe?.cook_time ?? recipe?.cookTime ?? recipe?.cooking_time) }
         : {}),
+      ...(toIsoDuration(recipe?.total_time ?? recipe?.totalTime)
+        ? { totalTime: toIsoDuration(recipe?.total_time ?? recipe?.totalTime) }
+        : {}),
       ...(ingredients.length > 0 ? { recipeIngredient: ingredients } : {}),
       ...(instructions.length > 0
         ? {
-            recipeInstructions: instructions.map((text) => ({
+            recipeInstructions: instructions.map((step, index) => ({
               "@type": "HowToStep",
-              text,
+              position: index + 1,
+              name: step.name || (isGermanRecipe ? `Schritt ${index + 1}` : `Step ${index + 1}`),
+              text: step.text,
+              url: index < instructionPreview.length
+                ? `${canonicalShareUrl}#step-${index + 1}`
+                : `${canonicalShareUrl}#preparation`,
             })),
           }
         : {}),
@@ -306,16 +330,21 @@ const safeRecipeStructuredDataJson = recipeStructuredData
                     )}
                   </section>
 
-                  <section>
+                  <section id="preparation" class="scroll-mt-24">
                     <h2 class="text-xl font-semibold text-white">{labels.preparation}</h2>
                     {instructionPreview.length > 0 ? (
                       <ol class="mt-4 space-y-4 text-gray-200">
                         {instructionPreview.map((instruction, index) => (
-                          <li class="grid grid-cols-[28px_minmax(0,1fr)] gap-3">
+                          <li id={`step-${index + 1}`} class="grid grid-cols-[28px_minmax(0,1fr)] gap-3 scroll-mt-24">
                             <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#00CE31] text-sm font-bold text-[#0B1209]">
                               {index + 1}
                             </span>
-                            <span class="leading-7">{instruction}</span>
+                            <span class="leading-7">
+                              {instruction.name && (
+                                <span class="block font-semibold text-white">{instruction.name}</span>
+                              )}
+                              {instruction.text}
+                            </span>
                           </li>
                         ))}
                         {extraInstructionCount > 0 && (

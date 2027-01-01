@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipe = {
   name: "Classic Spaghetti Carbonara",
@@ -20,62 +21,46 @@ const recipe = {
     "Fresh parsley, chopped (optional)"
   ],
   instructions: [
-    "Cook the spaghetti in salted boiling water until al dente. Reserve 100 ml pasta water, then drain.",
-    "In a pan, cook the pancetta until crispy. Add garlic, cook for 1 more minute.",
-    "In a bowl, whisk eggs, yolk, and Parmesan. Season with salt and pepper.",
-    "Add spaghetti to the pan with pancetta. Remove from heat.",
-    "Pour egg mixture over the pasta, tossing quickly. Add reserved pasta water as needed for creaminess.",
-    "Serve immediately, topped with extra Parmesan and parsley."
+    { name: "Cook the spaghetti", text: "Cook the spaghetti in salted boiling water until al dente. Reserve 100 ml pasta water, then drain." },
+    { name: "Crisp the pancetta", text: "In a pan, cook the pancetta until crispy. Add garlic, cook for 1 more minute." },
+    { name: "Whisk the egg sauce", text: "In a bowl, whisk eggs, yolk, and Parmesan. Season with salt and pepper." },
+    { name: "Combine pasta and pancetta", text: "Add spaghetti to the pan with pancetta. Remove from heat." },
+    { name: "Toss with egg mixture", text: "Pour egg mixture over the pasta, tossing quickly. Add reserved pasta water as needed for creaminess." },
+    { name: "Serve immediately", text: "Serve immediately, topped with extra Parmesan and parsley." }
   ]
 };
 
-const structuredData = {
-  "@context": "https://schema.org/",
-  "@type": "Recipe",
-  "name": recipe.name,
-  "description": recipe.description,
-  "prepTime": recipe.prepTime,
-  "cookTime": recipe.cookTime,
-  "totalTime": recipe.totalTime,
-  "recipeYield": recipe.servings,
-  "recipeCategory": "Main Course",
-  "recipeCuisine": "Italian",
-  "keywords": "carbonara, spaghetti, italian pasta, pancetta, eggs, traditional recipe",
-  "author": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
+const structuredData = buildRecipeSchema({
+  name: recipe.name,
+  description: recipe.description,
+  url: "/en/recipes/classic-spaghetti-carbonara/",
+  inLanguage: "en",
+  prepTime: recipe.prepTime,
+  cookTime: recipe.cookTime,
+  totalTime: recipe.totalTime,
+  recipeYield: `${recipe.servings} servings`,
+  recipeCategory: "Main Course",
+  recipeCuisine: "Italian",
+  keywords: "carbonara, spaghetti, italian pasta, pancetta, eggs, traditional recipe",
+  datePublished: "2025-01-09",
+  ingredients: recipe.ingredients,
+  instructions: recipe.instructions,
+  nutrition: {
+    calories: "520 calories",
+    servingSize: "1 serving"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
-  },
-  "datePublished": "2025-01-09",
-  "recipeIngredient": recipe.ingredients,
-  "recipeInstructions": recipe.instructions.map((instruction, index) => ({
-    "@type": "HowToStep",
-    "position": index + 1,
-    "text": instruction
-  })),
-  "nutrition": {
-    "@type": "NutritionInformation",
-    "calories": "520 calories",
-    "servingSize": "1 serving"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/spaghetti-cabonara.webp",
-    "width": 1200,
-    "height": 800
+  image: {
+    path: "/images/recipes/spaghetti-cabonara.webp",
+    width: 512,
+    height: 341
   }
-};
+});
 const title = `${recipe.name} Recipe | TasteBuddy`;
 const description = `Authentic Classic Spaghetti Carbonara recipe with eggs, Pecorino, guanciale, and black pepper—creamy Italian pasta ready in 25 minutes.`;
 ---
 
 <Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/classic-spaghetti-carbonara/", de: "https://taste-buddy.app/de/recipes/klassische-spaghetti-carbonara/", "x-default": "https://taste-buddy.app/en/recipes/classic-spaghetti-carbonara/" }}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
@@ -121,11 +106,14 @@ const description = `Authentic Classic Spaghetti Carbonara recipe with eggs, Pec
         <h2 class="text-2xl font-semibold text-white mb-4">Instructions</h2>
         <ol class="space-y-4">
           {recipe.instructions.map((instruction, index) => (
-            <li class="flex gap-4">
+            <li id={`step-${index + 1}`} class="flex gap-4 scroll-mt-24">
               <span class="flex-shrink-0 w-8 h-8 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-semibold text-sm">
                 {index + 1}
               </span>
-              <span class="text-gray-300 leading-relaxed">{instruction}</span>
+              <div class="leading-relaxed">
+                <h3 class="font-semibold text-white mb-1">{instruction.name}</h3>
+                <p class="text-gray-300">{instruction.text}</p>
+              </div>
             </li>
           ))}
         </ol>

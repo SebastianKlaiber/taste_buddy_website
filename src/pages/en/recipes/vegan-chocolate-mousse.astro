@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipe = {
   name: "Vegan Chocolate Mousse",
@@ -17,64 +18,48 @@ const recipe = {
     "Pinch of salt"
   ],
   instructions: [
-    "Melt chocolate in a heatproof bowl over simmering water. Let cool slightly.",
-    "Scoop solid part of chilled coconut milk into a mixing bowl (discard liquid).",
-    "Whip coconut cream until fluffy.",
-    "Fold in melted chocolate, maple syrup, vanilla, and salt.",
-    "Spoon into serving glasses, chill for at least 2 hours.",
-    "Garnish with berries or mint before serving."
+    { name: "Melt the chocolate", text: "Melt chocolate in a heatproof bowl over simmering water. Let cool slightly." },
+    { name: "Scoop the coconut cream", text: "Scoop solid part of chilled coconut milk into a mixing bowl (discard liquid)." },
+    { name: "Whip until fluffy", text: "Whip coconut cream until fluffy." },
+    { name: "Fold in chocolate", text: "Fold in melted chocolate, maple syrup, vanilla, and salt." },
+    { name: "Chill the mousse", text: "Spoon into serving glasses, chill for at least 2 hours." },
+    { name: "Garnish and serve", text: "Garnish with berries or mint before serving." }
   ]
 };
 
-const structuredData = {
-  "@context": "https://schema.org/",
-  "@type": "Recipe",
-  "name": recipe.name,
-  "description": recipe.description,
-  "prepTime": recipe.prepTime,
-  "cookTime": recipe.cookTime,
-  "totalTime": recipe.totalTime,
-  "recipeYield": recipe.servings,
-  "recipeCategory": "Dessert",
-  "recipeCuisine": "International",
-  "keywords": "vegan chocolate mousse, dairy-free dessert, coconut cream mousse, vegan dessert, chocolate dessert",
-  "suitableForDiet": ["VeganDiet"],
-  "author": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
+const structuredData = buildRecipeSchema({
+  name: recipe.name,
+  description: recipe.description,
+  url: "/en/recipes/vegan-chocolate-mousse/",
+  inLanguage: "en",
+  prepTime: recipe.prepTime,
+  cookTime: recipe.cookTime,
+  totalTime: recipe.totalTime,
+  recipeYield: `${recipe.servings} servings`,
+  recipeCategory: "Dessert",
+  recipeCuisine: "International",
+  keywords: "vegan chocolate mousse, dairy-free dessert, coconut cream mousse, vegan dessert, chocolate dessert",
+  suitableForDiet: ["https://schema.org/VeganDiet"],
+  datePublished: "2025-01-09",
+  ingredients: recipe.ingredients,
+  instructions: recipe.instructions,
+  nutrition: {
+    calories: "280 calories",
+    servingSize: "1 serving"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
-  },
-  "datePublished": "2025-01-09",
-  "recipeIngredient": recipe.ingredients,
-  "recipeInstructions": recipe.instructions.map((instruction, index) => ({
-    "@type": "HowToStep",
-    "position": index + 1,
-    "text": instruction
-  })),
-  "nutrition": {
-    "@type": "NutritionInformation",
-    "calories": "280 calories",
-    "servingSize": "1 serving"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/vegan-chocolate-mousse.webp",
-    "width": 1200,
-    "height": 800
+  image: {
+    path: "/images/recipes/vegan-chocolate-mousse.webp",
+    width: 512,
+    height: 341
   }
-};
+});
 
 const title = `${recipe.name} Recipe | TasteBuddy`;
 const description = `Rich, airy Vegan Chocolate Mousse recipe made with simple plant-based ingredients and step-by-step instructions for an easy dessert.`;
 ---
 
 <Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/vegan-chocolate-mousse/", de: "https://taste-buddy.app/de/recipes/vegane-schokoladenmousse/", "x-default": "https://taste-buddy.app/en/recipes/vegan-chocolate-mousse/" }}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
@@ -123,11 +108,14 @@ const description = `Rich, airy Vegan Chocolate Mousse recipe made with simple p
         <h2 class="text-2xl font-semibold text-white mb-4">Instructions</h2>
         <ol class="space-y-4">
           {recipe.instructions.map((instruction, index) => (
-            <li class="flex gap-4">
+            <li id={`step-${index + 1}`} class="flex gap-4 scroll-mt-24">
               <span class="flex-shrink-0 w-8 h-8 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-semibold text-sm">
                 {index + 1}
               </span>
-              <span class="text-gray-300 leading-relaxed">{instruction}</span>
+              <div class="leading-relaxed">
+                <h3 class="font-semibold text-white mb-1">{instruction.name}</h3>
+                <p class="text-gray-300">{instruction.text}</p>
+              </div>
             </li>
           ))}
         </ol>

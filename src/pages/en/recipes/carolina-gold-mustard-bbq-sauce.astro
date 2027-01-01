@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipe = {
   name: "Carolina Gold Mustard BBQ Sauce",
@@ -21,64 +22,47 @@ const recipe = {
     "1/2 tsp black pepper"
   ],
   instructions: [
-    "Combine all ingredients in a small saucepan.",
-    "Whisk everything together until smooth and well combined.",
-    "Place the saucepan over medium-low heat and bring to a gentle simmer, stirring frequently.",
-    "Let the sauce simmer for 5-10 minutes to allow the sugar to dissolve completely and the flavors to combine. Do not let it boil.",
-    "Remove from heat and let it cool. The sauce will thicken slightly as it cools.",
-    "Store in a glass jar or airtight container in the refrigerator. For best results, let it sit for at least a few hours (or overnight) before using to allow the flavors to fully develop."
+    { name: "Combine ingredients", text: "Combine all ingredients in a small saucepan." },
+    { name: "Whisk until smooth", text: "Whisk everything together until smooth and well combined." },
+    { name: "Bring to a gentle simmer", text: "Place the saucepan over medium-low heat and bring to a gentle simmer, stirring frequently." },
+    { name: "Simmer the sauce", text: "Let the sauce simmer for 5-10 minutes to allow the sugar to dissolve completely and the flavors to combine. Do not let it boil." },
+    { name: "Cool to thicken", text: "Remove from heat and let it cool. The sauce will thicken slightly as it cools." },
+    { name: "Store and rest", text: "Store in a glass jar or airtight container in the refrigerator. For best results, let it sit for at least a few hours (or overnight) before using to allow the flavors to fully develop." }
   ]
 };
 
-const structuredData = {
-  "@context": "https://schema.org/",
-  "@type": "Recipe",
-  "name": recipe.name,
-  "description": recipe.description,
-  "url": "https://taste-buddy.app/en/recipes/carolina-gold-mustard-bbq-sauce/",
-  "prepTime": recipe.prepTime,
-  "cookTime": recipe.cookTime,
-  "totalTime": recipe.totalTime,
-  "recipeYield": recipe.servings,
-  "recipeCategory": "Sauce",
-  "recipeCuisine": "Southern American",
-  "keywords": "carolina gold sauce, mustard bbq sauce, south carolina bbq sauce, yellow mustard sauce, pork bbq sauce, chicken bbq sauce",
-  "author": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
+const structuredData = buildRecipeSchema({
+  name: recipe.name,
+  description: recipe.description,
+  url: "/en/recipes/carolina-gold-mustard-bbq-sauce/",
+  inLanguage: "en",
+  prepTime: recipe.prepTime,
+  cookTime: recipe.cookTime,
+  totalTime: recipe.totalTime,
+  recipeYield: `${recipe.servings} servings`,
+  recipeCategory: "Sauce",
+  recipeCuisine: "Southern American",
+  keywords: "carolina gold sauce, mustard bbq sauce, south carolina bbq sauce, yellow mustard sauce, pork bbq sauce, chicken bbq sauce",
+  datePublished: "2025-08-25",
+  ingredients: recipe.ingredients,
+  instructions: recipe.instructions,
+  nutrition: {
+    calories: "35 calories",
+    servingSize: "2 tablespoons"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
-  },
-  "datePublished": "2025-08-25",
-  "recipeIngredient": recipe.ingredients,
-  "recipeInstructions": recipe.instructions.map((instruction, index) => ({
-    "@type": "HowToStep",
-    "position": index + 1,
-    "text": instruction
-  })),
-  "nutrition": {
-    "@type": "NutritionInformation",
-    "calories": "35 calories",
-    "servingSize": "2 tablespoons"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/bbq-sauce.webp",
-    "width": 1200,
-    "height": 800
+  image: {
+    path: "/images/recipes/bbq-sauce.webp",
+    width: 1024,
+    height: 1536
   }
-};
+});
 
 const title = `${recipe.name} Recipe | TasteBuddy`;
 const description = `Homemade Carolina Gold Mustard BBQ Sauce recipe: tangy, sweet, and smoky mustard barbecue sauce ready in 20 minutes with simple ingredients.`;
 ---
 
-<Layout title={title} description={description} skipDefaultStructuredData={true}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+<Layout title={title} description={description}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
@@ -124,11 +108,14 @@ const description = `Homemade Carolina Gold Mustard BBQ Sauce recipe: tangy, swe
         <h2 class="text-2xl font-semibold text-white mb-4">Instructions</h2>
         <ol class="space-y-4">
           {recipe.instructions.map((instruction, index) => (
-            <li class="flex gap-4">
+            <li id={`step-${index + 1}`} class="flex gap-4 scroll-mt-24">
               <span class="flex-shrink-0 w-8 h-8 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-semibold text-sm">
                 {index + 1}
               </span>
-              <span class="text-gray-300 leading-relaxed">{instruction}</span>
+              <div class="leading-relaxed">
+                <h3 class="font-semibold text-white mb-1">{instruction.name}</h3>
+                <p class="text-gray-300">{instruction.text}</p>
+              </div>
             </li>
           ))}
         </ol>

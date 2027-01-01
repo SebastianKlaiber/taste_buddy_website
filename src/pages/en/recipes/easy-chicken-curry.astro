@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipe = {
   name: "Easy Chicken Curry",
@@ -22,62 +23,46 @@ const recipe = {
     "Fresh coriander, for garnish"
   ],
   instructions: [
-    "Heat oil in a large pan. Sauté onion, garlic, and ginger until fragrant.",
-    "Add chicken, cook until browned.",
-    "Stir in curry powder and tomato paste, cook for 1 minute.",
-    "Pour in coconut milk, stir well. Simmer for 15-20 minutes until chicken is cooked through.",
-    "Season with salt and pepper. Garnish with coriander.",
-    "Serve with rice or naan bread."
+    { name: "Sauté aromatics", text: "Heat oil in a large pan. Sauté onion, garlic, and ginger until fragrant." },
+    { name: "Brown the chicken", text: "Add chicken, cook until browned." },
+    { name: "Bloom the spices", text: "Stir in curry powder and tomato paste, cook for 1 minute." },
+    { name: "Simmer in coconut milk", text: "Pour in coconut milk, stir well. Simmer for 15-20 minutes until chicken is cooked through." },
+    { name: "Season and garnish", text: "Season with salt and pepper. Garnish with coriander." },
+    { name: "Serve", text: "Serve with rice or naan bread." }
   ]
 };
 
-const structuredData = {
-  "@context": "https://schema.org/",
-  "@type": "Recipe",
-  "name": recipe.name,
-  "description": recipe.description,
-  "prepTime": recipe.prepTime,
-  "cookTime": recipe.cookTime,
-  "totalTime": recipe.totalTime,
-  "recipeYield": recipe.servings,
-  "recipeCategory": "Main Course",
-  "recipeCuisine": "Indian",
-  "keywords": "chicken curry, indian curry, coconut milk curry, easy curry, chicken recipe",
-  "author": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
+const structuredData = buildRecipeSchema({
+  name: recipe.name,
+  description: recipe.description,
+  url: "/en/recipes/easy-chicken-curry/",
+  inLanguage: "en",
+  prepTime: recipe.prepTime,
+  cookTime: recipe.cookTime,
+  totalTime: recipe.totalTime,
+  recipeYield: `${recipe.servings} servings`,
+  recipeCategory: "Main Course",
+  recipeCuisine: "Indian",
+  keywords: "chicken curry, indian curry, coconut milk curry, easy curry, chicken recipe",
+  datePublished: "2025-01-09",
+  ingredients: recipe.ingredients,
+  instructions: recipe.instructions,
+  nutrition: {
+    calories: "420 calories",
+    servingSize: "1 serving"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
-  },
-  "datePublished": "2025-01-09",
-  "recipeIngredient": recipe.ingredients,
-  "recipeInstructions": recipe.instructions.map((instruction, index) => ({
-    "@type": "HowToStep",
-    "position": index + 1,
-    "text": instruction
-  })),
-  "nutrition": {
-    "@type": "NutritionInformation",
-    "calories": "420 calories",
-    "servingSize": "1 serving"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/chicken-curry.webp",
-    "width": 1200,
-    "height": 800
+  image: {
+    path: "/images/recipes/chicken-curry.webp",
+    width: 512,
+    height: 341
   }
-};
+});
 const title = `${recipe.name} Recipe | TasteBuddy`;
 const description = `Easy Chicken Curry recipe with aromatic spices, tomatoes, and tender chicken—a weeknight-friendly step-by-step dish ready in 40 minutes.`;
 ---
 
 <Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/easy-chicken-curry/", de: "https://taste-buddy.app/de/recipes/einfaches-haehnchen-curry/", "x-default": "https://taste-buddy.app/en/recipes/easy-chicken-curry/" }}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
@@ -123,11 +108,14 @@ const description = `Easy Chicken Curry recipe with aromatic spices, tomatoes, a
         <h2 class="text-2xl font-semibold text-white mb-4">Instructions</h2>
         <ol class="space-y-4">
           {recipe.instructions.map((instruction, index) => (
-            <li class="flex gap-4">
+            <li id={`step-${index + 1}`} class="flex gap-4 scroll-mt-24">
               <span class="flex-shrink-0 w-8 h-8 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-semibold text-sm">
                 {index + 1}
               </span>
-              <span class="text-gray-300 leading-relaxed">{instruction}</span>
+              <div class="leading-relaxed">
+                <h3 class="font-semibold text-white mb-1">{instruction.name}</h3>
+                <p class="text-gray-300">{instruction.text}</p>
+              </div>
             </li>
           ))}
         </ol>

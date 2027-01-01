@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeCollectionSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipes = [
   {
@@ -7,196 +8,102 @@ const recipes = [
     description: "A traditional Italian pasta dish with crispy pancetta, eggs, and Parmesan cheese",
     slug: "classic-spaghetti-carbonara",
     totalTime: "35 min",
-    prepTime: "PT15M",
-    cookTime: "PT20M",
-    totalTimeISO: "PT35M",
     difficulty: "Easy",
     cuisine: "Italian",
     category: "Main Course",
-    image: "/images/recipes/spaghetti-cabonara.webp",
-    keywords: "carbonara, spaghetti, italian pasta, pancetta, eggs, traditional recipe",
-    ingredients: ["400g spaghetti", "150g pancetta", "3 eggs", "60g Parmesan cheese", "2 cloves garlic", "Salt and pepper"],
-    instructions: ["Cook spaghetti until al dente", "Fry pancetta until crispy", "Mix eggs and cheese", "Combine pasta with pancetta", "Add egg mixture off heat", "Serve immediately"],
-    nutrition: { calories: "520 calories", servingSize: "1 serving" },
-    recipeYield: 4
+    image: "/images/recipes/spaghetti-cabonara.webp"
   },
   {
     name: "Creamy Mushroom Risotto",
     description: "A rich and creamy Italian rice dish with savory mushrooms and Parmesan cheese",
     slug: "creamy-mushroom-risotto",
     totalTime: "35 min",
-    prepTime: "PT10M",
-    cookTime: "PT25M",
-    totalTimeISO: "PT35M",
     difficulty: "Medium",
     cuisine: "Italian",
     category: "Main Course",
-    image: "/images/recipes/mushroom-risotto.webp",
-    keywords: "risotto, mushroom risotto, italian rice, creamy risotto, vegetarian",
-    ingredients: ["300g Arborio rice", "400g mixed mushrooms", "1L vegetable stock", "100ml white wine", "50g Parmesan cheese", "1 onion", "2 cloves garlic"],
-    instructions: ["Sauté onion and garlic", "Add rice and toast", "Add wine and let evaporate", "Add stock gradually while stirring", "Cook mushrooms separately", "Combine and finish with cheese"],
-    nutrition: { calories: "420 calories", servingSize: "1 serving" },
-    recipeYield: 4
+    image: "/images/recipes/mushroom-risotto.webp"
   },
   {
     name: "Easy Chicken Curry",
     description: "A flavorful and aromatic chicken curry with coconut milk and curry spices",
     slug: "easy-chicken-curry",
     totalTime: "40 min",
-    prepTime: "PT15M",
-    cookTime: "PT25M",
-    totalTimeISO: "PT40M",
     difficulty: "Easy",
     cuisine: "Indian",
     category: "Main Course",
-    image: "/images/recipes/chicken-curry.webp",
-    keywords: "chicken curry, indian curry, coconut curry, easy curry, spicy chicken",
-    ingredients: ["600g chicken breast", "400ml coconut milk", "2 tbsp curry powder", "1 onion", "3 cloves garlic", "2cm ginger", "Tomatoes"],
-    instructions: ["Cut chicken into pieces", "Sauté aromatics", "Add curry powder", "Add chicken and brown", "Add coconut milk and tomatoes", "Simmer until cooked"],
-    nutrition: { calories: "380 calories", servingSize: "1 serving" },
-    recipeYield: 4
+    image: "/images/recipes/chicken-curry.webp"
   },
   {
     name: "Chili con Carne",
     description: "A hearty and spicy beef chili with beans and aromatic spices",
     slug: "chili-con-carne",
     totalTime: "45 min",
-    prepTime: "PT15M",
-    cookTime: "PT30M",
-    totalTimeISO: "PT45M",
     difficulty: "Easy",
     cuisine: "Mexican",
     category: "Main Course",
-    image: "/images/recipes/chili-con-carne.webp",
-    keywords: "chili con carne, beef chili, spicy chili, mexican chili, kidney beans, ground beef recipe",
-    ingredients: ["500g ground beef", "400g kidney beans", "400g chopped tomatoes", "1 onion", "2 cloves garlic", "Chili powder", "Cumin"],
-    instructions: ["Brown the ground beef", "Sauté onion and garlic", "Add spices", "Add tomatoes and beans", "Simmer for 20-30 minutes", "Serve hot"],
-    nutrition: { calories: "380 calories", servingSize: "1 serving" },
-    recipeYield: 4
+    image: "/images/recipes/chili-con-carne.webp"
   },
   {
     name: "Chili sin Carne",
     description: "A hearty and flavorful vegan chili with mixed beans and vegetables",
     slug: "chili-sin-carne",
     totalTime: "45 min",
-    prepTime: "PT15M",
-    cookTime: "PT30M",
-    totalTimeISO: "PT45M",
     difficulty: "Easy",
     cuisine: "Mexican",
     category: "Main Course",
     image: "/images/recipes/chili-sin-carne.webp",
-    isVegan: true,
-    keywords: "chili sin carne, vegan chili, vegetarian chili, bean chili, plant-based chili, healthy chili",
-    ingredients: ["400g kidney beans", "400g black beans", "400g chopped tomatoes", "1 bell pepper", "1 zucchini", "1 onion", "Spices"],
-    instructions: ["Sauté vegetables", "Add spices", "Add tomatoes and beans", "Simmer for 20-30 minutes", "Adjust seasoning", "Serve hot"],
-    nutrition: { calories: "320 calories", servingSize: "1 serving" },
-    recipeYield: 4
+    isVegan: true
   },
   {
     name: "Vegan Chocolate Mousse",
     description: "A rich and decadent vegan chocolate mousse made with coconut cream and dark chocolate",
     slug: "vegan-chocolate-mousse",
     totalTime: "2h 15min",
-    prepTime: "PT15M",
-    cookTime: "PT0M",
-    totalTimeISO: "PT2H15M",
     difficulty: "Easy",
     cuisine: "International",
     category: "Dessert",
     image: "/images/recipes/vegan-chocolate-mousse.webp",
-    isVegan: true,
-    keywords: "vegan chocolate mousse, dairy-free dessert, coconut mousse, vegan dessert, chocolate dessert",
-    ingredients: ["200g dark chocolate", "400ml coconut cream", "3 tbsp maple syrup", "1 tsp vanilla extract", "Pinch of salt"],
-    instructions: ["Melt chocolate", "Whip coconut cream", "Fold chocolate into cream", "Add sweetener and vanilla", "Chill for 2 hours", "Serve chilled"],
-    nutrition: { calories: "280 calories", servingSize: "1 serving" },
-    recipeYield: 6
+    isVegan: true
   },
   {
     name: "Carolina Gold Mustard BBQ Sauce",
     description: "A classic South Carolina-style 'Carolina Gold' sauce that's tangy, sweet, and perfect for pork and chicken with its vibrant golden color",
     slug: "carolina-gold-mustard-bbq-sauce",
     totalTime: "15 min",
-    prepTime: "PT5M",
-    cookTime: "PT10M",
-    totalTimeISO: "PT15M",
     difficulty: "Easy",
     cuisine: "Southern American",
     category: "Sauce",
-    image: "/images/recipes/bbq-sauce.webp",
-    keywords: "carolina gold sauce, mustard bbq sauce, south carolina bbq sauce, yellow mustard sauce, pork bbq sauce, chicken bbq sauce",
-    ingredients: ["1 cup prepared yellow mustard", "1/2 cup honey", "1/4 cup apple cider vinegar", "2 tbsp ketchup", "1 tbsp light brown sugar", "2 tsp Worcestershire sauce", "1 tsp garlic powder", "1/2 tsp cayenne pepper", "1/2 tsp black pepper"],
-    instructions: ["Combine all ingredients in a small saucepan", "Whisk everything together until smooth", "Place over medium-low heat and simmer", "Let simmer for 5-10 minutes", "Remove from heat and let cool", "Store in refrigerator"],
-    nutrition: { calories: "35 calories", servingSize: "2 tablespoons" },
-    recipeYield: 12
+    image: "/images/recipes/bbq-sauce.webp"
   },
   {
     name: "Smoky Crimson BBQ Sauce",
     description: "A deep, smoky, and complex red sauce with chipotle heat and molasses richness, perfect for beef ribs or brisket",
     slug: "smoky-crimson-bbq-sauce",
     totalTime: "35 min",
-    prepTime: "PT10M",
-    cookTime: "PT25M",
-    totalTimeISO: "PT35M",
     difficulty: "Easy",
     cuisine: "American",
     category: "Sauce",
-    image: "/images/recipes/smokey-bbq-sace.webp",
-    keywords: "bbq sauce, smoky bbq sauce, chipotle bbq sauce, homemade bbq sauce, grilling sauce, barbecue sauce recipe",
-    ingredients: ["1 tbsp olive oil", "1 medium onion, finely chopped", "3 cloves garlic, minced", "1 can tomato sauce", "1/2 cup apple cider vinegar", "1/2 cup dark brown sugar", "1/4 cup molasses", "2-3 chipotle peppers in adobo", "2 tbsp Worcestershire sauce", "1 tbsp smoked paprika"],
-    instructions: ["Heat olive oil and sauté onion", "Add garlic and cook until fragrant", "Stir in remaining ingredients", "Bring to gentle simmer", "Cook for 15-20 minutes until thickened", "Blend for smooth consistency and store"],
-    nutrition: { calories: "25 calories", servingSize: "2 tablespoons" },
-    recipeYield: 16
+    image: "/images/recipes/smokey-bbq-sace.webp"
   }
 ];
 
-const structuredData = {
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "TasteBuddy Recipes Collection",
-  "description": "Discover delicious recipes with step-by-step instructions and cooking tips",
-  "url": "https://taste-buddy.app/en/recipes/",
-  "mainEntity": {
-    "@type": "ItemList",
-    "itemListElement": recipes.map((recipe, index) => ({
-      "@type": "Recipe",
-      "position": index + 1,
-      "name": recipe.name,
-      "description": recipe.description,
-      "url": `https://taste-buddy.app/en/recipes/${recipe.slug}/`,
-      "recipeCategory": recipe.category,
-      "recipeCuisine": recipe.cuisine,
-      "image": `https://taste-buddy.app${recipe.image}`,
-      "prepTime": recipe.prepTime,
-      "cookTime": recipe.cookTime,
-      "totalTime": recipe.totalTimeISO,
-      "recipeYield": recipe.recipeYield,
-      "keywords": recipe.keywords,
-      "recipeIngredient": recipe.ingredients,
-      "recipeInstructions": recipe.instructions.map((instruction, idx) => ({
-        "@type": "HowToStep",
-        "position": idx + 1,
-        "text": instruction
-      })),
-      "nutrition": {
-        "@type": "NutritionInformation",
-        "calories": recipe.nutrition.calories,
-        "servingSize": recipe.nutrition.servingSize
-      },
-      "author": {
-        "@type": "Organization",
-        "name": "TasteBuddy"
-      }
-    }))
-  }
-};
+const structuredData = buildRecipeCollectionSchema({
+  name: "TasteBuddy Recipes Collection",
+  description: "Discover delicious recipes with step-by-step instructions and cooking tips",
+  url: "/en/recipes/",
+  inLanguage: "en",
+  items: recipes.map((recipe) => ({
+    name: recipe.name,
+    url: `/en/recipes/${recipe.slug}/`
+  }))
+});
 
 const title = "Delicious Recipes | TasteBuddy";
 const description = "Discover our collection of easy-to-follow recipes with step-by-step instructions. From Italian classics to international favorites, find your next favorite dish.";
 ---
 
 <Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/", de: "https://taste-buddy.app/de/recipes/", "x-default": "https://taste-buddy.app/en/recipes/" }}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <div class="max-w-6xl mx-auto">
     <header class="text-center mb-12">

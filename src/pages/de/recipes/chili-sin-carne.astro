@@ -1,5 +1,6 @@
 ---
 import Layout from "../../../layouts/Layout.astro";
+import { buildRecipeSchema } from "../../../lib/marketing/recipe-schema";
 
 const recipe = {
   name: "Chili sin Carne",
@@ -26,70 +27,56 @@ const recipe = {
     "Frischer Koriander (optional, zum Garnieren)"
   ],
   instructions: [
-    "Das Olivenöl in einem großen Topf bei mittlerer Hitze erhitzen. Zwiebel und Knoblauch hinzufügen und anbraten, bis sie weich sind.",
-    "Paprika und Zucchini hinzufügen und 5 Minuten kochen.",
-    "Kreuzkümmel, Paprikapulver, Chilipulver, Salz und Pfeffer einrühren.",
-    "Tomatenmark, gehackte Tomaten, Kidneybohnen und schwarze Bohnen hinzufügen. Gut vermischen.",
-    "Unbedeckt 20-30 Minuten köcheln lassen, dabei gelegentlich umrühren.",
-    "Nach Bedarf nachwürzen. Heiß servieren, optional mit frischem Koriander garnieren."
+    { name: "Zwiebel und Knoblauch anbraten", text: "Das Olivenöl in einem großen Topf bei mittlerer Hitze erhitzen. Zwiebel und Knoblauch hinzufügen und anbraten, bis sie weich sind." },
+    { name: "Gemüse anbraten", text: "Paprika und Zucchini hinzufügen und 5 Minuten kochen." },
+    { name: "Gewürze einrühren", text: "Kreuzkümmel, Paprikapulver, Chilipulver, Salz und Pfeffer einrühren." },
+    { name: "Tomaten und Bohnen zugeben", text: "Tomatenmark, gehackte Tomaten, Kidneybohnen und schwarze Bohnen hinzufügen. Gut vermischen." },
+    { name: "Chili köcheln lassen", text: "Unbedeckt 20-30 Minuten köcheln lassen, dabei gelegentlich umrühren." },
+    { name: "Abschmecken und servieren", text: "Nach Bedarf nachwürzen. Heiß servieren, optional mit frischem Koriander garnieren." }
   ]
 };
-const structuredData = {
-  "@context": "https://schema.org/",
-  "@type": "Recipe",
-  "name": recipe.name,
-  "description": recipe.description,
-  "prepTime": recipe.prepTime,
-  "cookTime": recipe.cookTime,
-  "totalTime": recipe.totalTime,
-  "recipeYield": recipe.servings,
-  "recipeCategory": "Hauptgericht",
-  "recipeCuisine": "Mexikanisch",
-  "keywords": "chili sin carne, vegetarisches chili, veganes chili, bohnen chili, scharf vegetarisch, fleischfreies chili",
-  "suitableForDiet": ["VegetarianDiet", "VeganDiet"],
-  "inLanguage": "de",
-  "author": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
+const structuredData = buildRecipeSchema({
+  name: recipe.name,
+  description: recipe.description,
+  url: "/de/recipes/chili-sin-carne/",
+  inLanguage: "de",
+  prepTime: recipe.prepTime,
+  cookTime: recipe.cookTime,
+  totalTime: recipe.totalTime,
+  recipeYield: `${recipe.servings} Portionen`,
+  recipeCategory: "Hauptgericht",
+  recipeCuisine: "Mexikanisch",
+  keywords: "chili sin carne, vegetarisches chili, veganes chili, bohnen chili, scharf vegetarisch, fleischfreies chili",
+  suitableForDiet: ["https://schema.org/VegetarianDiet", "https://schema.org/VeganDiet"],
+  datePublished: "2025-01-09",
+  ingredients: recipe.ingredients,
+  instructions: recipe.instructions,
+  nutrition: {
+    calories: "290 Kalorien",
+    servingSize: "1 Portion"
   },
-  "publisher": {
-    "@type": "Organization",
-    "name": "TasteBuddy",
-    "url": "https://taste-buddy.app"
-  },
-  "datePublished": "2025-01-09",
-  "recipeIngredient": recipe.ingredients,
-  "recipeInstructions": recipe.instructions.map((instruction, index) => ({
-    "@type": "HowToStep",
-    "position": index + 1,
-    "text": instruction
-  })),
-  "nutrition": {
-    "@type": "NutritionInformation",
-    "calories": "290 Kalorien",
-    "servingSize": "1 Portion"
-  },
-  "image": {
-    "@type": "ImageObject",
-    "url": "https://taste-buddy.app/images/recipes/chili-sin-carne.webp",
-    "width": 1200,
-    "height": 800
+  image: {
+    path: "/images/recipes/chili-sin-carne.webp",
+    width: 512,
+    height: 341
   }
-};
+});
 
 const title = `${recipe.name} Rezept | TasteBuddy`;
 const description = `Vegetarisches Chili sin Carne Rezept mit Bohnen, Gemüse und feinen Gewürzen – einfach Schritt für Schritt zubereitet in 45 Minuten.`;
 ---
 
 <Layout title={title} description={description} alternates={{ en: "https://taste-buddy.app/en/recipes/chili-sin-carne/", de: "https://taste-buddy.app/de/recipes/chili-sin-carne/", "x-default": "https://taste-buddy.app/en/recipes/chili-sin-carne/" }}>
-  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   
   <article class="max-w-4xl mx-auto">
     <div class="aspect-video max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden bg-[#2A2D24]">
-      <div class="w-full h-full flex items-center justify-center text-6xl">
-        🌱
-      </div>
+      <img 
+        src="/images/recipes/chili-sin-carne.webp" 
+        alt={recipe.name}
+        class="w-full h-full object-cover"
+        loading="eager"
+      />
     </div>
     
     <header class="text-center mb-8">
@@ -129,11 +116,14 @@ const description = `Vegetarisches Chili sin Carne Rezept mit Bohnen, Gemüse un
         <h2 class="text-2xl font-semibold text-white mb-4">Zubereitung</h2>
         <ol class="space-y-4">
           {recipe.instructions.map((instruction, index) => (
-            <li class="flex gap-4">
+            <li id={`step-${index + 1}`} class="flex gap-4 scroll-mt-24">
               <span class="flex-shrink-0 w-8 h-8 bg-[#00CE31] text-black rounded-full flex items-center justify-center font-semibold text-sm">
                 {index + 1}
               </span>
-              <span class="text-gray-300 leading-relaxed">{instruction}</span>
+              <div class="leading-relaxed">
+                <h3 class="font-semibold text-white mb-1">{instruction.name}</h3>
+                <p class="text-gray-300">{instruction.text}</p>
+              </div>
             </li>
           ))}
         </ol>
